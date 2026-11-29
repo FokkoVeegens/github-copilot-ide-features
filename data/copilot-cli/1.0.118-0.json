@@ -1,0 +1,29 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.118-0",
+  "release_date": "2026-11-27",
+  "title": "1.0.118-0",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-0",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Show paths to additional CA certificates trusted by the sandbox in `/sandbox policy`, including certificates from managed settings.\n- Show reasoning effort and context tier in the /tasks footer for subagents that start their own subagents.\n- The detailed transcript shows match counts for grep and rg searches with automatically corrected flags, and shows clean results when expanded.\n- Copilot Fusion shows shell commands interrupted with Ctrl+C as aborted instead of pending, including after you resume the session.\n- Organization custom agents use their configured model when it is available and you haven't specified a model with --model.\n- The Issues and Pull requests tabs become available without restarting Copilot CLI when you add a GitHub remote to the current repository\n- Fix interactive turns failing when an MCP tool advertises a null anyOf in its output schema.\n- Keep Git configuration and hooks read-only in sandboxed repositories granted write access through readwritePaths, even when automatic working directory access is disabled\n- Git authentication for plugin marketplaces no longer opens an extra console window on Windows\n- On Linux with non-setuid Bubblewrap 0.11 or later, sandboxed commands can start when a denied path under a read-only mount does not yet exist.\n- Keep the current CLI session signed out after /logout instead of automatically signing back in with another available credential.\n- Keep newer notifications in /settings visible for their full duration when an older notification expires.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Show paths to additional CA certificates trusted by the sandbox in `/sandbox policy`, including certificates from managed settings.",
+    "- Show reasoning effort and context tier in the /tasks footer for subagents that start their own subagents.",
+    "- The detailed transcript shows match counts for grep and rg searches with automatically corrected flags, and shows clean results when expanded.",
+    "- Copilot Fusion shows shell commands interrupted with Ctrl+C as aborted instead of pending, including after you resume the session.",
+    "- Organization custom agents use their configured model when it is available and you haven't specified a model with --model.",
+    "- The Issues and Pull requests tabs become available without restarting Copilot CLI when you add a GitHub remote to the current repository",
+    "- Fix interactive turns failing when an MCP tool advertises a null anyOf in its output schema.",
+    "- Keep Git configuration and hooks read-only in sandboxed repositories granted write access through readwritePaths, even when automatic working directory access is disabled",
+    "- Git authentication for plugin marketplaces no longer opens an extra console window on Windows",
+    "- On Linux with non-setuid Bubblewrap 0.11 or later, sandboxed commands can start when a denied path under a read-only mount does not yet exist.",
+    "- Keep the current CLI session signed out after /logout instead of automatically signing back in with another available credential.",
+    "- Keep newer notifications in /settings visible for their full duration when an older notification expires."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-11-28T16:06:47Z",
+  "schema_version": 1
+}

@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.118-1",
+  "release_date": "2026-11-27",
+  "title": "1.0.118-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-1",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Preserve changes to different MCP servers when `copilot mcp enable` or `copilot mcp disable` commands run at the same time.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Preserve changes to different MCP servers when `copilot mcp enable` or `copilot mcp disable` commands run at the same time."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-11-28T16:06:47Z",
+  "schema_version": 1
+}

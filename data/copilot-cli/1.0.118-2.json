@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.118-2",
+  "release_date": "2026-11-28",
+  "title": "1.0.118-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.118-2",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Use Up and Down after a Ctrl+R search match to navigate prompt history without applying hidden suggestions.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Use Up and Down after a Ctrl+R search match to navigate prompt history without applying hidden suggestions."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-11-28T16:06:47Z",
+  "schema_version": 1
+}
