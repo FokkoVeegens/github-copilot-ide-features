@@ -25,6 +25,10 @@ _FAKE_CHANGELOG = """\
 ## v1.0.0
 ### Added
 - Projects coordinate work across multiple sessions.
+
+## v0.2.20
+### Added
+- A long-context toggle is available in the model picker.
 """
 
 _FAKE_RELEASES = [
@@ -49,10 +53,13 @@ _FAKE_RELEASES = [
 
 def _fetch(releases=_FAKE_RELEASES):
     with (
-        patch("scripts.fetchers.copilot_app.get_json", side_effect=[releases, []]),
+        patch(
+            "scripts.fetchers.copilot_app.get_json", side_effect=[releases, []]
+        ) as mock_get_json,
         patch("scripts.fetchers.copilot_app.get_text", return_value=_FAKE_CHANGELOG) as mock_get_text,
     ):
         records = fetch(_IDE_CONFIG)
+    assert all(call.kwargs["use_auth"] is False for call in mock_get_json.call_args_list)
     mock_get_text.assert_called_once_with(_IDE_CONFIG["changelog_url"], use_auth=False)
     return records
 
@@ -65,6 +72,9 @@ def test_merges_changelog_and_release_api_fallback():
     assert "Projects coordinate work" in records["1.0.0"]["body_markdown"]
     assert records["1.0.1"]["source"] == "api_fallback"
     assert "Maintenance update" in records["1.0.1"]["body_markdown"]
+    assert records["0.2.20"]["source"] == "html"
+    assert records["0.2.20"]["release_date"] is None
+    assert "long-context toggle" in records["0.2.20"]["body_markdown"]
 
 
 def test_includes_documented_feature_baseline():

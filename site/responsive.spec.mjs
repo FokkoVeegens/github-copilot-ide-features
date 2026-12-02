@@ -375,7 +375,7 @@ for (const [label, viewport] of [
       }),
     ).toBeInViewport();
     await expect(sources.locator('tbody th')).toHaveText([
-      'VS Code', 'GitHub Copilot CLI', 'Visual Studio 2022', 'Visual Studio 2026',
+      'VS Code', 'GitHub Copilot CLI', 'GitHub Copilot app', 'Visual Studio 2022', 'Visual Studio 2026',
       'JetBrains', 'Xcode', 'Eclipse', 'Vim/Neovim', 'SQL Server Management Studio',
     ]);
     expect(await sources.getByRole('link').evaluateAll(links => links.map(link => ({
@@ -383,6 +383,9 @@ for (const [label, viewport] of [
     })))).toEqual([
       'https://code.visualstudio.com/updates',
       'https://github.com/github/copilot-cli/releases',
+      'https://github.com/github/app/releases',
+      'https://github.com/github/app/blob/main/changelog.md',
+      'https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/copilot-surfaces/github-copilot-app',
       'https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history',
       'https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes',
       'https://plugins.jetbrains.com/plugin/17718-github-copilot/versions',
@@ -477,8 +480,8 @@ test('keeps the source page reachable without JavaScript', async ({ browser }) =
       exact: true,
     });
     await expect(sources).toBeVisible();
-    await expect(sources.getByRole('link')).toHaveCount(11);
-    await expect(sources.locator('[data-last-updated]')).toHaveText(Array(9).fill('Not available'));
+    await expect(sources.getByRole('link')).toHaveCount(14);
+    await expect(sources.locator('[data-last-updated]')).toHaveText(Array(10).fill('Not available'));
   } finally {
     await context.close();
   }
@@ -497,6 +500,7 @@ for (const [label, viewport] of [
         ide_last_updated: {
           'vs-code': '2026-05-20',
           'copilot-cli': '2026-05-19',
+          'copilot-app': '2026-05-10',
           'visual-studio-2022': '2026-05-13',
           'visual-studio-2026': '2026-05-01',
           jetbrains: '2026-03-01',
@@ -517,14 +521,14 @@ for (const [label, viewport] of [
     }
     const cells = table.locator('[data-last-updated]');
     await expect(cells).toContainText([
-      'today', '1 day ago', '7 days ago', 'more than a week ago', 'more than a month ago',
-      '2 days ago', 'more than a year ago', 'Not available', 'Not available',
+      'today', '1 day ago', 'more than a week ago', '7 days ago', 'more than a week ago',
+      'more than a month ago', '2 days ago', 'more than a year ago', 'Not available', 'Not available',
     ]);
 
     const xcode = page.getByRole('row', { name: /^Xcode/ }).locator('time');
     await expect(xcode).toHaveAttribute('datetime', '2026-05-18');
     await expect(xcode).toHaveAttribute('title', '18-May-2026');
-    await expect(table.locator('time')).toHaveCount(7);
+    await expect(table.locator('time')).toHaveCount(8);
     for (const title of await table.locator('time').evaluateAll(els => els.map(el => el.title))) {
       expect(title).toMatch(/^\d{2}-[A-Z][a-z]{2}-\d{4}$/);
     }
@@ -540,7 +544,7 @@ for (const width of [1280, 768, 320]) {
   test(`shows separate release charts with identical axes at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     const ids = [
-      'vs-code', 'copilot-cli', 'visual-studio-2022', 'visual-studio-2026',
+      'vs-code', 'copilot-cli', 'copilot-app', 'visual-studio-2022', 'visual-studio-2026',
       'jetbrains', 'xcode', 'eclipse', 'vim-neovim', 'sql-server-management-studio',
     ];
     const histories = Object.fromEntries(ids.map(id => [id, { months: {}, undated: 0 }]));
@@ -553,7 +557,7 @@ for (const width of [1280, 768, 320]) {
     await page.goto('/sources.html');
 
     const charts = page.locator('.release-history svg');
-    await expect(charts).toHaveCount(9);
+    await expect(charts).toHaveCount(10);
     for (const chart of await charts.all()) {
       await expect(chart).toBeVisible();
       await expect(chart).toHaveAttribute('aria-label', /Oct 2025 to Mar 2026\. Scale: 0 to 65/);

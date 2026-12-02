@@ -1,0 +1,15 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.11",
+  "release_date": "2026-05-26",
+  "title": "v0.2.11",
+  "url": "https://github.com/github/app/releases/tag/v0.2.11",
+  "source": "api",
+  "body_markdown": "### Added\n\n- Added a Conversation timeline toggle in Settings > General, letting you enable a timeline scrubber and bookmark controls for quickly navigating long conversations.\n- Added Toolbox in Foundry to the popular MCP servers list in Settings, making it easy to connect a Microsoft Foundry-hosted toolbox endpoint without manual configuration.\n\n### Changed\n\n- Account usage in Settings now shows AI credits terminology, contextual Manage budget and Upgrade plan links, and updated overage copy for users on usage-based billing plans.\n- The copy button next to the PR or issue number now copies the full GitHub URL instead of just the bare number.\n- Users on usage-based billing plans now see AI credit quota labels, accurate quota error messages, and session AI-credit spend in the composer gauge and sidebar.\n\n### Fixed\n\n- Emoji reactions and the approve/request-changes badge are now shown on PR review summary comments in the pull request view.\n- Fixed filter pills (Author, Assignees, etc.) appearing to return no results when typing — items were rendered but hidden behind an invisible block.\n- Fixed scroll position drifting off the viewport in the pull request diff view when inline review threads grow taller (e.g., when a new reply is added to a review thread).\n- Pasting a closed or merged pull request URL into the workspace creation dialog now correctly finds and shows the pull request.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

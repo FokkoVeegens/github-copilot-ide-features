@@ -1,0 +1,15 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.9",
+  "release_date": "2026-05-25",
+  "title": "v0.2.9",
+  "url": "https://github.com/github/app/releases/tag/v0.2.9",
+  "source": "api",
+  "body_markdown": "### Added\n\n- Branch-mode scheduled workflows now bind to a dedicated branch workspace pinned at first run, with a workflow icon in the sidebar for workflow-owned workspaces. Project-less workflows run as general chat sessions, and the sidebar filter menu gains a \"Hide workflow sessions\" toggle.\n- New /chronicle slash commands let you view session history, generate standup summaries, search past activity, and get workflow improvement tips directly from the chat input.\n- Session automations (scheduled wake-ups and recurring prompts) are now supported in workspace sessions, in addition to general chat sessions.\n\n### Changed\n\n- Multiple workspace package scripts can now run at the same time. The Scripts menu shows running scripts first with per-script stop and log controls, and a Stop all option separates active scripts from idle ones.\n\n### Fixed\n\n- Clicking the find button in the markdown file toolbar now opens the find overlay and focuses the search input, matching the behavior of the Command-F keyboard shortcut.\n- Fixed a bug where expanding a full file in the diff view after a prior partial expansion could leave some rows displaying stale line numbers and text from other lines.\n- Fixed an issue where browser previews could become unresponsive after being hidden or minimized in the background.\n- Fixed an issue where the agent could get stuck in a loop replying to the same inline review comment multiple times instead of moving on.\n- Spellcheck is now disabled in comment fields and search inputs, removing false-positive red underlines on code, file paths, and identifiers.\n- Syntax highlighting now works correctly for .mjs, .cjs, .mts, and .cts files in the file view.\n- Terminal processes (dev servers, scripts) are now properly stopped when a workspace is deleted or archived, preventing orphaned background processes from continuing to run.\n- The model selected in the draft composer is now consistently used when starting a new session, including from the command palette and other workspace creation paths.\n- When automatic feedback submission fails, the feedback form now offers a prefilled GitHub issue URL as a fallback instead of timing out silently.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

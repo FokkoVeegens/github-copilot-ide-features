@@ -1,0 +1,15 @@
+{
+  "ide": "copilot-app",
+  "version": "1.1.14",
+  "release_date": "2026-08-26",
+  "title": "v1.1.14",
+  "url": "https://github.com/github/app/releases/tag/v1.1.14",
+  "source": "api",
+  "body_markdown": "### Highlights\n\n- Model, reasoning effort, and context window selection are now combined into a single menu in the message composer.\n- Added an \"Open in external browser\" option to the context menu for browser preview tabs.\n- Fixed Agent Merge sometimes treating a pull request's reviews as fully resolved when it had only checked the first page of review comments.\n- Fixed automations discarding the selected agent when saved, so scheduled and manual runs now use the agent chosen in the automation editor.\n- Fixed the # mention picker so pull requests and discussions can be found on repositories with many issues, instead of only ever showing issues.\n\n### Added\n\n- Added an \"Open in external browser\" option to the context menu for browser preview tabs.\n\n### Changed\n\n- Model, reasoning effort, and context window selection are now combined into a single menu in the message composer.\n- Moved the Open in menu back to the session titlebar.\n- Skill load failures now show as a neutral, dismissible notice instead of replacing the entire skills list.\n\n### Fixed\n\n- Fixed Agent Merge sometimes treating a pull request's reviews as fully resolved when it had only checked the first page of review comments.\n- Fixed an issue on the Home screen where pasting a GitHub URL into the prompt could switch the selected project away from the one you explicitly chose.\n- Fixed an issue where a resume failure could replace a session with an empty one even though its conversation history still existed.\n- Fixed automations discarding the selected agent when saved, so scheduled and manual runs now use the agent chosen in the automation editor.\n- Fixed browsing public marketplaces on Windows, where loading would fail before cloning.\n- Fixed missing accessible names for issue and pull request sidebar controls (type, labels, reviewers, assignees), so screen readers now announce them correctly.\n- Fixed the `#` mention picker in the prompt composer so pull requests and discussions can be found on repositories with many issues, instead of only ever showing issues.\n- Your prompt now stays visible and selectable in the conversation if session creation fails, instead of being replaced by a full-page error.\n\n### Removed\n\n- Removed the \"Uncommitted work preserved\" toast when archiving sessions; uncommitted work is restored automatically with the session.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

@@ -1,0 +1,15 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.23",
+  "release_date": "2026-06-03",
+  "title": "v0.2.23",
+  "url": "https://github.com/github/app/releases/tag/v0.2.23",
+  "source": "api",
+  "body_markdown": "### Fixed\n\n- Fixed automatic sync incorrectly resetting local branch checkouts, which could silently discard local commits or move the branch behind its expected position.\n- Fixed canvas panels disappearing while a modal overlay (such as the command palette or settings dialog) was open; the canvas now stays visible beneath the overlay.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

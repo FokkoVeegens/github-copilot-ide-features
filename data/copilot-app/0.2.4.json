@@ -1,0 +1,15 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.4",
+  "release_date": "2026-05-15",
+  "title": "v0.2.4",
+  "url": "https://github.com/github/app/releases/tag/v0.2.4",
+  "source": "api",
+  "body_markdown": "### Added\n\n- Queued follow-up messages are now available by default during active sessions, allowing users to queue prompts while a response is in progress.\n- Skills now appear as slash commands in the Quick chat composer, matching the behavior already available in Home and draft workspaces.\n\n### Changed\n\n- Consecutive tool calls are now grouped into a single collapsible panel with a natural-language summary (e.g. \"Edited foo.ts and 3 other tool calls\"), reducing visual noise in the conversation timeline. The panel shows a live spinner while tools are running, auto-opens during active work, and auto-closes when complete.\n- PR number labels now display as \"PR #123\" instead of bare \"#123\" in the workspace PR tab and composer PR pill, avoiding potential confusion with issue references.\n\n### Fixed\n\n- Fixed blurry app icon on Windows at all DPI scales\n- Fixed fullscreen toggle appearing on the wrong side in split panel layouts\n- Restored spinner animation for in-progress todos in the Plan tab\n- Fixed sidebar navigation snapping back to the active quick chat when clicking another section (e.g. Workflows) while the chat composer was focused\n- Quick chats with unsent composer drafts are no longer discarded when navigating away from the chats view, so typed text isn't lost when switching to another sidebar section",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-app",
+  "version": "0.0.0",
+  "release_date": null,
+  "title": "GitHub Copilot app documented features not covered by release notes",
+  "url": "https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/copilot-surfaces/github-copilot-app",
+  "source": "html",
+  "body_markdown": "## Documented capabilities not covered by the release notes\n\n- **Content exclusion:** The app respects content exclusion policies configured at the enterprise, organization, and repository levels. Excluded files are not used as context.\n- **Public code policy:** The app may generate code that matches or closely matches publicly available code, even when the “Suggestions matching public code” policy is set to Block.\n",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- **Content exclusion:** The app respects content exclusion policies configured at the enterprise, organization, and repository levels. Excluded files are not used as context.",
+    "- **Public code policy:** The app may generate code that matches or closely matches publicly available code, even when the “Suggestions matching public code” policy is set to Block."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

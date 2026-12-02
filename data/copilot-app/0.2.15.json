@@ -1,0 +1,15 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.15",
+  "release_date": "2026-05-29",
+  "title": "v0.2.15",
+  "url": "https://github.com/github/app/releases/tag/v0.2.15",
+  "source": "api",
+  "body_markdown": "### Changed\n\n- Branch (in-place) workspace sessions now create pull requests in-place by default instead of redirecting the agent to spawn a parallel worktree session. Picking a branch workspace is treated as the signal that work belongs in the local clone, and repo-specific guidance in AGENTS.md / CLAUDE.md takes precedence over the app's general advice. The `create_pull_request` soft gate that previously refused on branch workspaces without `allow_in_place: true` has been removed.\n\n### Fixed\n\n- Reduced UI lag in the system tray menu during workspace switching and streaming",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}
