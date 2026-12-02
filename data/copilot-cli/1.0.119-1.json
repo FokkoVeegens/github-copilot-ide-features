@@ -1,0 +1,22 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.119-1",
+  "release_date": "2026-12-01",
+  "title": "1.0.119-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-1",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- On Windows, pnpm 12 installs and uv tool commands work in the sandbox, and dotnet builds start without waiting for the MSBuild server to time out.\n- Copilot CLI automatically resumes a session waiting on a background agent when that agent fails, without requiring another prompt.\n- Honor nested preferences in settings.json when keys use snake_case or UPPER_CASE, such as show_branch under footer.\n- Install MCP servers that require credentials even when COPILOT_HOME is set to a relative path.\n- In Mission Control sessions, Assisted Permissions now takes your answers to Copilot's questions into account when reviewing later actions.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- On Windows, pnpm 12 installs and uv tool commands work in the sandbox, and dotnet builds start without waiting for the MSBuild server to time out.",
+    "- Copilot CLI automatically resumes a session waiting on a background agent when that agent fails, without requiring another prompt.",
+    "- Honor nested preferences in settings.json when keys use snake_case or UPPER_CASE, such as show_branch under footer.",
+    "- Install MCP servers that require credentials even when COPILOT_HOME is set to a relative path.",
+    "- In Mission Control sessions, Assisted Permissions now takes your answers to Copilot's questions into account when reviewing later actions."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-02T04:18:05Z",
+  "schema_version": 1
+}

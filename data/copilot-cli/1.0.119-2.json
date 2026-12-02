@@ -1,0 +1,20 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.119-2",
+  "release_date": "2026-12-02",
+  "title": "1.0.119-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-2",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript.\n- Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook.\n- Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript.",
+    "- Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook.",
+    "- Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-02T04:18:05Z",
+  "schema_version": 1
+}
