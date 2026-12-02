@@ -94,6 +94,7 @@ The index is sorted by `release_date` in descending order (newest first) and is 
 |----|------|
 | `eclipse` | Copilot for Eclipse |
 | `copilot-cli` | GitHub Copilot CLI |
+| `copilot-app` | GitHub Copilot app |
 | `jetbrains` | GitHub Copilot for JetBrains |
 | `xcode` | GitHub Copilot for Xcode |
 | `vim-neovim` | GitHub Copilot for Vim/Neovim |
