@@ -1,0 +1,24 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.119-3",
+  "release_date": "2026-12-02",
+  "title": "1.0.119-3",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-3",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Shell commands that start with `cd` into the working directory and then read `~-`, `$_` or the previous directory now see the values that `cd` sets, instead of the terminal's previous directory.\n- Recover an unsent prompt instead of silently losing it when /clear or /reset closes the session while a prompt hook is running.\n- Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript.\n- Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook.\n- In offline mode, --model, /clear and /new work with a model that a custom provider lists itself instead of failing to start a session.\n- Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd.\n- Signing in to an MCP server in another Microsoft Entra tenant asks which account to use when your default work account belongs to a different tenant, instead of reporting success with a token the server then rejects.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Shell commands that start with `cd` into the working directory and then read `~-`, `$_` or the previous directory now see the values that `cd` sets, instead of the terminal's previous directory.",
+    "- Recover an unsent prompt instead of silently losing it when /clear or /reset closes the session while a prompt hook is running.",
+    "- Show sub-agent and tool calls interrupted with Ctrl+C as cancelled, not failed, in the concise transcript.",
+    "- Keep prompts and replies on their own rows after a prompt fails with an unavailable model or is blocked by a prompt hook.",
+    "- In offline mode, --model, /clear and /new work with a model that a custom provider lists itself instead of failing to start a session.",
+    "- Workspace MCP servers and tools load reliably after you accept the folder trust prompt during /cd.",
+    "- Signing in to an MCP server in another Microsoft Entra tenant asks which account to use when your default work account belongs to a different tenant, instead of reporting success with a token the server then rejects."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-02T04:18:05Z",
+  "schema_version": 1
+}
