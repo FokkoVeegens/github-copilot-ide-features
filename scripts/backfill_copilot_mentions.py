@@ -49,8 +49,8 @@ def backfill(config_path: pathlib.Path | None = None, data_root: pathlib.Path | 
     for ide_config in config.get("ides", []):
         if ide_config["id"] not in REQUIRE_KEYWORD_FALSE_IDES:
             continue
-        ide_rel_path = ide_config["data_dir"]
-        data_dir = data_root / ide_rel_path.removeprefix("./").removeprefix("/")
+        ide_rel_path = ide_config["data_dir"].removeprefix("./").removeprefix("/")
+        data_dir = data_root / ide_rel_path.removeprefix("data/")
         if not data_dir.exists():
             continue
 

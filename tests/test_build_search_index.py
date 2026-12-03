@@ -448,6 +448,36 @@ def test_backfill_respects_custom_data_root(tmp_path: pathlib.Path) -> None:
     assert backfilled["copilot_mentions"] == ["- New feature", "- Bug fix"]
 
 
+def test_backfill_uses_default_paths(
+    tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    config_dir = tmp_path / "config"
+    config_dir.mkdir()
+    app_dir = tmp_path / "data" / "copilot-app"
+    app_dir.mkdir(parents=True)
+    (config_dir / "ides.yml").write_text(
+        "ides:\n"
+        "  - id: copilot-app\n"
+        "    data_dir: data/copilot-app\n",
+        encoding="utf-8",
+    )
+    release_path = app_dir / "1.0.0.json"
+    release_path.write_text(
+        json.dumps({"body_markdown": "- Projects coordinate work", "copilot_mentions": []}),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(
+        "scripts.backfill_copilot_mentions.__file__",
+        str(tmp_path / "scripts" / "backfill_copilot_mentions.py"),
+    )
+
+    assert backfill() == 1
+    assert json.loads(release_path.read_text(encoding="utf-8"))["copilot_mentions"] == [
+        "- Projects coordinate work"
+    ]
+    assert backfill() == 0
+
+
 def test_copilot_app_backfill_indexes_all_features(tmp_path: pathlib.Path) -> None:
     config_path = tmp_path / "ides.yml"
     data_root = tmp_path / "data"
@@ -479,7 +509,7 @@ def test_copilot_app_backfill_indexes_all_features(tmp_path: pathlib.Path) -> No
 
     before_backfill = build_search_index(config_path, data_root)["records"]
     assert any(record["snippet"] == "Search history" for record in before_backfill)
-    assert backfill(config_path, tmp_path) == 2
-    assert backfill(config_path, tmp_path) == 0
+    assert backfill(config_path, data_root) == 2
+    assert backfill(config_path, data_root) == 0
     snippets = [record["snippet"] for record in build_search_index(config_path, data_root)["records"]]
     assert snippets == ["Copilot session", "Projects coordinate work", "Search history"]
