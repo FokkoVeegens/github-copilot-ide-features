@@ -14,6 +14,7 @@ let searchTrackingTimeout;
 const IDE_LOGOS = {
   'vs-code': './images/vs-code.svg',
   'copilot-cli': './images/copilot-cli.svg',
+  'copilot-app': './images/copilot-cli.svg',
   'visual-studio-2022': './images/visual-studio-2022.svg',
   'visual-studio-2026': './images/visual-studio-2026.svg',
   'jetbrains': './images/jetbrains.svg',
@@ -34,10 +35,14 @@ let ideIdByName = new Map();
  */
 function buildIdeCell(ideName) {
   const displayName = formatIdeName(ideName);
-  const logo = IDE_LOGOS[ideIdByName.get(ideName)];
-  const logoHtml = logo
+  const ideId = ideIdByName.get(ideName);
+  const logo = IDE_LOGOS[ideId];
+  let logoHtml = logo
     ? `<img class="ide-logo" src="${escapeHtml(logo)}" alt="" />`
     : '';
+  if (ideId === 'copilot-app') {
+    logoHtml = `<span class="ide-logo-with-badge">${logoHtml}<span class="ide-logo-badge" aria-hidden="true">APP</span></span>`;
+  }
   return `<span class="ide-name">${logoHtml}<span>${escapeHtml(displayName)}</span></span>`;
 }
 

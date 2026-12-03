@@ -428,6 +428,24 @@ main {
   flex-shrink: 0;
 }
 
+.ide-logo-with-badge {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.ide-logo-badge {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 2px;
+  background: #6639ba;
+  color: #fff;
+  font-size: 5px;
+  font-weight: 700;
+  line-height: 1;
+}
+
 .snippet-match {
   background: #fff3bf;
   color: inherit;

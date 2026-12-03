@@ -577,6 +577,11 @@ test('formatIdeName removes "GitHub Copilot" and "Copilot for" prefixes', () => 
   assert.strictEqual(formatIdeName('Copilot for Eclipse'), 'Eclipse');
 });
 
+test('formatIdeName preserves the full GitHub Copilot App name', () => {
+  assert.strictEqual(formatIdeName('GitHub Copilot App'), 'GitHub Copilot App');
+  assert.strictEqual(formatIdeName('GitHub Copilot app'), 'GitHub Copilot App');
+});
+
 test('formatIdeName handles IDE names without prefix', () => {
   assert.strictEqual(formatIdeName('VS Code'), 'VS Code');
   assert.strictEqual(formatIdeName('Eclipse'), 'Eclipse');
