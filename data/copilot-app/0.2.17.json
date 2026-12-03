@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.17",
+  "release_date": "2026-05-30",
+  "title": "v0.2.17",
+  "url": "https://github.com/github/app/releases/tag/v0.2.17",
+  "source": "api",
+  "body_markdown": "### Added\n\n- Extensions can now be installed from a GitHub repository folder URL (e.g. `https://github.com/{owner}/{repo}/tree/{ref}/{path}`), in addition to gist URLs.\n- The agent can now edit GitHub Actions workflow files (`.github/workflows/`) directly using its OAuth token, without requiring separate local Git credentials or the `gh` CLI.\n\n### Changed\n\n- Workflow tool calls (such as renaming sessions, running SQL queries, storing memory, and navigating) are now visible in the conversation timeline instead of being hidden, so you can see more of what the agent is doing.\n\n### Fixed\n\n- Clicking the plan.md filename link in a Create/Edit tool-call card now opens the Plan tab instead of doing nothing.\n- Decision prompts (questions, plans, permission requests) no longer steal focus when they appear, preventing accidental option selection or dismissal while typing.\n- Fixed a floating \"Loading conversation…\" label that was incorrectly visible while pull request comments were loading; the text is now hidden visually but still announced to screen readers.\n- Model picker tooltip now correctly shows context window size and pricing details when connected to a cloud session.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- Extensions can now be installed from a GitHub repository folder URL (e.g. `https://github.com/{owner}/{repo}/tree/{ref}/{path}`), in addition to gist URLs.",
+    "- The agent can now edit GitHub Actions workflow files (`.github/workflows/`) directly using its OAuth token, without requiring separate local Git credentials or the `gh` CLI.",
+    "- Workflow tool calls (such as renaming sessions, running SQL queries, storing memory, and navigating) are now visible in the conversation timeline instead of being hidden, so you can see more of what the agent is doing.",
+    "- Clicking the plan.md filename link in a Create/Edit tool-call card now opens the Plan tab instead of doing nothing.",
+    "- Decision prompts (questions, plans, permission requests) no longer steal focus when they appear, preventing accidental option selection or dismissal while typing.",
+    "- Fixed a floating \"Loading conversation…\" label that was incorrectly visible while pull request comments were loading; the text is now hidden visually but still announced to screen readers.",
+    "- Model picker tooltip now correctly shows context window size and pricing details when connected to a cloud session."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

@@ -113,6 +113,66 @@ async function expectReleaseCard(card, expected) {
   await expect(card).toBeVisible();
 }
 
+for (const viewport of [DESKTOP_VIEWPORT, MOBILE_VIEWPORT]) {
+  test(`shows the Copilot App name and icon in results at ${viewport.width}px`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    await loadSite(page, [
+      SEARCH_INDEX[0],
+      {
+        ide: 'copilot-app',
+        ide_name: 'GitHub Copilot App',
+        version: '1.0.0',
+        release_date: '2026-06-17',
+        url: 'https://example.test/app/1.0.0',
+        snippet: 'Projects coordinate work across multiple sessions.',
+      },
+    ]);
+
+    for (const query of ['projects', 'agent mode']) {
+      await search(page, query, { launchOnly: false });
+      const container = viewport.width < 600
+        ? page.locator('.mobile-ide-group').filter({ hasText: 'GitHub Copilot App' })
+        : page.locator('tr').filter({ has: page.locator('.ide-cell', { hasText: 'GitHub Copilot App' }) });
+      if (query === 'agent mode') {
+        await expect(container).toHaveClass(viewport.width < 600 ? /mobile-ide-group-na/ : /na-row/);
+      } else {
+        await expect(container).not.toHaveClass(viewport.width < 600 ? /mobile-ide-group-na/ : /na-row/);
+      }
+      const name = container.locator('.ide-name');
+      await expect(name.locator(':scope > span:last-child')).toHaveText('GitHub Copilot App');
+      const logo = name.locator('img.ide-logo');
+      await expect(logo).toHaveAttribute('src', './images/copilot-cli.svg');
+      await expect(logo).toHaveAttribute('alt', '');
+      await expect(logo).toBeVisible();
+      expect(await logo.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+      const badge = name.locator('.ide-logo-badge');
+      await expect(badge).toHaveText('APP');
+      await expect(badge).toHaveAttribute('aria-hidden', 'true');
+      await expect(badge).toBeVisible();
+      await expect(badge).toHaveCSS('background-color', 'rgb(102, 57, 186)');
+      await expect(badge).toHaveCSS('color', 'rgb(255, 255, 255)');
+      await expect(badge).toHaveCSS('border-radius', '0px');
+      const logoBox = await logo.boundingBox();
+      const badgeBox = await badge.boundingBox();
+      const previousBox = await badge.evaluate(element => {
+        const previous = element.cloneNode(true);
+        previous.style.cssText = 'right: 2px; bottom: 2px; padding: 1px; font-size: 5px;';
+        element.parentElement.appendChild(previous);
+        const { x, y, width, height } = previous.getBoundingClientRect();
+        previous.remove();
+        return { x, y, width, height };
+      });
+      expect(badgeBox.x).toBeCloseTo(previousBox.x, 2);
+      expect(badgeBox.y).toBeCloseTo(previousBox.y, 2);
+      expect(badgeBox.width).toBeCloseTo(previousBox.width + 2, 2);
+      expect(badgeBox.height).toBeCloseTo(previousBox.height + 2, 2);
+      expect(badgeBox.x + badgeBox.width).toBeCloseTo(logoBox.x + logoBox.width, 2);
+      expect(badgeBox.y + badgeBox.height).toBeCloseTo(logoBox.y + logoBox.height, 2);
+    }
+    await expectNoAccessibilityViolations(page, '#results');
+  });
+}
+
 test('configures Umami to track only the production domain and keeps search working when blocked', async ({ page }) => {
   const analyticsRequests = [];
   page.on('request', request => {
@@ -375,7 +435,7 @@ for (const [label, viewport] of [
       }),
     ).toBeInViewport();
     await expect(sources.locator('tbody th')).toHaveText([
-      'VS Code', 'GitHub Copilot CLI', 'Visual Studio 2022', 'Visual Studio 2026',
+      'VS Code', 'GitHub Copilot CLI', 'GitHub Copilot App', 'Visual Studio 2022', 'Visual Studio 2026',
       'JetBrains', 'Xcode', 'Eclipse', 'Vim/Neovim', 'SQL Server Management Studio',
     ]);
     expect(await sources.getByRole('link').evaluateAll(links => links.map(link => ({
@@ -383,6 +443,9 @@ for (const [label, viewport] of [
     })))).toEqual([
       'https://code.visualstudio.com/updates',
       'https://github.com/github/copilot-cli/releases',
+      'https://github.com/github/app/releases',
+      'https://github.com/github/app/blob/main/changelog.md',
+      'https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/copilot-surfaces/github-copilot-app',
       'https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history',
       'https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes',
       'https://plugins.jetbrains.com/plugin/17718-github-copilot/versions',
@@ -477,8 +540,8 @@ test('keeps the source page reachable without JavaScript', async ({ browser }) =
       exact: true,
     });
     await expect(sources).toBeVisible();
-    await expect(sources.getByRole('link')).toHaveCount(11);
-    await expect(sources.locator('[data-last-updated]')).toHaveText(Array(9).fill('Not available'));
+    await expect(sources.getByRole('link')).toHaveCount(14);
+    await expect(sources.locator('[data-last-updated]')).toHaveText(Array(10).fill('Not available'));
   } finally {
     await context.close();
   }
@@ -497,6 +560,7 @@ for (const [label, viewport] of [
         ide_last_updated: {
           'vs-code': '2026-05-20',
           'copilot-cli': '2026-05-19',
+          'copilot-app': '2026-05-10',
           'visual-studio-2022': '2026-05-13',
           'visual-studio-2026': '2026-05-01',
           jetbrains: '2026-03-01',
@@ -517,14 +581,14 @@ for (const [label, viewport] of [
     }
     const cells = table.locator('[data-last-updated]');
     await expect(cells).toContainText([
-      'today', '1 day ago', '7 days ago', 'more than a week ago', 'more than a month ago',
-      '2 days ago', 'more than a year ago', 'Not available', 'Not available',
+      'today', '1 day ago', 'more than a week ago', '7 days ago', 'more than a week ago',
+      'more than a month ago', '2 days ago', 'more than a year ago', 'Not available', 'Not available',
     ]);
 
     const xcode = page.getByRole('row', { name: /^Xcode/ }).locator('time');
     await expect(xcode).toHaveAttribute('datetime', '2026-05-18');
     await expect(xcode).toHaveAttribute('title', '18-May-2026');
-    await expect(table.locator('time')).toHaveCount(7);
+    await expect(table.locator('time')).toHaveCount(8);
     for (const title of await table.locator('time').evaluateAll(els => els.map(el => el.title))) {
       expect(title).toMatch(/^\d{2}-[A-Z][a-z]{2}-\d{4}$/);
     }
@@ -540,7 +604,7 @@ for (const width of [1280, 768, 320]) {
   test(`shows separate release charts with identical axes at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     const ids = [
-      'vs-code', 'copilot-cli', 'visual-studio-2022', 'visual-studio-2026',
+      'vs-code', 'copilot-cli', 'copilot-app', 'visual-studio-2022', 'visual-studio-2026',
       'jetbrains', 'xcode', 'eclipse', 'vim-neovim', 'sql-server-management-studio',
     ];
     const histories = Object.fromEntries(ids.map(id => [id, { months: {}, undated: 0 }]));
@@ -553,7 +617,7 @@ for (const width of [1280, 768, 320]) {
     await page.goto('/sources.html');
 
     const charts = page.locator('.release-history svg');
-    await expect(charts).toHaveCount(9);
+    await expect(charts).toHaveCount(10);
     for (const chart of await charts.all()) {
       await expect(chart).toBeVisible();
       await expect(chart).toHaveAttribute('aria-label', /Oct 2025 to Mar 2026\. Scale: 0 to 65/);

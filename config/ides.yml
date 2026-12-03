@@ -19,6 +19,15 @@ ides:
     start_version: all
     source_url: https://api.github.com/repos/github/copilot-cli/releases
 
+  - id: copilot-app
+    name: GitHub Copilot App
+    data_dir: data/copilot-app
+    fetcher: copilot_app
+    start_version: all
+    source_url: https://api.github.com/repos/github/app/releases
+    changelog_url: https://raw.githubusercontent.com/github/app/main/changelog.md
+    docs_url: https://docs.github.com/en/enterprise-cloud@latest/copilot/concepts/copilot-surfaces/github-copilot-app
+
   - id: jetbrains
     name: GitHub Copilot for JetBrains
     data_dir: data/jetbrains

@@ -1,0 +1,61 @@
+name: Fetch GitHub Copilot app release notes
+
+on:
+  schedule:
+    # Daily at 07:43 UTC
+    - cron: '43 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python 3.14
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch GitHub Copilot app release notes
+        run: python -m scripts.run --ide copilot-app
+
+      - name: Commit new files
+        if: github.ref == 'refs/heads/main'
+        id: create-pr
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          add-paths: data/copilot-app/
+          commit-message: "chore(copilot-app): add new release notes"
+          branch: bot/fetch-copilot-app
+          delete-branch: true
+          title: "chore(copilot-app): add new release notes"
+          body: "Automated update: new release notes fetched by the daily workflow."
+
+      - name: Enable auto-merge
+        if: github.ref == 'refs/heads/main' && steps.create-pr.outputs.pull-request-number != ''
+        run: gh pr merge --auto --squash ${{ steps.create-pr.outputs.pull-request-number }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Simulate commit (non-default branch)
+        if: github.ref != 'refs/heads/main'
+        run: |
+          git add data/copilot-app/
+          if git diff --staged --quiet; then
+            echo "No new releases — nothing to commit."
+          else
+            echo "Running on non-default branch (${{ github.ref_name }}) — skipping commit."
+            echo "Files that would have been committed:"
+            git diff --staged --name-only
+          fi

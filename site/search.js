@@ -104,11 +104,14 @@ export function formatRelativeDate(date, now = new Date()) {
 /**
  * Strip "GitHub Copilot" / "Copilot for" prefixes from IDE name for display,
  * leaving only the real IDE name (e.g. "VS Code", "Eclipse", "CLI").
+ * Keep the full name for the GitHub Copilot App.
  * @param {string} ideName - Full IDE name
  * @returns {string} Shortened IDE name
  */
 export function formatIdeName(ideName) {
-  return String(ideName || '').replace(/^(?:GitHub\s+)?Copilot\s+(?:for\s+)?/i, '');
+  const name = String(ideName || '');
+  if (/^GitHub\s+Copilot\s+app$/i.test(name)) return 'GitHub Copilot App';
+  return name.replace(/^(?:GitHub\s+)?Copilot\s+(?:for\s+)?/i, '');
 }
 
 /**

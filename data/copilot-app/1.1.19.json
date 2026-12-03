@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-app",
+  "version": "1.1.19",
+  "release_date": "2026-09-11",
+  "title": "v1.1.19",
+  "url": "https://github.com/github/app/releases/tag/v1.1.19",
+  "source": "api",
+  "body_markdown": "### Fixed\n\n- Fixed the plan and files views getting stuck or failing to load after a session was idle for a while.\n- Restored the \"+\" Add tab button in empty workspace and chat side panels.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- Fixed the plan and files views getting stuck or failing to load after a session was idle for a while.",
+    "- Restored the \"+\" Add tab button in empty workspace and chat side panels."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.25",
+  "release_date": null,
+  "title": "GitHub Copilot app 0.2.25 - changelog entry",
+  "url": "https://raw.githubusercontent.com/github/app/main/changelog.md",
+  "source": "html",
+  "body_markdown": "### Fixed\n\n- The app now restores your last viewed page after a reload (such as waking your Mac from sleep), instead of returning you to the home screen.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- The app now restores your last viewed page after a reload (such as waking your Mac from sleep), instead of returning you to the home screen."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

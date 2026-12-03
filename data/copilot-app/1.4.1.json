@@ -1,0 +1,17 @@
+{
+  "ide": "copilot-app",
+  "version": "1.4.1",
+  "release_date": "2026-11-14",
+  "title": "v1.4.1",
+  "url": "https://github.com/github/app/releases/tag/v1.4.1",
+  "source": "api",
+  "body_markdown": "### Fixed\n\n- Sessions no longer hang while starting when another Copilot process holds the shared log lock; the runtime now skips file logging after a short wait and starts normally",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- Sessions no longer hang while starting when another Copilot process holds the shared log lock; the runtime now skips file logging after a short wait and starts normally"
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

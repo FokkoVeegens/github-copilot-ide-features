@@ -1,0 +1,17 @@
+{
+  "ide": "copilot-app",
+  "version": "1.1.25",
+  "release_date": "2026-09-30",
+  "title": "v1.1.25",
+  "url": "https://github.com/github/app/releases/tag/v1.1.25",
+  "source": "api",
+  "body_markdown": "### Fixed\n\n- Existing local sessions in folders containing multiple repositories now reopen normally instead of incorrectly showing Worktree missing.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- Existing local sessions in folders containing multiple repositories now reopen normally instead of incorrectly showing Worktree missing."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

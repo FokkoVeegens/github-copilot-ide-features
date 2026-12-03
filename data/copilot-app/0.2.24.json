@@ -1,0 +1,17 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.24",
+  "release_date": "2026-06-04",
+  "title": "v0.2.24",
+  "url": "https://github.com/github/app/releases/tag/v0.2.24",
+  "source": "api",
+  "body_markdown": "### Fixed\n\n- In worktree sessions, the agent now correctly anchors file paths to the worktree's own checkout instead of the project's main checkout, preventing edits from silently landing on the wrong branch.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- In worktree sessions, the agent now correctly anchors file paths to the worktree's own checkout instead of the project's main checkout, preventing edits from silently landing on the wrong branch."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.27",
+  "release_date": "2026-06-05",
+  "title": "v0.2.27",
+  "url": "https://github.com/github/app/releases/tag/v0.2.27",
+  "source": "api",
+  "body_markdown": "### Fixed\n\n- Fixed task-list checkboxes overflowing outside the card boundary in the pull request drawer, and enabled interactive checkbox toggling in that view.\n- The \"Read documentation\" link on the home screen now opens the GitHub Copilot app-specific getting started guide instead of the generic Copilot documentation page.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- Fixed task-list checkboxes overflowing outside the card boundary in the pull request drawer, and enabled interactive checkbox toggling in that view.",
+    "- The \"Read documentation\" link on the home screen now opens the GitHub Copilot app-specific getting started guide instead of the generic Copilot documentation page."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

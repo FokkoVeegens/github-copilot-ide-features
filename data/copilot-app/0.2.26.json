@@ -1,0 +1,32 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.26",
+  "release_date": null,
+  "title": "GitHub Copilot app 0.2.26 - changelog entry",
+  "url": "https://raw.githubusercontent.com/github/app/main/changelog.md",
+  "source": "html",
+  "body_markdown": "### Added\n\n- Added support for toggling task list checkboxes (`- [ ]` / `- [x]`) directly in the embedded pull request and issue descriptions. Changes are saved back to GitHub.\n- F6 and Shift+F6 now cycle keyboard focus through major regions of the app, making it faster for keyboard and screen-reader users to navigate between the sidebar, conversation area, composer, and other landmarks.\n\n### Changed\n\n- Reduced worktree session startup time by roughly half, from ~6 seconds to ~3.5 seconds.\n- The token usage section in the workspace branch popover now shows cached tokens and reasoning tokens in addition to input and output token counts.\n\n### Fixed\n\n- Conversation no longer replays a long catch-up scroll when returning to a session after display sleep, App Nap, or extended window occlusion.\n- Fixed @mentions, EMU usernames, and commit SHA links not rendering correctly in pull request descriptions containing raw HTML (e.g. `<details>` blocks).\n- Fixed an issue where delegated sessions using `notify_on_idle: \"always\"` would send a flood of repeated desktop notifications with no new content.\n- Fixed an issue where deleting a worktree session could force-delete the local branch even when it contained local commits that were never pushed, causing data loss.\n- Fixed an issue where the model picker would revert to the session's previous model when switching back to an existing session, discarding any model selection the user made.\n- Fixed inline images in private-repository issues, pull requests, and comments failing to load with an HTTP 404 error once the page had been open for a few minutes. These images now refresh their short-lived signed URLs on demand.\n- Fixed several keyboard navigation issues in the sidebar chat list: Tab now correctly exits the list instead of getting trapped, activating \"Show more\" moves focus to the first newly revealed item, and pressing Space no longer accidentally activates a chat row while typing a search.\n- Fixed the end-of-response actions toolbar (copy, share, bookmark, fork) appearing on an assistant message while the response was still in progress. The toolbar now stays hidden across the whole in-flight response and only surfaces once the turn genuinely ends.\n- Removed spurious \"No comments yet.\" placeholder from the pull request conversation area and review draft panel when there are no comments.\n- Settings dropdowns now immediately reflect the chosen archive and delete windows after accepting the auto-cleanup prompt, instead of showing \"Disabled\" until the next app restart.\n- Show a loading spinner in the diff view when file changes are still loading, preventing a blank white area with no visual feedback.\n- The branch sync indicator now correctly shows when a workspace branch is both diverged from its upstream and behind the PR base, instead of silently dropping the behind-base count and showing a misleading status.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- Added support for toggling task list checkboxes (`- [ ]` / `- [x]`) directly in the embedded pull request and issue descriptions. Changes are saved back to GitHub.",
+    "- F6 and Shift+F6 now cycle keyboard focus through major regions of the app, making it faster for keyboard and screen-reader users to navigate between the sidebar, conversation area, composer, and other landmarks.",
+    "- Reduced worktree session startup time by roughly half, from ~6 seconds to ~3.5 seconds.",
+    "- The token usage section in the workspace branch popover now shows cached tokens and reasoning tokens in addition to input and output token counts.",
+    "- Conversation no longer replays a long catch-up scroll when returning to a session after display sleep, App Nap, or extended window occlusion.",
+    "- Fixed @mentions, EMU usernames, and commit SHA links not rendering correctly in pull request descriptions containing raw HTML (e.g. `<details>` blocks).",
+    "- Fixed an issue where delegated sessions using `notify_on_idle: \"always\"` would send a flood of repeated desktop notifications with no new content.",
+    "- Fixed an issue where deleting a worktree session could force-delete the local branch even when it contained local commits that were never pushed, causing data loss.",
+    "- Fixed an issue where the model picker would revert to the session's previous model when switching back to an existing session, discarding any model selection the user made.",
+    "- Fixed inline images in private-repository issues, pull requests, and comments failing to load with an HTTP 404 error once the page had been open for a few minutes. These images now refresh their short-lived signed URLs on demand.",
+    "- Fixed several keyboard navigation issues in the sidebar chat list: Tab now correctly exits the list instead of getting trapped, activating \"Show more\" moves focus to the first newly revealed item, and pressing Space no longer accidentally activates a chat row while typing a search.",
+    "- Fixed the end-of-response actions toolbar (copy, share, bookmark, fork) appearing on an assistant message while the response was still in progress. The toolbar now stays hidden across the whole in-flight response and only surfaces once the turn genuinely ends.",
+    "- Removed spurious \"No comments yet.\" placeholder from the pull request conversation area and review draft panel when there are no comments.",
+    "- Settings dropdowns now immediately reflect the chosen archive and delete windows after accepting the auto-cleanup prompt, instead of showing \"Disabled\" until the next app restart.",
+    "- Show a loading spinner in the diff view when file changes are still loading, preventing a blank white area with no visual feedback.",
+    "- The branch sync indicator now correctly shows when a workspace branch is both diverged from its upstream and behind the PR base, instead of silently dropping the behind-base count and showing a misleading status."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

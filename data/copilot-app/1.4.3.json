@@ -1,0 +1,17 @@
+{
+  "ide": "copilot-app",
+  "version": "1.4.3",
+  "release_date": "2026-11-19",
+  "title": "v1.4.3",
+  "url": "https://github.com/github/app/releases/tag/v1.4.3",
+  "source": "api_fallback",
+  "body_markdown": "## What's new in v1.4.3\n\nThis release contains internal improvements and maintenance updates.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "This release contains internal improvements and maintenance updates."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}

@@ -446,3 +446,70 @@ def test_backfill_respects_custom_data_root(tmp_path: pathlib.Path) -> None:
     assert updated == 1
     backfilled = json.loads((eclipse_dir / "1.0.0.json").read_text(encoding="utf-8"))
     assert backfilled["copilot_mentions"] == ["- New feature", "- Bug fix"]
+
+
+def test_backfill_uses_default_paths(
+    tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    config_dir = tmp_path / "config"
+    config_dir.mkdir()
+    app_dir = tmp_path / "data" / "copilot-app"
+    app_dir.mkdir(parents=True)
+    (config_dir / "ides.yml").write_text(
+        "ides:\n"
+        "  - id: copilot-app\n"
+        "    data_dir: data/copilot-app\n",
+        encoding="utf-8",
+    )
+    release_path = app_dir / "1.0.0.json"
+    release_path.write_text(
+        json.dumps({"body_markdown": "- Projects coordinate work", "copilot_mentions": []}),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(
+        "scripts.backfill_copilot_mentions.__file__",
+        str(tmp_path / "scripts" / "backfill_copilot_mentions.py"),
+    )
+
+    assert backfill() == 1
+    assert json.loads(release_path.read_text(encoding="utf-8"))["copilot_mentions"] == [
+        "- Projects coordinate work"
+    ]
+    assert backfill() == 0
+
+
+def test_copilot_app_backfill_indexes_all_features(tmp_path: pathlib.Path) -> None:
+    config_path = tmp_path / "ides.yml"
+    data_root = tmp_path / "data"
+    app_dir = data_root / "copilot-app"
+    app_dir.mkdir(parents=True)
+    config_path.write_text(
+        "ides:\n"
+        "  - id: copilot-app\n"
+        "    name: GitHub Copilot app\n"
+        "    data_dir: data/copilot-app\n"
+        "    fetcher: copilot_app\n",
+        encoding="utf-8",
+    )
+    release = {
+        "version": "1.0.0",
+        "release_date": "2026-01-01",
+        "url": "https://example.com/releases/1.0.0",
+        "body_markdown": "### Added\n- Copilot session\n- Projects coordinate work\n",
+        "copilot_mentions": ["- Copilot session"],
+    }
+    (app_dir / "1.0.0.json").write_text(json.dumps(release), encoding="utf-8")
+    fallback = {
+        **release,
+        "version": "1.0.1",
+        "body_markdown": "- Search history",
+        "copilot_mentions": [],
+    }
+    (app_dir / "1.0.1.json").write_text(json.dumps(fallback), encoding="utf-8")
+
+    before_backfill = build_search_index(config_path, data_root)["records"]
+    assert any(record["snippet"] == "Search history" for record in before_backfill)
+    assert backfill(config_path, data_root) == 2
+    assert backfill(config_path, data_root) == 0
+    snippets = [record["snippet"] for record in build_search_index(config_path, data_root)["records"]]
+    assert snippets == ["Copilot session", "Projects coordinate work", "Search history"]

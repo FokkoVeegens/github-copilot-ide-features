@@ -1,0 +1,30 @@
+{
+  "ide": "copilot-app",
+  "version": "0.2.3",
+  "release_date": "2026-05-14",
+  "title": "v0.2.3",
+  "url": "https://github.com/github/app/releases/tag/v0.2.3",
+  "source": "api",
+  "body_markdown": "### Added\n\n- Right-click context menu (New session / View session, Quick chat, Copy link) is now available in the My Work inbox list view, matching the existing context menu in the table view.\n- Session automations are now available as an opt-in experiment in Experimental settings, letting you repeat prompts on a schedule.\n- Skills now appear in the slash command picker on the Home screen and in draft workspaces, so you can invoke `/skill-name` before starting a session.\n\n### Changed\n\n- Adding a GitHub repository now opens the command palette repo picker instead of the older dialog.\n- The feedback form now shows a notice that submissions will be posted as public GitHub issues, and the submit button is labeled \"Share feedback\".\n- The folder view is now available by default when viewing individual files, and the Changes panel no longer shows an \"All files\" scope.\n\n### Fixed\n\n- Bot account names (e.g. `github-actions[bot]`) are now displayed without the `[bot]` suffix in issue/PR rows, author cells, assignee avatars, search cards, and other UI surfaces.\n- Draft sessions no longer show incorrect setup or worktree state before a prompt is submitted. A loading indicator is shown while a repo is cloning, and the project picker is now available in the draft composer footer.\n- Feedback drafts are now preserved when accidentally dismissing the feedback popover (e.g. outside click, Escape, or sidebar collapse), so you no longer lose what you've typed.\n- Fixed an issue where the find-in-file search window could render outside the app window when opened near the right edge of the screen.\n- Fixed worktree creation timing out with \"Timed out fetching the base branch\" on large repositories by streaming fetch progress with an idle timeout instead of a fixed wall-clock limit.\n- Recent sessions header now shows correctly in the sidebar when no sessions exist yet\n- Skill files and MCP configs are now correctly rediscovered when resuming a session, fixing a bug where they were silently lost on resume.\n- The Changes pill label in the composer now stays visible at medium session widths, making the diff entry point easier to find.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- Right-click context menu (New session / View session, Quick chat, Copy link) is now available in the My Work inbox list view, matching the existing context menu in the table view.",
+    "- Session automations are now available as an opt-in experiment in Experimental settings, letting you repeat prompts on a schedule.",
+    "- Skills now appear in the slash command picker on the Home screen and in draft workspaces, so you can invoke `/skill-name` before starting a session.",
+    "- Adding a GitHub repository now opens the command palette repo picker instead of the older dialog.",
+    "- The feedback form now shows a notice that submissions will be posted as public GitHub issues, and the submit button is labeled \"Share feedback\".",
+    "- The folder view is now available by default when viewing individual files, and the Changes panel no longer shows an \"All files\" scope.",
+    "- Bot account names (e.g. `github-actions[bot]`) are now displayed without the `[bot]` suffix in issue/PR rows, author cells, assignee avatars, search cards, and other UI surfaces.",
+    "- Draft sessions no longer show incorrect setup or worktree state before a prompt is submitted. A loading indicator is shown while a repo is cloning, and the project picker is now available in the draft composer footer.",
+    "- Feedback drafts are now preserved when accidentally dismissing the feedback popover (e.g. outside click, Escape, or sidebar collapse), so you no longer lose what you've typed.",
+    "- Fixed an issue where the find-in-file search window could render outside the app window when opened near the right edge of the screen.",
+    "- Fixed worktree creation timing out with \"Timed out fetching the base branch\" on large repositories by streaming fetch progress with an idle timeout instead of a fixed wall-clock limit.",
+    "- Recent sessions header now shows correctly in the sidebar when no sessions exist yet",
+    "- Skill files and MCP configs are now correctly rediscovered when resuming a session, fixing a bug where they were silently lost on resume.",
+    "- The Changes pill label in the composer now stays visible at medium session widths, making the diff entry point easier to find."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-02T18:22:14Z",
+  "schema_version": 1
+}
