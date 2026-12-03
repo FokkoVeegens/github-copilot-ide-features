@@ -24,6 +24,7 @@ _FAKE_CHANGELOG = """\
 
 ## v1.0.0
 ### Added
+- Copilot sessions are easier to manage.
 - Projects coordinate work across multiple sessions.
 
 ## v0.2.20
@@ -45,7 +46,7 @@ _FAKE_RELEASES = [
         "name": "v1.0.1",
         "html_url": "https://github.com/github/app/releases/tag/v1.0.1",
         "published_at": "2026-06-18T10:00:00Z",
-        "body": "Maintenance update.",
+        "body": "- Maintenance update.",
         "prerelease": False,
     },
 ]
@@ -75,6 +76,19 @@ def test_merges_changelog_and_release_api_fallback():
     assert records["0.2.20"]["source"] == "html"
     assert records["0.2.20"]["release_date"] is None
     assert "long-context toggle" in records["0.2.20"]["body_markdown"]
+
+
+def test_extracts_keyword_free_features_from_all_release_sources():
+    records = {record["version"]: record for record in _fetch()}
+
+    assert records["1.0.0"]["copilot_mentions"] == [
+        "- Copilot sessions are easier to manage.",
+        "- Projects coordinate work across multiple sessions.",
+    ]
+    assert records["1.0.1"]["copilot_mentions"] == ["- Maintenance update."]
+    assert records["0.2.20"]["copilot_mentions"] == [
+        "- A long-context toggle is available in the model picker."
+    ]
 
 
 def test_includes_documented_feature_baseline():

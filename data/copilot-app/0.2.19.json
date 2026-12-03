@@ -8,7 +8,11 @@
   "body_markdown": "### Fixed\n\n- Extension permission dialogs no longer disappear when the agent finishes a turn, preventing the extension from becoming permanently blocked waiting for approval.\n- Fixed an issue where the extension-permission dialog could appear on session start even when \"auto-approve all tools\" was enabled.\n- Fixed the session hover card appearing in the wrong position (top-left corner) when hovering over a pinned workspace in the sidebar.",
   "body_html": null,
   "categories": [],
-  "copilot_mentions": [],
+  "copilot_mentions": [
+    "- Extension permission dialogs no longer disappear when the agent finishes a turn, preventing the extension from becoming permanently blocked waiting for approval.",
+    "- Fixed an issue where the extension-permission dialog could appear on session start even when \"auto-approve all tools\" was enabled.",
+    "- Fixed the session hover card appearing in the wrong position (top-left corner) when hovering over a pinned workspace in the sidebar."
+  ],
   "prerelease": false,
   "fetched_at": "2026-12-02T18:22:14Z",
   "schema_version": 1

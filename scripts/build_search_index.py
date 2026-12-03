@@ -10,7 +10,7 @@ from datetime import UTC, datetime
 from scripts.common.config import load_config
 
 COPILOT_ONLY_IDES = frozenset(
-    {"eclipse", "copilot-cli", "jetbrains", "xcode", "vim-neovim"}
+    {"eclipse", "copilot-app", "copilot-cli", "jetbrains", "xcode", "vim-neovim"}
 )
 
 

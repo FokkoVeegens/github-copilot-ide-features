@@ -81,6 +81,10 @@ def fetch(ide_config: dict) -> list[dict]:
         default_title_prefix="GitHub Copilot app",
         get_text_fn=lambda _url: changelog_markdown,
     )
+    for release in releases:
+        release["copilot_mentions"] = extract_copilot_mentions(
+            release["body_markdown"], require_keyword=False
+        )
     api_versions = {release["version"] for release in releases}
     changelog_only = _changelog_only_releases(ide_config, changelog_markdown, api_versions)
     return [_documented_baseline(ide_config), *releases, *changelog_only]

@@ -8,7 +8,14 @@
   "body_markdown": "### Highlights\n\n- Clarified that the \"GitHub Enterprise\" sign-in option is for GitHub Enterprise Cloud with data residency (*.ghe.com).\n- Fixed a workspace's pull request status incorrectly showing as merged after the agent opened a new pull request for it.\n- Fixed queuing a pull request for merge when it's waiting on a required review — auto-merge now enables automatically so it queues once requirements pass.\n\n### Changed\n\n- Clarified during sign-in and in account settings that the \"GitHub Enterprise\" option is for GitHub Enterprise Cloud with data residency (*.ghe.com).\n\n### Fixed\n\n- Fixed a workspace's pull request status incorrectly showing as merged after the agent opened a new pull request for that workspace.\n- Fixed queuing a pull request for merge when it is waiting on a required review — the app now enables auto-merge so it queues automatically once requirements pass, instead of failing to queue.",
   "body_html": null,
   "categories": [],
-  "copilot_mentions": [],
+  "copilot_mentions": [
+    "- Clarified that the \"GitHub Enterprise\" sign-in option is for GitHub Enterprise Cloud with data residency (*.ghe.com).",
+    "- Fixed a workspace's pull request status incorrectly showing as merged after the agent opened a new pull request for it.",
+    "- Fixed queuing a pull request for merge when it's waiting on a required review — auto-merge now enables automatically so it queues once requirements pass.",
+    "- Clarified during sign-in and in account settings that the \"GitHub Enterprise\" option is for GitHub Enterprise Cloud with data residency (*.ghe.com).",
+    "- Fixed a workspace's pull request status incorrectly showing as merged after the agent opened a new pull request for that workspace.",
+    "- Fixed queuing a pull request for merge when it is waiting on a required review — the app now enables auto-merge so it queues automatically once requirements pass, instead of failing to queue."
+  ],
   "prerelease": false,
   "fetched_at": "2026-12-02T18:22:14Z",
   "schema_version": 1

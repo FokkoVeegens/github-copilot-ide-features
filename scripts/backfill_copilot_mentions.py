@@ -1,6 +1,6 @@
 """Recompute ``copilot_mentions`` for existing release data files.
 
-The Copilot-dedicated IDEs (Eclipse, Copilot CLI, JetBrains, Xcode,
+The Copilot-dedicated IDEs (Eclipse, Copilot app, Copilot CLI, JetBrains, Xcode,
 Vim/Neovim) extract mentions with ``require_keyword=False`` because their
 entire changelog is about a Copilot product. Because ``write_release`` never
 overwrites existing files, changes to the extraction heuristic
@@ -19,7 +19,7 @@ from scripts.common.extract import extract_copilot_mentions
 
 # IDE ids whose fetchers call extract_copilot_mentions(require_keyword=False).
 REQUIRE_KEYWORD_FALSE_IDES = frozenset(
-    {"eclipse", "copilot-cli", "jetbrains", "xcode", "vim-neovim"}
+    {"eclipse", "copilot-app", "copilot-cli", "jetbrains", "xcode", "vim-neovim"}
 )
 
 

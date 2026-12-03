@@ -8,7 +8,10 @@
   "body_markdown": "### Fixed\n\n- Fixed slash commands (e.g. /chronicle) being incorrectly displayed as incoming cross-session messages instead of normal user messages.\n- Fixed the app becoming slow and unresponsive when opening a pull request or workspace with a very large diff.",
   "body_html": null,
   "categories": [],
-  "copilot_mentions": [],
+  "copilot_mentions": [
+    "- Fixed slash commands (e.g. /chronicle) being incorrectly displayed as incoming cross-session messages instead of normal user messages.",
+    "- Fixed the app becoming slow and unresponsive when opening a pull request or workspace with a very large diff."
+  ],
   "prerelease": false,
   "fetched_at": "2026-12-02T18:22:14Z",
   "schema_version": 1

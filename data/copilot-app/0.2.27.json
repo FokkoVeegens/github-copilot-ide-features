@@ -9,6 +9,7 @@
   "body_html": null,
   "categories": [],
   "copilot_mentions": [
+    "- Fixed task-list checkboxes overflowing outside the card boundary in the pull request drawer, and enabled interactive checkbox toggling in that view.",
     "- The \"Read documentation\" link on the home screen now opens the GitHub Copilot app-specific getting started guide instead of the generic Copilot documentation page."
   ],
   "prerelease": false,

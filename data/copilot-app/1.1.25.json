@@ -8,7 +8,9 @@
   "body_markdown": "### Fixed\n\n- Existing local sessions in folders containing multiple repositories now reopen normally instead of incorrectly showing Worktree missing.",
   "body_html": null,
   "categories": [],
-  "copilot_mentions": [],
+  "copilot_mentions": [
+    "- Existing local sessions in folders containing multiple repositories now reopen normally instead of incorrectly showing Worktree missing."
+  ],
   "prerelease": false,
   "fetched_at": "2026-12-02T18:22:14Z",
   "schema_version": 1
