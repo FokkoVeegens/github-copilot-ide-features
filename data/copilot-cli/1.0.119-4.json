@@ -1,0 +1,26 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.119-4",
+  "release_date": "2026-12-02",
+  "title": "1.0.119-4",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119-4",
+  "source": "api",
+  "body_markdown": "**Added**\n- Enable the Change session directory tool in Settings to let the agent move the session's tools to another existing directory mid-session without reloading project configuration.\n\n**Fixed**\n- Plugin updates report which plugins changed and which are already up to date, without reinstalling unchanged plugins.\n- Prevent request failures when Auto selects a model that isn't listed in the current session and requires a different API endpoint.\n- Prevent an editor shortcut pressed with /restart from opening an external editor over the restarted CLI.\n- Press Up to recall, newest first, prompts you submitted with Enter and canceled with Ctrl+C before they were sent.\n- Press Esc to close /settings after saving without waiting for MCP servers to reconnect. /mcp shows which servers are restarting.\n- The concise transcript shows tool calls as awaiting approval instead of making them look like they are already running.\n- Managed plugins from local directories no longer show redundant installation notices during update checks.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Enable the Change session directory tool in Settings to let the agent move the session's tools to another existing directory mid-session without reloading project configuration.",
+    "**Fixed**",
+    "- Plugin updates report which plugins changed and which are already up to date, without reinstalling unchanged plugins.",
+    "- Prevent request failures when Auto selects a model that isn't listed in the current session and requires a different API endpoint.",
+    "- Prevent an editor shortcut pressed with /restart from opening an external editor over the restarted CLI.",
+    "- Press Up to recall, newest first, prompts you submitted with Enter and canceled with Ctrl+C before they were sent.",
+    "- Press Esc to close /settings after saving without waiting for MCP servers to reconnect. /mcp shows which servers are restarting.",
+    "- The concise transcript shows tool calls as awaiting approval instead of making them look like they are already running.",
+    "- Managed plugins from local directories no longer show redundant installation notices during update checks."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-04T15:50:58Z",
+  "schema_version": 1
+}

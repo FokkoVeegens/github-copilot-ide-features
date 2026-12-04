@@ -1,0 +1,26 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.120-1",
+  "release_date": "2026-12-02",
+  "title": "1.0.120-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-1",
+  "source": "api",
+  "body_markdown": "**Added**\n- Add the repeatable `--extension-preload` flag to load trusted Node.js modules before extensions start in local CLI sessions.\n- Use `--blind` with `--model` to hide the selected model in the terminal during blind evaluations.\n\n**Fixed**\n- MCP servers allowed by a recent registry policy stay available when GitHub API rate limits prevent the CLI from refreshing that policy.\n- Up and Down keep navigating shell command history after you move the cursor with Home, End, or Ctrl+A without editing the recalled command.\n- copilot -p --silent prints only the agent's response, no longer a sub-agent's reply ahead of it\n- Pressing Ctrl+C or sending SIGTERM while Copilot CLI creates its session, finds the last session for `--continue`, or resumes a session no longer reports a launch error with exit status 1.\n- Editing entries in /settings preserves other entries saved after the editor opened, such as plugins enabled in another session.\n- Prevent `copilot -p` from exiting before it delivers the final reply when a background agent finishes and the main agent resumes work.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Add the repeatable `--extension-preload` flag to load trusted Node.js modules before extensions start in local CLI sessions.",
+    "- Use `--blind` with `--model` to hide the selected model in the terminal during blind evaluations.",
+    "**Fixed**",
+    "- MCP servers allowed by a recent registry policy stay available when GitHub API rate limits prevent the CLI from refreshing that policy.",
+    "- Up and Down keep navigating shell command history after you move the cursor with Home, End, or Ctrl+A without editing the recalled command.",
+    "- copilot -p --silent prints only the agent's response, no longer a sub-agent's reply ahead of it",
+    "- Pressing Ctrl+C or sending SIGTERM while Copilot CLI creates its session, finds the last session for `--continue`, or resumes a session no longer reports a launch error with exit status 1.",
+    "- Editing entries in /settings preserves other entries saved after the editor opened, such as plugins enabled in another session.",
+    "- Prevent `copilot -p` from exiting before it delivers the final reply when a background agent finishes and the main agent resumes work."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-04T15:50:58Z",
+  "schema_version": 1
+}
