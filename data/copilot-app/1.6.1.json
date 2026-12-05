@@ -1,0 +1,17 @@
+{
+  "ide": "copilot-app",
+  "version": "1.6.1",
+  "release_date": "2026-12-04",
+  "title": "v1.6.1 · Stable",
+  "url": "https://github.com/github/app/releases/tag/v1.6.1",
+  "source": "api_fallback",
+  "body_markdown": "## What's new in v1.6.1\r\n\r\nFixes packaging issue specifically for Linux (AppImage) on the v1.6.0 release.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "Fixes packaging issue specifically for Linux (AppImage) on the v1.6.0 release."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-04T16:24:36Z",
+  "schema_version": 1
+}

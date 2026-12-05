@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.6.1",
+    "release_date": "2026-12-04",
+    "filename": "1.6.1.json"
+  },
+  {
+    "version": "1.6.0",
+    "release_date": "2026-12-03",
+    "filename": "1.6.0.json"
+  },
+  {
     "version": "1.5.0",
     "release_date": "2026-11-23",
     "filename": "1.5.0.json"
