@@ -1,0 +1,28 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.120-2",
+  "release_date": "2026-12-03",
+  "title": "1.0.120-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120-2",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Prevent duplicate MCP policy warnings when a plugin reload overlaps a directory change with `/cd`.\n- Non-interactive runs with --remote now warn on stderr that remote control requires an interactive session, without changing stdout.\n- `copilot sessions import` and `copilot memories import` accept JSONL files with version 1 written as `1.0` or `1e0`.\n- After you stop Autopilot, your next message includes the exit status of background commands that finish afterward, even if they produce no output.\n- Keep messages in order when you send a follow-up before the first prompt starts. Enter steers the first prompt's turn, and Ctrl+Q queues the follow-up behind it.\n- Keep the current /search match selected and update its position in the results when rows above it expand or collapse.\n- `copilot instruction list` now shows external instruction files that sessions load even when their `excludeAgent` string contains commas or surrounding whitespace.\n- Copilot CLI automatically recovers from authorization errors caused by a plan change, so you can keep sending prompts and using /model without signing in again.\n- On Windows, stopping a Codespaces tunnel no longer opens a console window when Copilot CLI is running without a console.\n\n**Removed**\n- Remove the option to switch back to the classic interactive transcript. The CLI now always uses the concise transcript, even if CONCISE_TRANSCRIPT is set to false.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Prevent duplicate MCP policy warnings when a plugin reload overlaps a directory change with `/cd`.",
+    "- Non-interactive runs with --remote now warn on stderr that remote control requires an interactive session, without changing stdout.",
+    "- `copilot sessions import` and `copilot memories import` accept JSONL files with version 1 written as `1.0` or `1e0`.",
+    "- After you stop Autopilot, your next message includes the exit status of background commands that finish afterward, even if they produce no output.",
+    "- Keep messages in order when you send a follow-up before the first prompt starts. Enter steers the first prompt's turn, and Ctrl+Q queues the follow-up behind it.",
+    "- Keep the current /search match selected and update its position in the results when rows above it expand or collapse.",
+    "- `copilot instruction list` now shows external instruction files that sessions load even when their `excludeAgent` string contains commas or surrounding whitespace.",
+    "- Copilot CLI automatically recovers from authorization errors caused by a plan change, so you can keep sending prompts and using /model without signing in again.",
+    "- On Windows, stopping a Codespaces tunnel no longer opens a console window when Copilot CLI is running without a console.",
+    "**Removed**",
+    "- Remove the option to switch back to the classic interactive transcript. The CLI now always uses the concise transcript, even if CONCISE_TRANSCRIPT is set to false."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-04T15:50:58Z",
+  "schema_version": 1
+}

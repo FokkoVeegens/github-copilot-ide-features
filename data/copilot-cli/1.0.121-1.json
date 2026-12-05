@@ -1,0 +1,30 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.121-1",
+  "release_date": "2026-12-03",
+  "title": "1.0.121-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121-1",
+  "source": "api",
+  "body_markdown": "**Added**\n- Use the new `transparentBackground` setting in `/settings` to keep your terminal's background and transparency while using the GitHub theme.\n\n**Fixed**\n- Path approval now reports sandbox startup failures immediately and keeps the current session's sandbox policy unchanged.\n- Plugins from auto-updating marketplaces update in the same CLI session when you choose to trust and remember a new folder.\n- Markdown exports and gists of Copilot Fusion sessions no longer include empty sections that show only a timestamp.\n- Show /refine results or recovered drafts in the timeline instead of filling an unrelated session's input box after you close the original session or clear it and switch away.\n- `/restart` restores sessions and MCP servers when `--additional-mcp-config` is supplied through shell process substitution (`@<(...)`).\n- Keep sessions visible while their host reconnects, and refresh the list as soon as the connection returns.\n- Keep recurring /every cron schedules on time after your Mac wakes from sleep\n- In plan mode, Assisted Permissions no longer treats a request to make changes, such as creating a Git branch, as approval to proceed.\n- Commands that create, modify, or delete Git branches or tags follow normal shell approval rules instead of being treated as read-only.\n- Autopilot with Assisted Permissions continues to review unrelated tool calls after automatically denying a subagent's tool call.\n- Restore colors and formatting in hook progress messages when CLI color output is enabled",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Use the new `transparentBackground` setting in `/settings` to keep your terminal's background and transparency while using the GitHub theme.",
+    "**Fixed**",
+    "- Path approval now reports sandbox startup failures immediately and keeps the current session's sandbox policy unchanged.",
+    "- Plugins from auto-updating marketplaces update in the same CLI session when you choose to trust and remember a new folder.",
+    "- Markdown exports and gists of Copilot Fusion sessions no longer include empty sections that show only a timestamp.",
+    "- Show /refine results or recovered drafts in the timeline instead of filling an unrelated session's input box after you close the original session or clear it and switch away.",
+    "- `/restart` restores sessions and MCP servers when `--additional-mcp-config` is supplied through shell process substitution (`@<(...)`).",
+    "- Keep sessions visible while their host reconnects, and refresh the list as soon as the connection returns.",
+    "- Keep recurring /every cron schedules on time after your Mac wakes from sleep",
+    "- In plan mode, Assisted Permissions no longer treats a request to make changes, such as creating a Git branch, as approval to proceed.",
+    "- Commands that create, modify, or delete Git branches or tags follow normal shell approval rules instead of being treated as read-only.",
+    "- Autopilot with Assisted Permissions continues to review unrelated tool calls after automatically denying a subagent's tool call.",
+    "- Restore colors and formatting in hook progress messages when CLI color output is enabled"
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-04T15:50:58Z",
+  "schema_version": 1
+}

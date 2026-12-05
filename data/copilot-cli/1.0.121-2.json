@@ -1,0 +1,21 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.121-2",
+  "release_date": "2026-12-04",
+  "title": "1.0.121-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121-2",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Show follow-up questions that previously failed to appear when models such as Gemini used uppercase field types.\n- Show rate-limit reset times 24 hours or more away in your local time zone instead of UTC.\n- Keep background sub-agents available after /restart when no unfinished work in the current session needs to be stopped\n- MCP servers stay connected when list-change subscription recovery is refused, so tools remain available.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Show follow-up questions that previously failed to appear when models such as Gemini used uppercase field types.",
+    "- Show rate-limit reset times 24 hours or more away in your local time zone instead of UTC.",
+    "- Keep background sub-agents available after /restart when no unfinished work in the current session needs to be stopped",
+    "- MCP servers stay connected when list-change subscription recovery is refused, so tools remain available."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-04T15:50:58Z",
+  "schema_version": 1
+}
