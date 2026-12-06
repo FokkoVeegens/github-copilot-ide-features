@@ -5,6 +5,21 @@
     "filename": "1.0.121-2.json"
   },
   {
+    "version": "1.0.121",
+    "release_date": "2026-12-04",
+    "filename": "1.0.121.json"
+  },
+  {
+    "version": "1.0.122-0",
+    "release_date": "2026-12-04",
+    "filename": "1.0.122-0.json"
+  },
+  {
+    "version": "1.0.122-1",
+    "release_date": "2026-12-04",
+    "filename": "1.0.122-1.json"
+  },
+  {
     "version": "1.0.120-2",
     "release_date": "2026-12-03",
     "filename": "1.0.120-2.json"
