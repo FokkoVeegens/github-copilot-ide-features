@@ -1,0 +1,28 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.122-1",
+  "release_date": "2026-12-04",
+  "title": "1.0.122-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.122-1",
+  "source": "api",
+  "body_markdown": "**Added**\n- Allow organizations to permit allow-all mode only with mandatory sandbox enforcement, while keeping external tools separately authorized\n\n**Improved**\n- Update Browser Use to 0.3.0 with browser profile names in prompts, more reliable iframe and screenshot handling, and fixed back/forward navigation\n- On Windows, Microsoft Entra sign-in windows show which MCP server is requesting sign-in.\n\n**Fixed**\n- Local sessions keep the Copilot Fusion tier pinned by your organization when you attach from the Sessions tab.\n- When you stop a foreground subagent from /tasks, the transcript shows its active tool calls as interrupted rather than still running, even after resuming the session.\n- `/lsp list` shows the project-configured language server when it overrides a user-configured server with the same name.\n- `/restart` preserves AI credit limits set or removed with `/limits` before the session's first prompt, even when session sync is off.\n- When Copilot starts in plan mode, it warns if it can't use your configured plan model and keeps using the session model.\n- Keep terminal status from showing Autopilot as running or completed after you cancel it between turns.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Allow organizations to permit allow-all mode only with mandatory sandbox enforcement, while keeping external tools separately authorized",
+    "**Improved**",
+    "- Update Browser Use to 0.3.0 with browser profile names in prompts, more reliable iframe and screenshot handling, and fixed back/forward navigation",
+    "- On Windows, Microsoft Entra sign-in windows show which MCP server is requesting sign-in.",
+    "**Fixed**",
+    "- Local sessions keep the Copilot Fusion tier pinned by your organization when you attach from the Sessions tab.",
+    "- When you stop a foreground subagent from /tasks, the transcript shows its active tool calls as interrupted rather than still running, even after resuming the session.",
+    "- `/lsp list` shows the project-configured language server when it overrides a user-configured server with the same name.",
+    "- `/restart` preserves AI credit limits set or removed with `/limits` before the session's first prompt, even when session sync is off.",
+    "- When Copilot starts in plan mode, it warns if it can't use your configured plan model and keeps using the session model.",
+    "- Keep terminal status from showing Autopilot as running or completed after you cancel it between turns."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-06T16:18:36Z",
+  "schema_version": 1
+}
