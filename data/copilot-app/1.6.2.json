@@ -1,0 +1,17 @@
+{
+  "ide": "copilot-app",
+  "version": "1.6.2",
+  "release_date": "2026-12-05",
+  "title": "v1.6.2",
+  "url": "https://github.com/github/app/releases/tag/v1.6.2",
+  "source": "api",
+  "body_markdown": "### Removed\n\n- WSL sessions no longer show a notice above the composer about not being synced to GitHub.com session history",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- WSL sessions no longer show a notice above the composer about not being synced to GitHub.com session history"
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-06T16:35:50Z",
+  "schema_version": 1
+}
