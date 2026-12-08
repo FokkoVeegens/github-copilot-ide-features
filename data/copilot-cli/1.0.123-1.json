@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.123-1",
+  "release_date": "2026-12-07",
+  "title": "1.0.123-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-1",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Let agents load, inspect, configure, select, and navigate Session Log Viewer canvases\n\n**Fixed**\n- When the content filter stops a reply, the notice that the model returned no content now appears once instead of repeating.\n- Keep distinct pytest warnings and tracebacks in compacted shell output, even when they share the same first line.\n- Show failed tool calls and their error messages in `copilot -p` output and the raw transcript when a tool receives a non-text value where it expects text.\n- Apply normal permission checks when Copilot accesses internal session files instead of automatically trusting them as workspace files.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Let agents load, inspect, configure, select, and navigate Session Log Viewer canvases",
+    "**Fixed**",
+    "- When the content filter stops a reply, the notice that the model returned no content now appears once instead of repeating.",
+    "- Keep distinct pytest warnings and tracebacks in compacted shell output, even when they share the same first line.",
+    "- Show failed tool calls and their error messages in `copilot -p` output and the raw transcript when a tool receives a non-text value where it expects text.",
+    "- Apply normal permission checks when Copilot accesses internal session files instead of automatically trusting them as workspace files."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-08T19:27:57Z",
+  "schema_version": 1
+}
