@@ -1,0 +1,27 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.123-2",
+  "release_date": "2026-12-08",
+  "title": "1.0.123-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.123-2",
+  "source": "api",
+  "body_markdown": "**Improved**\n- On supported Windows hosts, retry sandbox creation with narrower permissions when IT policy blocks it.\n- When the sandbox blocks a command partway through, you can add the path and let Copilot continue without re-running the steps that already ran, and Copilot is told what happened\n\n**Fixed**\n- The footer no longer flashes the previous branch's pull request number or check counts when you switch branches or repositories.\n- Keep valid generated session titles like \"Bold Title in Android Apps\", both when naming a new session and when running `/rename` without a name.\n- On Linux and macOS, Copilot can find and open files with literal backslashes in their names even when glob and grep results are summarized.\n- In sandboxed CLI sessions, grep and glob can now search extension SDK files and other session paths that were already readable with view.\n- Steering the main conversation no longer causes sub-agents to stop waiting for their shell commands to finish, even if the main turn was waiting on an agent.\n- Granting folder trust for the current session no longer triggers a false managed policy warning or leaves an extra session behind when resuming.\n- Clear the Working indicator when a response finishes, even after conversation compaction.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- On supported Windows hosts, retry sandbox creation with narrower permissions when IT policy blocks it.",
+    "- When the sandbox blocks a command partway through, you can add the path and let Copilot continue without re-running the steps that already ran, and Copilot is told what happened",
+    "**Fixed**",
+    "- The footer no longer flashes the previous branch's pull request number or check counts when you switch branches or repositories.",
+    "- Keep valid generated session titles like \"Bold Title in Android Apps\", both when naming a new session and when running `/rename` without a name.",
+    "- On Linux and macOS, Copilot can find and open files with literal backslashes in their names even when glob and grep results are summarized.",
+    "- In sandboxed CLI sessions, grep and glob can now search extension SDK files and other session paths that were already readable with view.",
+    "- Steering the main conversation no longer causes sub-agents to stop waiting for their shell commands to finish, even if the main turn was waiting on an agent.",
+    "- Granting folder trust for the current session no longer triggers a false managed policy warning or leaves an extra session behind when resuming.",
+    "- Clear the Working indicator when a response finishes, even after conversation compaction."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-08T19:27:57Z",
+  "schema_version": 1
+}
