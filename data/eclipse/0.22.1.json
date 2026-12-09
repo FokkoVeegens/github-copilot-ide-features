@@ -1,0 +1,17 @@
+{
+  "ide": "eclipse",
+  "version": "0.22.1",
+  "release_date": "2026-12-07",
+  "title": "0.22.1 - 20261207",
+  "url": "https://github.com/microsoft/copilot-for-eclipse/releases/tag/0.22.1",
+  "source": "api",
+  "body_markdown": "## 0.22.1\n### Added\n- Support the organization-managed Copilot Access plan and quota presentation. [PR#531](https://github.com/microsoft/copilot-for-eclipse/pull/531)\n### Fixed\n- Replace expired Copilot settings, billing, and documentation links. [PR#533](https://github.com/microsoft/copilot-for-eclipse/pull/533)",
+  "body_html": "## 0.22.1\r\n### Added\r\n- Support the organization-managed Copilot Access plan and quota presentation. [PR#531](https://github.com/microsoft/copilot-for-eclipse/pull/531)\r\n\r\n### Fixed\r\n- Replace expired Copilot settings, billing, and documentation links. [PR#533](https://github.com/microsoft/copilot-for-eclipse/pull/533)",
+  "categories": [],
+  "copilot_mentions": [
+    "- Support the organization-managed Copilot Access plan and quota presentation. [PR#531](https://github.com/microsoft/copilot-for-eclipse/pull/531)",
+    "- Replace expired Copilot settings, billing, and documentation links. [PR#533](https://github.com/microsoft/copilot-for-eclipse/pull/533)"
+  ],
+  "fetched_at": "2026-12-08T18:35:13Z",
+  "schema_version": 1
+}
