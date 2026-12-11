@@ -71,6 +71,7 @@ tests/                       – pytest test suite
 ```
 
 Fetcher endpoints are configured centrally in [config/ides.yml](config/ides.yml), including `source_url` and any per-IDE URL templates or canonical plugin URLs needed by a fetcher.
+The Visual Studio 2026 fetcher uses `history_url` to resolve dates missing from release notes.
 
 ### Index files
 
