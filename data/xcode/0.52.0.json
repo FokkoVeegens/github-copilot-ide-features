@@ -1,0 +1,24 @@
+{
+  "ide": "xcode",
+  "version": "0.52.0",
+  "xcode_era": "xcode-latest",
+  "release_date": "2026-12-10",
+  "title": "GitHub Copilot for Xcode 0.52.0 – Xcode latest releases",
+  "url": "https://raw.githubusercontent.com/github/CopilotForXcode/main/CHANGELOG.md",
+  "source": "html",
+  "body_markdown": "### Added\n- Support for the Copilot Access organization plan across quota views, usage warnings, and monthly budget notifications.\n- Confirmation prompt with target URLs and session-scoped auto-approval for the webpage fetch tool in Agent mode.\n- Discount percentage display for the Auto model in the model picker when available.\n\n### Changed\n- Opening Accessibility settings now reveals `GitHub Copilot for Xcode Extension.app` in Finder for easier drag-and-drop setup, with a link to the macOS 27.3+ setup guide.\n- Added accessibility metadata for chat controls, including mode and model pickers, context toggles, and disclaimer links.\n- Updated the Copilot language server from 1.523.3 to 1.574.3.\n\n### Fixed\n- Fixed broken `aka.ms` help and settings links by replacing them with direct GitHub URLs.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "- Support for the Copilot Access organization plan across quota views, usage warnings, and monthly budget notifications.",
+    "- Confirmation prompt with target URLs and session-scoped auto-approval for the webpage fetch tool in Agent mode.",
+    "- Discount percentage display for the Auto model in the model picker when available.",
+    "- Opening Accessibility settings now reveals `GitHub Copilot for Xcode Extension.app` in Finder for easier drag-and-drop setup, with a link to the macOS 27.3+ setup guide.",
+    "- Added accessibility metadata for chat controls, including mode and model pickers, context toggles, and disclaimer links.",
+    "- Updated the Copilot language server from 1.523.3 to 1.574.3.",
+    "- Fixed broken `aka.ms` help and settings links by replacing them with direct GitHub URLs."
+  ],
+  "prerelease": false,
+  "fetched_at": "2026-12-11T23:52:28Z",
+  "schema_version": 1
+}
