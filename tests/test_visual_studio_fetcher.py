@@ -13,6 +13,7 @@ _IDE_CONFIG = {
     "fetcher": "visual_studio",
     "start_version": "17.14.0",
     "source_url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes",
+    "history_url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-history",
 }
 
 _FAKE_HTML = """\
@@ -93,6 +94,43 @@ class TestFetch:
             fetch(config)
 
         assert mock_get_text.call_args.args[0] == "https://example.test/visual-studio-2026"
+        mock_get_text.assert_called_once_with(config["source_url"], use_auth=False)
+
+    def test_missing_dates_use_stable_release_history_once(self):
+        notes = """
+        <h2>Version 18.12.2</h2><h3>Security Advisory Notices</h3><p>Fixes.</p>
+        <h2>Version 18.12.1</h2><p>Other fixes.</p>
+        <h2>Version 18.12.0</h2><p>Released on November 10, 2026.</p>
+        """
+        history = """
+        <table>
+          <tr><th>Channel</th><th>Version</th><th>Release date</th></tr>
+          <tr><td>Preview</td><td>18.12.2</td><td>December 1, 2026</td></tr>
+          <tr><td>Stable</td><td><a>18.12.2</a></td><td>December 8, 2026</td></tr>
+          <tr><td>Stable</td><td>18.12.1</td><td>November 17, 2026</td></tr>
+          <tr><td>Stable</td><td>18.12.0</td><td>November 9, 2026</td></tr>
+        </table>
+        """
+        with patch("scripts.fetchers.visual_studio.get_text", side_effect=[notes, history]) as get_text:
+            results = fetch(_IDE_CONFIG)
+
+        assert [(item["version"], item["release_date"]) for item in results] == [
+            ("18.12.2", "2026-12-08"),
+            ("18.12.1", "2026-11-17"),
+            ("18.12.0", "2026-11-10"),
+        ]
+        assert "Security Advisory Notices" in results[0]["body_markdown"]
+        assert get_text.call_count == 2
+        get_text.assert_any_call(_IDE_CONFIG["history_url"], use_auth=False)
+
+    def test_missing_date_without_history_match_raises(self):
+        notes = "<h2>Version 18.12.2</h2><p>Security fixes.</p>"
+        history = "<table><tr><td>Preview</td><td>18.12.2</td><td>December 8, 2026</td></tr></table>"
+        with (
+            patch("scripts.fetchers.visual_studio.get_text", side_effect=[notes, history]),
+            pytest.raises(ValueError, match="Could not find release date"),
+        ):
+            fetch(_IDE_CONFIG)
 
     def test_missing_source_url_raises(self):
         config = dict(_IDE_CONFIG)

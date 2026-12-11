@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from collections.abc import Callable
 from datetime import datetime
 
 from bs4 import BeautifulSoup, Tag
@@ -71,6 +72,7 @@ def split_version_sections(
     heading_tags: tuple[str, ...],
     version_pattern: str,
     date_pattern: str,
+    fallback_date: Callable[[str], str | None] | None = None,
 ) -> list[dict[str, str]]:
     """Split a release-notes page into version sections.
 
@@ -107,14 +109,19 @@ def split_version_sections(
 
         if date_match is None:
             date_match = date_re.search(heading_text)
-        if date_match is None:
+        release_date = (
+            normalize_human_date(date_match.group("date"))
+            if date_match
+            else fallback_date(version_match.group("version")) if fallback_date else None
+        )
+        if release_date is None:
             raise ValueError(f"Could not find release date for section {heading_text!r}")
 
         sections.append(
             {
                 "version": version_match.group("version"),
                 "title": heading_text,
-                "release_date": normalize_human_date(date_match.group("date")),
+                "release_date": release_date,
                 "body_html": "\n".join(body_parts).strip(),
             }
         )

@@ -2,11 +2,14 @@
 
 from __future__ import annotations
 
+from functools import lru_cache
+
+from bs4 import BeautifulSoup
 from packaging.version import Version
 
 from scripts.common.config import require_config_value
 from scripts.common.extract import extract_copilot_mentions, html_to_markdown
-from scripts.common.html_split import split_version_sections
+from scripts.common.html_split import normalize_human_date, split_version_sections
 from scripts.common.http import get_text
 
 _RELEASE_SECTION_VERSION_RE = (
@@ -31,12 +34,28 @@ def fetch(ide_config: dict) -> list[dict]:
     source_url = require_config_value(ide_config, "source_url")
     start_version = ide_config.get("start_version")
 
+    @lru_cache(maxsize=1)
+    def history_dates() -> dict[str, str]:
+        history_url = require_config_value(ide_config, "history_url")
+        history_html = get_text(history_url, use_auth=False)
+        soup = BeautifulSoup(history_html, "lxml")
+        dates = {}
+        for row in soup.select("table tr"):
+            cells = [cell.get_text(" ", strip=True) for cell in row.find_all("td")]
+            if len(cells) >= 3 and cells[0].lower() == "stable":
+                try:
+                    dates[_normalize_version(cells[1])] = normalize_human_date(cells[2])
+                except ValueError:
+                    continue
+        return dates
+
     html = get_text(source_url, use_auth=False)
     sections = split_version_sections(
         html,
         heading_tags=("h2", "h3"),
         version_pattern=_RELEASE_SECTION_VERSION_RE,
         date_pattern=r"Released(?:\s+on)?\s+(?P<date>[A-Za-z]+\s+\d{1,2}(?:st|nd|rd|th)?,\s+\d{4})",
+        fallback_date=lambda version: history_dates().get(_normalize_version(version)),
     )
 
     results: list[dict] = []

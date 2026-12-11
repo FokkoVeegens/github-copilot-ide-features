@@ -64,6 +64,7 @@ ides:
     fetcher: visual_studio
     start_version: "17.14.0"
     source_url: https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes
+    history_url: https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-history
 
   - id: visual-studio-2022
     name: Visual Studio 2022
