@@ -1,0 +1,33 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.126-0",
+  "release_date": "2026-12-11",
+  "title": "1.0.126-0",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-0",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Sandbox errors explain how to recover from unset or empty variables in denied paths, and /sandbox shows how to escape a literal $ as $$ when editing a denied path.\n- Sandboxed shells now always isolate `GH_CONFIG_DIR` on all platforms (fixing `gh --version` on Windows with `sandbox.auth.gh` off) and deny overlapping grants to existing host `gh` config files. Users who previously relied on a readable `GH_CONFIG_DIR` with `sandbox.auth.gh` off must enable `sandbox.auth.gh: true` for GitHub CLI authentication. On Windows hosts that cannot enforce `deniedPaths`, launching from `%USERPROFILE%` with an existing `%APPDATA%\\GitHub CLI` directory now fails closed; launch from a project directory or update Windows.\n- Log out of an unavailable saved account directly from `/user switch` without changing which other account is active.\n\n**Fixed**\n- Copilot Fusion uses earlier tool results when revising a response, helping it avoid repeating work such as starting a second worker for the same task.\n- PowerShell commands on Windows report accurate exit codes in Constrained Language mode and still run if a shell initialization script fails.\n- Copilot Fusion shows its fallback warning below the prompt it applies to, even when a model catalog warning appears during the turn.\n- Sandbox errors now identify when host rules block a destination based on its resolved IP address, instead of incorrectly reporting a network reachability restriction.\n- On Windows, sandboxed commands can run workspace Python virtual environments backed by trusted system-wide CPython installs, even when the base interpreter is not on PATH.\n- On macOS, local Git commands such as `git status` work in the sandbox even when Git and GitHub CLI authentication are disabled.\n- A permission prompt that must be scrolled to the end before approving no longer shows its Yes as the highlighted, selectable answer while Enter and 1 do nothing; it is drawn like the other unavailable answers until the end is reached.\n- The mouse wheel over a permission prompt that must be scrolled to the end before approving now scrolls its content, so approval can be unlocked without a Page Down key.\n- Prevent unresponsive MCP server sign-ins and token refreshes from leaving the CLI waiting indefinitely.\n- Keep highlighted text readable on light terminal backgrounds when a busy startup delays color detection.\n- Assisted Permissions asks for approval less often for eligible Git pushes alongside commands like `git ls-remote`, or when PowerShell merges error output into standard output.\n- Assisted Permissions can automatically approve safe file listings that use shell wildcards, reducing unnecessary approval prompts.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Sandbox errors explain how to recover from unset or empty variables in denied paths, and /sandbox shows how to escape a literal $ as $$ when editing a denied path.",
+    "- Sandboxed shells now always isolate `GH_CONFIG_DIR` on all platforms (fixing `gh --version` on Windows with `sandbox.auth.gh` off) and deny overlapping grants to existing host `gh` config files. Users who previously relied on a readable `GH_CONFIG_DIR` with `sandbox.auth.gh` off must enable `sandbox.auth.gh: true` for GitHub CLI authentication. On Windows hosts that cannot enforce `deniedPaths`, launching from `%USERPROFILE%` with an existing `%APPDATA%\\GitHub CLI` directory now fails closed; launch from a project directory or update Windows.",
+    "- Log out of an unavailable saved account directly from `/user switch` without changing which other account is active.",
+    "**Fixed**",
+    "- Copilot Fusion uses earlier tool results when revising a response, helping it avoid repeating work such as starting a second worker for the same task.",
+    "- PowerShell commands on Windows report accurate exit codes in Constrained Language mode and still run if a shell initialization script fails.",
+    "- Copilot Fusion shows its fallback warning below the prompt it applies to, even when a model catalog warning appears during the turn.",
+    "- Sandbox errors now identify when host rules block a destination based on its resolved IP address, instead of incorrectly reporting a network reachability restriction.",
+    "- On Windows, sandboxed commands can run workspace Python virtual environments backed by trusted system-wide CPython installs, even when the base interpreter is not on PATH.",
+    "- On macOS, local Git commands such as `git status` work in the sandbox even when Git and GitHub CLI authentication are disabled.",
+    "- A permission prompt that must be scrolled to the end before approving no longer shows its Yes as the highlighted, selectable answer while Enter and 1 do nothing; it is drawn like the other unavailable answers until the end is reached.",
+    "- The mouse wheel over a permission prompt that must be scrolled to the end before approving now scrolls its content, so approval can be unlocked without a Page Down key.",
+    "- Prevent unresponsive MCP server sign-ins and token refreshes from leaving the CLI waiting indefinitely.",
+    "- Keep highlighted text readable on light terminal backgrounds when a busy startup delays color detection.",
+    "- Assisted Permissions asks for approval less often for eligible Git pushes alongside commands like `git ls-remote`, or when PowerShell merges error output into standard output.",
+    "- Assisted Permissions can automatically approve safe file listings that use shell wildcards, reducing unnecessary approval prompts."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T00:23:50Z",
+  "schema_version": 1
+}

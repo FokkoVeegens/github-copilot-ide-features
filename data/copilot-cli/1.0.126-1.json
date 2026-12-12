@@ -1,0 +1,22 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.126-1",
+  "release_date": "2026-12-11",
+  "title": "1.0.126-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-1",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Show server-provided explanations for connection failures when adding a remote MCP server with /mcp add.\n- Reduce delays on the next prompt after your computer wakes from sleep or briefly loses its network connection.\n- Installing or updating a plugin from a large marketplace no longer fails because the marketplace refresh stopped Git's checkout after 10 seconds without output; the checkout now gets the same 60 seconds as clone and fetch.\n- Assisted Permissions can resume automatic approvals when its approval models become available again, without restarting the CLI session.\n- Autopilot with Assisted Permissions no longer incorrectly blocks unrelated tool calls after certain automatic denials.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Show server-provided explanations for connection failures when adding a remote MCP server with /mcp add.",
+    "- Reduce delays on the next prompt after your computer wakes from sleep or briefly loses its network connection.",
+    "- Installing or updating a plugin from a large marketplace no longer fails because the marketplace refresh stopped Git's checkout after 10 seconds without output; the checkout now gets the same 60 seconds as clone and fetch.",
+    "- Assisted Permissions can resume automatic approvals when its approval models become available again, without restarting the CLI session.",
+    "- Autopilot with Assisted Permissions no longer incorrectly blocks unrelated tool calls after certain automatic denials."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T00:23:50Z",
+  "schema_version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.125-1",
+  "release_date": "2026-12-10",
+  "title": "1.0.125-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-1",
+  "source": "api",
+  "body_markdown": "**Added**\n- Add `copilot sessions list` to list local or remote sessions without opening the interactive CLI, with `--json` output for scripts.\n\n**Improved**\n- When you add a user-level filesystem rule in /sandbox with a native absolute path, only the operating system running Copilot is selected by default.\n- In `/sandbox` -> Filesystem, user-level paths configured in `common` now appear without an OS trailer, while per-OS entries continue to show their target operating systems.\n\n**Fixed**\n- Fix pasting into answer fields in Copilot's question dialogs with Ctrl+V, Alt+V, or Super+V.\n- Keep enforcing your organization's Copilot policy in prompt mode when a policy refresh fails and no cached policy is available.\n- Windows AppLocker publisher rules can now match the CLI's bundled ripgrep by product name and version.\n- Show the MCP sign-in URL when the CLI cannot open the browser at startup, so you can finish signing in manually.\n- When a session limit stops pending tool calls, choosing Cancel clears queued messages without showing a misleading prompt to retry.\n- Prevent premature conversation compaction when model catalog records are unavailable or omit previously learned token limits",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Add `copilot sessions list` to list local or remote sessions without opening the interactive CLI, with `--json` output for scripts.",
+    "**Improved**",
+    "- When you add a user-level filesystem rule in /sandbox with a native absolute path, only the operating system running Copilot is selected by default.",
+    "- In `/sandbox` -> Filesystem, user-level paths configured in `common` now appear without an OS trailer, while per-OS entries continue to show their target operating systems.",
+    "**Fixed**",
+    "- Fix pasting into answer fields in Copilot's question dialogs with Ctrl+V, Alt+V, or Super+V.",
+    "- Keep enforcing your organization's Copilot policy in prompt mode when a policy refresh fails and no cached policy is available.",
+    "- Windows AppLocker publisher rules can now match the CLI's bundled ripgrep by product name and version.",
+    "- Show the MCP sign-in URL when the CLI cannot open the browser at startup, so you can finish signing in manually.",
+    "- When a session limit stops pending tool calls, choosing Cancel clears queued messages without showing a misleading prompt to retry.",
+    "- Prevent premature conversation compaction when model catalog records are unavailable or omit previously learned token limits"
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T00:23:50Z",
+  "schema_version": 1
+}

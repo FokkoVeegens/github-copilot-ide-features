@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.124-3",
+  "release_date": "2026-12-09",
+  "title": "1.0.124-3",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-3",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Use `/sandbox` to view and edit filesystem rules for Windows, Linux, macOS, or all operating systems without changing rules for other targets\n\n**Fixed**\n- Keep chat input available when an approved project extension recovers without changes, instead of asking for approval again.\n- Warn when the selected model does not support the reasoning effort in settings.json, and show what the CLI uses instead.\n- A long-running session with enterprise managed settings no longer rejects the next prompt with \"Managed settings could not be confirmed.\" after a routine hourly policy refresh.\n- On Windows, plugin marketplace updates fail faster when a locked cache can't be replaced, without downloading a replacement they can't install.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Use `/sandbox` to view and edit filesystem rules for Windows, Linux, macOS, or all operating systems without changing rules for other targets",
+    "**Fixed**",
+    "- Keep chat input available when an approved project extension recovers without changes, instead of asking for approval again.",
+    "- Warn when the selected model does not support the reasoning effort in settings.json, and show what the CLI uses instead.",
+    "- A long-running session with enterprise managed settings no longer rejects the next prompt with \"Managed settings could not be confirmed.\" after a routine hourly policy refresh.",
+    "- On Windows, plugin marketplace updates fail faster when a locked cache can't be replaced, without downloading a replacement they can't install."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T00:23:50Z",
+  "schema_version": 1
+}

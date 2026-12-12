@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.125-4",
+  "release_date": "2026-12-11",
+  "title": "1.0.125-4",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-4",
+  "source": "api",
+  "body_markdown": "**Added**\n- Let ACP clients send follow-up messages to Copilot during an active turn without cancelling or restarting it\n\n**Fixed**\n- Keep your session on the GitHub account you switched to while reauthorizing a connector in your browser.\n- Gemini sessions no longer fail with HTTP 400 errors when connected MCP tools use certain complex parameter schemas.\n- `/chronicle reindex` no longer duplicates later messages or overwrites earlier ones in session history after a conversation rewind.\n- Claude responses finish promptly once the model is done, even if the server keeps the stream open.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Let ACP clients send follow-up messages to Copilot during an active turn without cancelling or restarting it",
+    "**Fixed**",
+    "- Keep your session on the GitHub account you switched to while reauthorizing a connector in your browser.",
+    "- Gemini sessions no longer fail with HTTP 400 errors when connected MCP tools use certain complex parameter schemas.",
+    "- `/chronicle reindex` no longer duplicates later messages or overwrites earlier ones in session history after a conversation rewind.",
+    "- Claude responses finish promptly once the model is done, even if the server keeps the stream open."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T00:23:50Z",
+  "schema_version": 1
+}
