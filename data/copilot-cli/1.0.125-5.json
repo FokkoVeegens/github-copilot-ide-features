@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.125-5",
+  "release_date": "2026-12-11",
+  "title": "1.0.125-5",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125-5",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Prevent duplicate policy revocation warnings when switching GitHub accounts in the CLI.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Prevent duplicate policy revocation warnings when switching GitHub accounts in the CLI."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T00:23:50Z",
+  "schema_version": 1
+}

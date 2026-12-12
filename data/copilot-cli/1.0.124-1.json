@@ -1,0 +1,29 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.124-1",
+  "release_date": "2026-12-08",
+  "title": "1.0.124-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-1",
+  "source": "api",
+  "body_markdown": "**Added**\n- Set `voice.language` to tell voice dictation which language to expect instead of relying on automatic detection.\n\n**Improved**\n- View images up to 20 MiB instead of the previous 10 MiB limit\n\n**Fixed**\n- Fix search progress labels and /share exports that could name a folder Copilot did not search.\n- Show interleaved reasoning and commentary in the correct order in the live timeline, matching what you see after resuming the session.\n- The CLI transcript no longer shows finished background commands as still running once their exit status is reported, even after you resume a session.\n- `/chronicle reindex` no longer skips an entire session when a crash cut the last record of its transcript inside a multibyte character.\n- The collapsed Search summary counts only matching lines, not surrounding context or separators.\n- Copilot is less likely to guess what's in an image it couldn't read or process.\n- /resume no longer lists an unnamed session you closed without sending a message because it was started with --allow-url or --allow-all-urls, or logged a startup warning.\n- On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible read-only commands when using Microsoft Store PowerShell or when PATH has an unused drive-relative entry.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Set `voice.language` to tell voice dictation which language to expect instead of relying on automatic detection.",
+    "**Improved**",
+    "- View images up to 20 MiB instead of the previous 10 MiB limit",
+    "**Fixed**",
+    "- Fix search progress labels and /share exports that could name a folder Copilot did not search.",
+    "- Show interleaved reasoning and commentary in the correct order in the live timeline, matching what you see after resuming the session.",
+    "- The CLI transcript no longer shows finished background commands as still running once their exit status is reported, even after you resume a session.",
+    "- `/chronicle reindex` no longer skips an entire session when a crash cut the last record of its transcript inside a multibyte character.",
+    "- The collapsed Search summary counts only matching lines, not surrounding context or separators.",
+    "- Copilot is less likely to guess what's in an image it couldn't read or process.",
+    "- /resume no longer lists an unnamed session you closed without sending a message because it was started with --allow-url or --allow-all-urls, or logged a startup warning.",
+    "- On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible read-only commands when using Microsoft Store PowerShell or when PATH has an unused drive-relative entry."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T00:23:50Z",
+  "schema_version": 1
+}

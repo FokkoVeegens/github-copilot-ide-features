@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.124-2",
+  "release_date": "2026-12-09",
+  "title": "1.0.124-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.124-2",
+  "source": "api",
+  "body_markdown": "**Added**\n- Use voice dictation to answer free-text prompts when Copilot asks a question or requests more information.\n\n**Improved**\n- Show assistant notes directly in the concise timeline without expanding tool calls\n- Set `COPILOT_BLIND_MODEL_LABEL` to display a custom label instead of \"Model hidden\" when running Copilot CLI with `--blind`.\n\n**Fixed**\n- The `/model plan` picker shows the Enter shortcut when you can select Copilot Fusion, even if your saved Fusion tier is unavailable.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Use voice dictation to answer free-text prompts when Copilot asks a question or requests more information.",
+    "**Improved**",
+    "- Show assistant notes directly in the concise timeline without expanding tool calls",
+    "- Set `COPILOT_BLIND_MODEL_LABEL` to display a custom label instead of \"Model hidden\" when running Copilot CLI with `--blind`.",
+    "**Fixed**",
+    "- The `/model plan` picker shows the Enter shortcut when you can select Copilot Fusion, even if your saved Fusion tier is unavailable."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T00:23:50Z",
+  "schema_version": 1
+}
