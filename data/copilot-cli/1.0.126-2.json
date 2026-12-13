@@ -1,0 +1,20 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.126-2",
+  "release_date": "2026-12-12",
+  "title": "1.0.126-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-2",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Keep automatic tool approval with --yolo disabled when a required managed settings refresh fails before any policy is loaded.\n- Fix conversation compaction failures when replaying tool searches with long argument names.\n- Press Backspace immediately after a pasted file path becomes an attachment to remove the attachment and restore the path as plain text.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Keep automatic tool approval with --yolo disabled when a required managed settings refresh fails before any policy is loaded.",
+    "- Fix conversation compaction failures when replaying tool searches with long argument names.",
+    "- Press Backspace immediately after a pasted file path becomes an attachment to remove the attachment and restore the path as plain text."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-12T23:00:55Z",
+  "schema_version": 1
+}
