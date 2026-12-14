@@ -7,4 +7,4 @@ lxml>=6.2.1
 markdownify>=1.2.4
 feedparser>=6.0.14
 pytest>=9.2.0
-ruff>=0.17.6
+ruff>=0.17.7
