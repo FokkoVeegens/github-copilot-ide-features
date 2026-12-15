@@ -1,0 +1,14 @@
+{
+  "ide": "visual-studio-2022",
+  "version": "17.14.47",
+  "release_date": "2026-12-14",
+  "title": "Version 17.14.47",
+  "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-notes",
+  "source": "html",
+  "body_markdown": "*Released December 14th, 2026*\n\n### Security Advisory Notices\n\n| Advisory | CVE | Description |\n| --- | --- | --- |\n| [CVE-2026-105519](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) | CVE-2026-105519 | Security fix for IIS Express in Visual Studio |\n\nThe Critical severity rating for [CVE-2026-105519](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519) applies to the parent Windows IIS vulnerability. It does not apply to IIS Express in Visual Studio. This out-of-band Visual Studio update contains the IIS Express fix.",
+  "body_html": "<p><em>Released December 14<sup>th</sup>, 2026</em></p>\n<h3 id=\"security-advisory-notices\">Security Advisory Notices</h3>\n<table>\n<thead>\n<tr>\n<th>Advisory</th>\n<th>CVE</th>\n<th>Description</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a data-linktype=\"external\" href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519\">CVE-2026-105519</a></td>\n<td>CVE-2026-105519</td>\n<td>Security fix for IIS Express in Visual Studio</td>\n</tr>\n</tbody>\n</table>\n<p>The Critical severity rating for <a data-linktype=\"external\" href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519\">CVE-2026-105519</a> applies to the parent Windows IIS vulnerability. It does not apply to IIS Express in Visual Studio. This out-of-band Visual Studio update contains the IIS Express fix.</p>",
+  "categories": [],
+  "copilot_mentions": [],
+  "fetched_at": "2026-12-15T02:42:37Z",
+  "schema_version": 1
+}
