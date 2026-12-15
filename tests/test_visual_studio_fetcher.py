@@ -123,14 +123,47 @@ class TestFetch:
         assert get_text.call_count == 2
         get_text.assert_any_call(_IDE_CONFIG["history_url"], use_auth=False)
 
-    def test_missing_date_without_history_match_raises(self):
-        notes = "<h2>Version 18.12.2</h2><p>Security fixes.</p>"
+    def test_missing_date_without_history_match_is_skipped(self, capsys):
+        notes = """
+        <h2>Version 18.12.2</h2><p>Security fixes.</p>
+        <h2>Version 18.12.1</h2><p>Released on November 17, 2026.</p>
+        """
         history = "<table><tr><td>Preview</td><td>18.12.2</td><td>December 8, 2026</td></tr></table>"
-        with (
-            patch("scripts.fetchers.visual_studio.get_text", side_effect=[notes, history]),
-            pytest.raises(ValueError, match="Could not find release date"),
-        ):
-            fetch(_IDE_CONFIG)
+        with patch("scripts.fetchers.visual_studio.get_text", side_effect=[notes, history]):
+            results = fetch(_IDE_CONFIG)
+
+        assert [(item["version"], item["release_date"]) for item in results] == [
+            ("18.12.1", "2026-11-17"),
+        ]
+        assert "Version 18.12.2" in capsys.readouterr().err
+
+    def test_missing_date_falls_back_to_ltsc_history(self):
+        notes = "<h2>Version 18.11.6</h2><p>Servicing fixes.</p>"
+        history = """
+        <table>
+          <tr><td>LTSC 18.11</td><td>18.11.6</td><td>December 14, 2026</td></tr>
+          <tr><td>Preview</td><td>18.11.6</td><td>December 1, 2026</td></tr>
+        </table>
+        """
+        with patch("scripts.fetchers.visual_studio.get_text", side_effect=[notes, history]):
+            results = fetch(_IDE_CONFIG)
+
+        assert [(item["version"], item["release_date"]) for item in results] == [
+            ("18.11.6", "2026-12-14"),
+        ]
+
+    def test_stable_history_date_wins_over_ltsc(self):
+        notes = "<h2>Version 18.11.4</h2><p>Fixes.</p>"
+        history = """
+        <table>
+          <tr><td>LTSC 18.11</td><td>18.11.4</td><td>November 11, 2026</td></tr>
+          <tr><td>Stable</td><td>18.11.4</td><td>November 10, 2026</td></tr>
+        </table>
+        """
+        with patch("scripts.fetchers.visual_studio.get_text", side_effect=[notes, history]):
+            results = fetch(_IDE_CONFIG)
+
+        assert results[0]["release_date"] == "2026-11-10"
 
     def test_missing_source_url_raises(self):
         config = dict(_IDE_CONFIG)

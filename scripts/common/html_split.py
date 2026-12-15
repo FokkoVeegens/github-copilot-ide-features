@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import sys
 from collections.abc import Callable
 from datetime import datetime
 
@@ -73,11 +74,14 @@ def split_version_sections(
     version_pattern: str,
     date_pattern: str,
     fallback_date: Callable[[str], str | None] | None = None,
+    skip_missing_dates: bool = False,
 ) -> list[dict[str, str]]:
     """Split a release-notes page into version sections.
 
     Each matching heading starts a section. The section body includes all sibling
-    nodes up to the next matching heading.
+    nodes up to the next matching heading. When ``skip_missing_dates`` is true,
+    sections without a resolvable release date are skipped with a warning instead
+    of raising, so a later run can pick them up once a date is published.
     """
     soup = BeautifulSoup(html, "lxml")
     version_re = re.compile(version_pattern, re.IGNORECASE)
@@ -115,6 +119,12 @@ def split_version_sections(
             else fallback_date(version_match.group("version")) if fallback_date else None
         )
         if release_date is None:
+            if skip_missing_dates:
+                print(
+                    f"  [warn] Could not find release date for section {heading_text!r}; skipping",
+                    file=sys.stderr,
+                )
+                continue
             raise ValueError(f"Could not find release date for section {heading_text!r}")
 
         sections.append(
