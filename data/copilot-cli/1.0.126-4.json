@@ -1,0 +1,21 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.126-4",
+  "release_date": "2026-12-13",
+  "title": "1.0.126-4",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-4",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Update Browser Use to 0.4.0 with faster script execution, more reliable navigation, and preserved browser authorization across updates\n\n**Fixed**\n- Copilot CLI in headless server mode reuses MCP OAuth sign-ins across processes that share the same COPILOT_HOME.\n- When you hit an account-wide request limit, Copilot CLI asks you to wait instead of offering to switch or automatically switching to Auto.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Update Browser Use to 0.4.0 with faster script execution, more reliable navigation, and preserved browser authorization across updates",
+    "**Fixed**",
+    "- Copilot CLI in headless server mode reuses MCP OAuth sign-ins across processes that share the same COPILOT_HOME.",
+    "- When you hit an account-wide request limit, Copilot CLI asks you to wait instead of offering to switch or automatically switching to Auto."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-15T03:28:45Z",
+  "schema_version": 1
+}

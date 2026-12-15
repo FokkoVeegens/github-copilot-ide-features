@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.127-1",
+  "release_date": "2026-12-14",
+  "title": "1.0.127-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.127-1",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Keep queued prompts from getting stuck when your organization's MCP policy refreshes successfully while a subagent is running.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Keep queued prompts from getting stuck when your organization's MCP policy refreshes successfully while a subagent is running."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-15T03:28:45Z",
+  "schema_version": 1
+}

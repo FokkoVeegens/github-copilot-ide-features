@@ -1,5 +1,35 @@
 [
   {
+    "version": "1.0.127-2",
+    "release_date": "2026-12-15",
+    "filename": "1.0.127-2.json"
+  },
+  {
+    "version": "1.0.126",
+    "release_date": "2026-12-14",
+    "filename": "1.0.126.json"
+  },
+  {
+    "version": "1.0.127-0",
+    "release_date": "2026-12-14",
+    "filename": "1.0.127-0.json"
+  },
+  {
+    "version": "1.0.127-1",
+    "release_date": "2026-12-14",
+    "filename": "1.0.127-1.json"
+  },
+  {
+    "version": "1.0.126-3",
+    "release_date": "2026-12-13",
+    "filename": "1.0.126-3.json"
+  },
+  {
+    "version": "1.0.126-4",
+    "release_date": "2026-12-13",
+    "filename": "1.0.126-4.json"
+  },
+  {
     "version": "1.0.126-2",
     "release_date": "2026-12-12",
     "filename": "1.0.126-2.json"

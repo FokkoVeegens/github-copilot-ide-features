@@ -1,0 +1,29 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.127-0",
+  "release_date": "2026-12-14",
+  "title": "1.0.127-0",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.127-0",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Use updated time zone rules for scheduled runs and displayed quota reset times in regions where local offsets changed.\n\n**Fixed**\n- In manual permission mode, ACP sessions ask before running read-only shell commands (marked with `_meta[\"github.com/copilot\"].readOnly: true`) unless a rule approves them or the client opts in with `approveReadOnlyShellCommands: true`, without prompting on built-in file reads.\n- Preserve indentation and whitespace outside the requested changes when Copilot edits part of a line, including in files with Windows line endings\n- Changing reasoning effort on newer GPT models keeps cached conversation context when supported and no longer interrupts the conversation if the update is rejected.\n- Pending `run_program` calls with a description resume correctly after restarting Copilot CLI.\n- Approving a tool for the session or a location dismisses other pending permission prompts covered by that approval.\n- Autopilot no longer stalls on plugin launch prompts when Assisted permissions are enabled.\n- Non-interactive runs no longer fail just because the model returns an empty final response after successfully using tools.\n- On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible PowerShell commands that use temporary files and folders.\n- Show why Assisted Permissions automatic reviews fail in the session timeline and in non-interactive prompt mode (`-p`).\n- When you sign in with Microsoft 365 Copilot, the /model picker no longer lists models disabled for selection.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Use updated time zone rules for scheduled runs and displayed quota reset times in regions where local offsets changed.",
+    "**Fixed**",
+    "- In manual permission mode, ACP sessions ask before running read-only shell commands (marked with `_meta[\"github.com/copilot\"].readOnly: true`) unless a rule approves them or the client opts in with `approveReadOnlyShellCommands: true`, without prompting on built-in file reads.",
+    "- Preserve indentation and whitespace outside the requested changes when Copilot edits part of a line, including in files with Windows line endings",
+    "- Changing reasoning effort on newer GPT models keeps cached conversation context when supported and no longer interrupts the conversation if the update is rejected.",
+    "- Pending `run_program` calls with a description resume correctly after restarting Copilot CLI.",
+    "- Approving a tool for the session or a location dismisses other pending permission prompts covered by that approval.",
+    "- Autopilot no longer stalls on plugin launch prompts when Assisted permissions are enabled.",
+    "- Non-interactive runs no longer fail just because the model returns an empty final response after successfully using tools.",
+    "- On Windows, Assisted Permissions avoids unnecessary approval prompts for eligible PowerShell commands that use temporary files and folders.",
+    "- Show why Assisted Permissions automatic reviews fail in the session timeline and in non-interactive prompt mode (`-p`).",
+    "- When you sign in with Microsoft 365 Copilot, the /model picker no longer lists models disabled for selection."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-15T03:28:45Z",
+  "schema_version": 1
+}
