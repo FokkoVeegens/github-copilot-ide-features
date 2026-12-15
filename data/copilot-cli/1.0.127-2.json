@@ -1,0 +1,20 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.127-2",
+  "release_date": "2026-12-15",
+  "title": "1.0.127-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.127-2",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Fix inflated context usage estimates after GPT's hosted tool search loads MCP tools.\n- Restarting `copilot --host-environment` keeps projects added by connected clients available under the same IDs in the same workspace.\n- .NET builds with SourceLink work in sandboxed shell commands without requiring access to your global Git config.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Fix inflated context usage estimates after GPT's hosted tool search loads MCP tools.",
+    "- Restarting `copilot --host-environment` keeps projects added by connected clients available under the same IDs in the same workspace.",
+    "- .NET builds with SourceLink work in sandboxed shell commands without requiring access to your global Git config."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-15T03:28:45Z",
+  "schema_version": 1
+}

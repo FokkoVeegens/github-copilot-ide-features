@@ -1,0 +1,30 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.126-3",
+  "release_date": "2026-12-13",
+  "title": "1.0.126-3",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.126-3",
+  "source": "api",
+  "body_markdown": "**Added**\n- Add GPT-6.3 Astra to the model picker for accounts with access.\n- Use the `reasoningSummary` setting to choose automatic, concise, detailed, or no reasoning summaries in Copilot CLI.\n\n**Improved**\n- Programmatic tool calls show syntax-highlighted JavaScript and a summary when available in permission prompts and expanded timeline entries.\n\n**Fixed**\n- On Windows, /sandbox rejects new Enumerate-only path overlaps at save time, names the covering folder, and keeps your edits open. Existing overlaps no longer block unrelated changes.\n- With sandboxing enabled, Copilot can now read text reference files bundled with active plugin skills.\n- Restore built-in Windows PowerShell 5.1 commands such as Get-Content and Set-Location when running in the CLI sandbox.\n- Switching back to your saved default model with /model now keeps its saved reasoning effort and context window, instead of resetting them to the model's defaults.\n- /resume opens a session whose last model was added by an extension, instead of failing with \"Previously registered provider model ... is no longer registered\"; the model works again once the extension adds it.\n- Signing in through the GitHub CLI no longer risks signing you out of gh when gh is slow to refresh its token.\n- Directories added with /add-dir stay allowed across /clear, /new, /resume, and /restart\n- Stalled MCP tool calls now time out instead of leaving Copilot CLI waiting indefinitely.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Add GPT-6.3 Astra to the model picker for accounts with access.",
+    "- Use the `reasoningSummary` setting to choose automatic, concise, detailed, or no reasoning summaries in Copilot CLI.",
+    "**Improved**",
+    "- Programmatic tool calls show syntax-highlighted JavaScript and a summary when available in permission prompts and expanded timeline entries.",
+    "**Fixed**",
+    "- On Windows, /sandbox rejects new Enumerate-only path overlaps at save time, names the covering folder, and keeps your edits open. Existing overlaps no longer block unrelated changes.",
+    "- With sandboxing enabled, Copilot can now read text reference files bundled with active plugin skills.",
+    "- Restore built-in Windows PowerShell 5.1 commands such as Get-Content and Set-Location when running in the CLI sandbox.",
+    "- Switching back to your saved default model with /model now keeps its saved reasoning effort and context window, instead of resetting them to the model's defaults.",
+    "- /resume opens a session whose last model was added by an extension, instead of failing with \"Previously registered provider model ... is no longer registered\"; the model works again once the extension adds it.",
+    "- Signing in through the GitHub CLI no longer risks signing you out of gh when gh is slow to refresh its token.",
+    "- Directories added with /add-dir stay allowed across /clear, /new, /resume, and /restart",
+    "- Stalled MCP tool calls now time out instead of leaving Copilot CLI waiting indefinitely."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-15T03:28:45Z",
+  "schema_version": 1
+}
