@@ -1,0 +1,29 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.128-0",
+  "release_date": "2026-12-15",
+  "title": "1.0.128-0",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-0",
+  "source": "api",
+  "body_markdown": "**Added**\n- Let organizations configure new CLI sessions to prefer a user's saved model over the organization's default.\n\n**Improved**\n- PowerShell commands start faster on Windows. On PowerShell 7.6 and later, Copilot-launched shells no longer support debugger attachment through the default named pipe.\n- The /model picker shows when models are loading and lets you retry if they fail to load.\n- Improve pasting non-PNG images from the clipboard, including Windows bitmaps\n- Assisted shell approval prompts summarize what long or compound commands do before you decide whether to run them.\n- Assisted Permissions prompts less often for eligible read-only PowerShell commands and Git commands that use `git -C` to inspect workspace directories.\n\n**Fixed**\n- Copilot CLI can save and vote on memories even when a valid memory scope or vote direction matches a redacted value.\n- Prevent repeated automatic context compaction when it does not free up space, and skip compaction when switching models in sessions without enough conversation history.\n- Stop recurring schedules after eight consecutive access denials or invalid request bodies, with a warning that explains why\n- Remote CLI sessions follow the host's approval and plugin policies instead of applying policies from your local machine.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Let organizations configure new CLI sessions to prefer a user's saved model over the organization's default.",
+    "**Improved**",
+    "- PowerShell commands start faster on Windows. On PowerShell 7.6 and later, Copilot-launched shells no longer support debugger attachment through the default named pipe.",
+    "- The /model picker shows when models are loading and lets you retry if they fail to load.",
+    "- Improve pasting non-PNG images from the clipboard, including Windows bitmaps",
+    "- Assisted shell approval prompts summarize what long or compound commands do before you decide whether to run them.",
+    "- Assisted Permissions prompts less often for eligible read-only PowerShell commands and Git commands that use `git -C` to inspect workspace directories.",
+    "**Fixed**",
+    "- Copilot CLI can save and vote on memories even when a valid memory scope or vote direction matches a redacted value.",
+    "- Prevent repeated automatic context compaction when it does not free up space, and skip compaction when switching models in sessions without enough conversation history.",
+    "- Stop recurring schedules after eight consecutive access denials or invalid request bodies, with a warning that explains why",
+    "- Remote CLI sessions follow the host's approval and plugin policies instead of applying policies from your local machine."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-16T02:54:03Z",
+  "schema_version": 1
+}

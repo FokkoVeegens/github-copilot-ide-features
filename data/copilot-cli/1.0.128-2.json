@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.128-2",
+  "release_date": "2026-12-16",
+  "title": "1.0.128-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-2",
+  "source": "api",
+  "body_markdown": "**Added**\n- Add Agent Plugins 1.1 support, including portable hooks and skills, plus MCP profiles and extensions.\n- Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts when using GPT-6.3 Astra.\n\n**Improved**\n- With device policy, Copilot enters the alternate screen after settings load. Terminal hosts that wait for alternate-screen entry must also handle process exit.\n\n**Removed**\n- Replace RUNNER_LOG_LEVEL_NONE, RUNNER_LOG_LEVEL_ERROR, RUNNER_LOG_LEVEL_WARNING, RUNNER_LOG_LEVEL_INFO, and RUNNER_LOG_LEVEL_DEBUG with RunnerLogLevel values.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Add Agent Plugins 1.1 support, including portable hooks and skills, plus MCP profiles and extensions.",
+    "- Attach WAV, MP3, M4A, WebM, and Ogg recordings to prompts when using GPT-6.3 Astra.",
+    "**Improved**",
+    "- With device policy, Copilot enters the alternate screen after settings load. Terminal hosts that wait for alternate-screen entry must also handle process exit.",
+    "**Removed**",
+    "- Replace RUNNER_LOG_LEVEL_NONE, RUNNER_LOG_LEVEL_ERROR, RUNNER_LOG_LEVEL_WARNING, RUNNER_LOG_LEVEL_INFO, and RUNNER_LOG_LEVEL_DEBUG with RunnerLogLevel values."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-16T02:54:03Z",
+  "schema_version": 1
+}

@@ -1,0 +1,20 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.128-1",
+  "release_date": "2026-12-15",
+  "title": "1.0.128-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128-1",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Switch to an available Copilot model when your current model is retired or disabled for your account.\n- Wait until active `!` shell commands finish before responding to background task completions.\n- Avoid a second approval prompt in Assisted Permissions when you approve an eligible shell command that accesses paths outside your workspace.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Switch to an available Copilot model when your current model is retired or disabled for your account.",
+    "- Wait until active `!` shell commands finish before responding to background task completions.",
+    "- Avoid a second approval prompt in Assisted Permissions when you approve an eligible shell command that accesses paths outside your workspace."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-16T02:54:03Z",
+  "schema_version": 1
+}
