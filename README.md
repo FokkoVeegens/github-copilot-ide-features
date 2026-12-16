@@ -71,7 +71,7 @@ tests/                       – pytest test suite
 ```
 
 Fetcher endpoints are configured centrally in [config/ides.yml](config/ides.yml), including `source_url` and any per-IDE URL templates or canonical plugin URLs needed by a fetcher.
-The Visual Studio 2026 fetcher uses `history_url` to resolve dates missing from release notes.
+The Visual Studio 2026 fetcher uses `history_url` to resolve dates missing from release notes (Stable rows first, then LTSC rows). If neither page provides a date for a version, that version is skipped with a warning instead of failing the run, and is retried on the next scheduled fetch.
 
 ### Index files
 

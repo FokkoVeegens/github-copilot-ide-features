@@ -39,15 +39,25 @@ def fetch(ide_config: dict) -> list[dict]:
         history_url = require_config_value(ide_config, "history_url")
         history_html = get_text(history_url, use_auth=False)
         soup = BeautifulSoup(history_html, "lxml")
-        dates = {}
+        stable_dates: dict[str, str] = {}
+        ltsc_dates: dict[str, str] = {}
         for row in soup.select("table tr"):
             cells = [cell.get_text(" ", strip=True) for cell in row.find_all("td")]
-            if len(cells) >= 3 and cells[0].lower() == "stable":
-                try:
-                    dates[_normalize_version(cells[1])] = normalize_human_date(cells[2])
-                except ValueError:
-                    continue
-        return dates
+            if len(cells) < 3:
+                continue
+            channel = cells[0].lower()
+            if channel == "stable":
+                target = stable_dates
+            elif channel.startswith("ltsc"):
+                target = ltsc_dates
+            else:
+                continue
+            try:
+                target.setdefault(_normalize_version(cells[1]), normalize_human_date(cells[2]))
+            except ValueError:
+                continue
+        # Stable dates win; LTSC-only servicing releases fall back to their LTSC date.
+        return {**ltsc_dates, **stable_dates}
 
     html = get_text(source_url, use_auth=False)
     sections = split_version_sections(
@@ -56,6 +66,7 @@ def fetch(ide_config: dict) -> list[dict]:
         version_pattern=_RELEASE_SECTION_VERSION_RE,
         date_pattern=r"Released(?:\s+on)?\s+(?P<date>[A-Za-z]+\s+\d{1,2}(?:st|nd|rd|th)?,\s+\d{4})",
         fallback_date=lambda version: history_dates().get(_normalize_version(version)),
+        skip_missing_dates=True,
     )
 
     results: list[dict] = []
