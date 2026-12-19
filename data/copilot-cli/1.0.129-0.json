@@ -1,0 +1,30 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.129-0",
+  "release_date": "2026-12-16",
+  "title": "1.0.129-0",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-0",
+  "source": "api",
+  "body_markdown": "**Added**\n- Disable built-in Computer Use by default when MCP sandboxing is enabled, and add `sandbox.computerUseBypass` (with managed settings and `/sandbox` dialog support) to opt in to running Computer Use unsandboxed.\n\n**Improved**\n- When single sign-on (SSO) blocks all Connectors, the CLI explains how to authorize your GitHub token and reconnects automatically after you update your credentials.\n- Request GitHub code search indexing only when a search needs it, not at session startup. Copilot can search a local checkout while the index is unavailable.\n\n**Fixed**\n- Switching GitHub accounts with /user switch keeps other CLI sessions and their in-progress requests on their original accounts.\n- Make Team plugin skills and agents available for the first prompt when they finish loading in time, and warn when plugins fail to load\n- Prevent sandboxed processes from accessing the host SSH agent and give them a private temporary directory when no custom one is configured on Linux and macOS.\n- Tool schemas that key a map by pattern usually keep their value types when sent to the model, instead of degrading to a text description; maps that already constrain their values another way still degrade as before\n- Copilot Fusion can switch to another model instead of failing when the system prompt and tool definitions don't fit the selected model's context budget.\n- Assisted Permissions can review MCP and custom tool calls that don't match an enterprise permission rule. Explicit ask rules still require your approval.\n- In shared CLI sessions, Assisted Permissions can approve eligible MCP and custom tool requests without prompting when enterprise policy defaults to ask.\n- On Windows, Assisted Permissions reviews ambiguous PowerShell commands instead of treating them as definitely read-only or relying on uncertain Git arguments.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Disable built-in Computer Use by default when MCP sandboxing is enabled, and add `sandbox.computerUseBypass` (with managed settings and `/sandbox` dialog support) to opt in to running Computer Use unsandboxed.",
+    "**Improved**",
+    "- When single sign-on (SSO) blocks all Connectors, the CLI explains how to authorize your GitHub token and reconnects automatically after you update your credentials.",
+    "- Request GitHub code search indexing only when a search needs it, not at session startup. Copilot can search a local checkout while the index is unavailable.",
+    "**Fixed**",
+    "- Switching GitHub accounts with /user switch keeps other CLI sessions and their in-progress requests on their original accounts.",
+    "- Make Team plugin skills and agents available for the first prompt when they finish loading in time, and warn when plugins fail to load",
+    "- Prevent sandboxed processes from accessing the host SSH agent and give them a private temporary directory when no custom one is configured on Linux and macOS.",
+    "- Tool schemas that key a map by pattern usually keep their value types when sent to the model, instead of degrading to a text description; maps that already constrain their values another way still degrade as before",
+    "- Copilot Fusion can switch to another model instead of failing when the system prompt and tool definitions don't fit the selected model's context budget.",
+    "- Assisted Permissions can review MCP and custom tool calls that don't match an enterprise permission rule. Explicit ask rules still require your approval.",
+    "- In shared CLI sessions, Assisted Permissions can approve eligible MCP and custom tool requests without prompting when enterprise policy defaults to ask.",
+    "- On Windows, Assisted Permissions reviews ambiguous PowerShell commands instead of treating them as definitely read-only or relying on uncertain Git arguments."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-19T13:06:31Z",
+  "schema_version": 1
+}

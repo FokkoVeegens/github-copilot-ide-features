@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.129-2",
+  "release_date": "2026-12-17",
+  "title": "1.0.129-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-2",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- On macOS, the sandbox applies the most restrictive filesystem rule when multiple paths listed in your sandbox policy point to the same file.\n- On Windows, Deno commands in the Copilot CLI sandbox can download and cache remote modules without setting DENO_DIR.\n- After an interrupted managed MCP policy refresh, sending another prompt can recover the session without restarting once the policy is successfully applied.\n- Conversations with mislabeled image attachments no longer fail when switching to Claude or resuming a session with Claude.\n- Copilot Fusion runs fewer unnecessary repair passes by recovering valid review results that were previously discarded.\n- The Environments screen now explains when your organization's remote-control policy blocks registering or adding an environment.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- On macOS, the sandbox applies the most restrictive filesystem rule when multiple paths listed in your sandbox policy point to the same file.",
+    "- On Windows, Deno commands in the Copilot CLI sandbox can download and cache remote modules without setting DENO_DIR.",
+    "- After an interrupted managed MCP policy refresh, sending another prompt can recover the session without restarting once the policy is successfully applied.",
+    "- Conversations with mislabeled image attachments no longer fail when switching to Claude or resuming a session with Claude.",
+    "- Copilot Fusion runs fewer unnecessary repair passes by recovering valid review results that were previously discarded.",
+    "- The Environments screen now explains when your organization's remote-control policy blocks registering or adding an environment."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-19T13:06:31Z",
+  "schema_version": 1
+}
