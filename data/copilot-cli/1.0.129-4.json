@@ -1,0 +1,19 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.129-4",
+  "release_date": "2026-12-17",
+  "title": "1.0.129-4",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-4",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- When you switch accounts, sandbox settings and --no-sandbox warnings no longer reflect the previous account's policy.\n- Copilot CLI's built-in Node.js trust store no longer includes the eMudhra emSign Root CA - G1 root certificate",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- When you switch accounts, sandbox settings and --no-sandbox warnings no longer reflect the previous account's policy.",
+    "- Copilot CLI's built-in Node.js trust store no longer includes the eMudhra emSign Root CA - G1 root certificate"
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-19T13:06:31Z",
+  "schema_version": 1
+}
