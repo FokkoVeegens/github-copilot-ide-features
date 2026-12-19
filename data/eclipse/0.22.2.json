@@ -1,0 +1,16 @@
+{
+  "ide": "eclipse",
+  "version": "0.22.2",
+  "release_date": "2026-12-18",
+  "title": "0.22.2 - 20261218",
+  "url": "https://github.com/microsoft/copilot-for-eclipse/releases/tag/0.22.2",
+  "source": "api",
+  "body_markdown": "## 0.22.2\n### Changed\n- Update the bundled Copilot Language Server from 1.574.1 to 1.580.5. [PR#552](https://github.com/microsoft/copilot-for-eclipse/pull/552)",
+  "body_html": "## 0.22.2\r\n### Changed\r\n- Update the bundled Copilot Language Server from 1.574.1 to 1.580.5. [PR#552](https://github.com/microsoft/copilot-for-eclipse/pull/552)",
+  "categories": [],
+  "copilot_mentions": [
+    "- Update the bundled Copilot Language Server from 1.574.1 to 1.580.5. [PR#552](https://github.com/microsoft/copilot-for-eclipse/pull/552)"
+  ],
+  "fetched_at": "2026-12-19T12:17:43Z",
+  "schema_version": 1
+}
