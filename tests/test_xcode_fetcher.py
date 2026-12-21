@@ -451,9 +451,9 @@ class TestMergeChangelog:
 
 class TestFetchWithChangelog:
     def test_fetches_changelog_without_auth(self):
-        config = {**_IDE_CONFIG, "changelog_url": "https://example.test/CHANGELOG.md"}
+        config = {**_IDE_CONFIG, "changelog_url": "https://raw.githubusercontent.com/example/CHANGELOG.md"}
 
-        def fake_get_text(url, *, use_auth):
+        def fake_get_text(url, *, use_auth=True):
             assert use_auth is False
             return _FAKE_CHANGELOG if url.endswith("CHANGELOG.md") else _FAKE_HTML
 

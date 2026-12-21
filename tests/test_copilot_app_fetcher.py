@@ -60,7 +60,7 @@ def _fetch(releases=_FAKE_RELEASES):
         patch("scripts.fetchers.copilot_app.get_text", return_value=_FAKE_CHANGELOG) as mock_get_text,
     ):
         records = fetch(_IDE_CONFIG)
-    assert all(call.kwargs["use_auth"] is False for call in mock_get_json.call_args_list)
+    assert all("use_auth" not in call.kwargs for call in mock_get_json.call_args_list)
     mock_get_text.assert_called_once_with(_IDE_CONFIG["changelog_url"], use_auth=False)
     return records
 
