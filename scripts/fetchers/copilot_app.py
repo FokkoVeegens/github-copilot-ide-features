@@ -69,7 +69,7 @@ def fetch(ide_config: dict) -> list[dict]:
         releases_api_url,
         get_json_fn=get_json,
     )
-    changelog_markdown = get_text(changelog_url)
+    changelog_markdown = get_text(changelog_url, use_auth=False)
     releases = map_releases_with_changelog(
         ide_config=ide_config,
         raw_releases=raw_releases,

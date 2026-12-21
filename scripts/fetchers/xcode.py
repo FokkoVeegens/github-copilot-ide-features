@@ -57,7 +57,7 @@ def fetch(ide_config: dict) -> list[dict]:
     changelog_url = ide_config.get("changelog_url")
     if changelog_url:
         # Never send the GitHub token when fetching data destined for ./data.
-        changelog_markdown = get_text(changelog_url)
+        changelog_markdown = get_text(changelog_url, use_auth=False)
 
     return _parse_feature_matrix(
         ide_config,
