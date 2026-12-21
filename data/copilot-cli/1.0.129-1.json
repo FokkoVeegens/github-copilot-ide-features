@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.129-1",
+  "release_date": "2026-12-16",
+  "title": "1.0.129-1",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129-1",
+  "source": "api",
+  "body_markdown": "**Added**\n- Load project skills from `.copilot/skills/` and MCP servers from `.copilot/mcp-config.json` in trusted workspaces.\n\n**Fixed**\n- Fix an “Access is denied” error when Copilot CLI launches PowerShell or Git inside a Windows AppContainer.\n- The suggested resume command now reflects the permissions active when you exit, without restoring permissions you turned off.\n- After you switch away from a session and return to approve a plan, Copilot implements it with the session model instead of the plan model.\n- Plan mode more consistently blocks in-place edits to workspace files by GNU sed.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Load project skills from `.copilot/skills/` and MCP servers from `.copilot/mcp-config.json` in trusted workspaces.",
+    "**Fixed**",
+    "- Fix an “Access is denied” error when Copilot CLI launches PowerShell or Git inside a Windows AppContainer.",
+    "- The suggested resume command now reflects the permissions active when you exit, without restoring permissions you turned off.",
+    "- After you switch away from a session and return to approve a plan, Copilot implements it with the session model instead of the plan model.",
+    "- Plan mode more consistently blocks in-place edits to workspace files by GNU sed."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-21T16:47:52Z",
+  "schema_version": 1
+}
