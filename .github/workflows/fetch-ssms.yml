@@ -26,6 +26,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Fetch SQL Server Management Studio release notes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m scripts.run --ide sql-server-management-studio
 
       - name: Commit new files

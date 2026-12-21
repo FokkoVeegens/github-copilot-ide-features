@@ -67,11 +67,9 @@ def fetch(ide_config: dict) -> list[dict]:
     changelog_url = require_config_value(ide_config, "changelog_url")
     raw_releases = paginate_github_releases(
         releases_api_url,
-        get_json_fn=lambda url, params=None: get_json(
-            url, params=params, use_auth=False
-        ),
+        get_json_fn=get_json,
     )
-    changelog_markdown = get_text(changelog_url, use_auth=False)
+    changelog_markdown = get_text(changelog_url)
     releases = map_releases_with_changelog(
         ide_config=ide_config,
         raw_releases=raw_releases,

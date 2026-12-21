@@ -119,7 +119,7 @@ Re-running the same command is safe: existing files are never overwritten (idemp
 
 ### GitHub token scopes
 
-The fetchers that call the GitHub REST API (Eclipse, GitHub Copilot CLI) only read **public** repositories, so no specific OAuth scopes are required. Xcode (feature matrix + public `CHANGELOG.md`) and Vim/Neovim scrape public docs and do not require authentication.
+The fetchers that call the GitHub REST API (Eclipse, GitHub Copilot CLI, and GitHub Copilot app) only read **public** repositories, so no specific OAuth scopes are required. Xcode also reads a public GitHub changelog. GitHub Actions provides its own `GITHUB_TOKEN` to every fetch workflow; locally, supplying a token is optional.
 
 | Token type | Required scopes |
 |-----------|----------------|
@@ -127,7 +127,7 @@ The fetchers that call the GitHub REST API (Eclipse, GitHub Copilot CLI) only re
 | Fine-grained PAT | `Public Repositories (read-only)` access (the default) |
 | GitHub Actions `GITHUB_TOKEN` | Default permissions are sufficient; no extra configuration needed |
 
-Without a token the API allows **60 requests per hour per IP address**. Any authenticated token raises this to **5,000 requests per hour**.
+Without a token the API allows **60 requests per hour per IP address**. Authenticated requests have higher limits, which depend on the token type. Tokens are sent only to known GitHub HTTPS hosts, not third-party sources. Rate-limited requests are retried up to four times with exponential backoff, respecting `Retry-After` and rate-limit reset headers; a requested wait over one hour fails instead of retrying early.
 
 ## Running the tests
 

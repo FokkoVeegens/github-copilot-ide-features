@@ -27,6 +27,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Fetch JetBrains release notes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m scripts.run --ide jetbrains
 
       - name: Commit new files
