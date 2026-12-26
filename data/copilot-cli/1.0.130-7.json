@@ -1,0 +1,26 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-7",
+  "release_date": "2026-12-24",
+  "title": "1.0.130-7",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-7",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Speed up Copilot CLI startup when the package cache is empty\n- In long CLI sessions, Assisted Permissions can use fewer AI credits for automatic reviews with its default judge.\n\n**Fixed**\n- `copilot mcp list` and `copilot mcp get` find servers from enterprise-managed plugins even when policy isn't cached.\n- `/restart` starts the replacement CLI when a session on an AHP host closes at the same moment as the runtime\n- Text typed at the `copilot login --with-token` prompt no longer reaches the shell when a signal ends login while the prompt is still being displayed\n- Closing or switching a session while its telemetry is still being sent no longer shows an error in the timeline\n- Sessions recover from provider \"too many messages\" errors by compacting and retrying once\n- Keep your place when you're scrolled up in a very long session and older messages are unloaded to save memory.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Speed up Copilot CLI startup when the package cache is empty",
+    "- In long CLI sessions, Assisted Permissions can use fewer AI credits for automatic reviews with its default judge.",
+    "**Fixed**",
+    "- `copilot mcp list` and `copilot mcp get` find servers from enterprise-managed plugins even when policy isn't cached.",
+    "- `/restart` starts the replacement CLI when a session on an AHP host closes at the same moment as the runtime",
+    "- Text typed at the `copilot login --with-token` prompt no longer reaches the shell when a signal ends login while the prompt is still being displayed",
+    "- Closing or switching a session while its telemetry is still being sent no longer shows an error in the timeline",
+    "- Sessions recover from provider \"too many messages\" errors by compacting and retrying once",
+    "- Keep your place when you're scrolled up in a very long session and older messages are unloaded to save memory."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-26T14:05:28Z",
+  "schema_version": 1
+}

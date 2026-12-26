@@ -1,0 +1,21 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-5",
+  "release_date": "2026-12-22",
+  "title": "1.0.130-5",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-5",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- PowerShell commands that trim or split at a path separator, such as `$root.TrimEnd('\\')`, or that check a path with `$path.StartsWith($root + '\\')`, no longer ask for access to the drive root, and after `Set-Location (Join-Path ...)` later paths are no longer checked as if they were in a directory named `(Join-Path`\n- Keep built-in GitHub MCP tools available when an editor connected through ACP supplies an MCP server with the same name\n- On Linux, Copilot CLI honors GNOME system proxy settings even when XDG_RUNTIME_DIR is not writable.\n- Prevent a crash when one model request finishes while another is still streaming in the same CLI session.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- PowerShell commands that trim or split at a path separator, such as `$root.TrimEnd('\\')`, or that check a path with `$path.StartsWith($root + '\\')`, no longer ask for access to the drive root, and after `Set-Location (Join-Path ...)` later paths are no longer checked as if they were in a directory named `(Join-Path`",
+    "- Keep built-in GitHub MCP tools available when an editor connected through ACP supplies an MCP server with the same name",
+    "- On Linux, Copilot CLI honors GNOME system proxy settings even when XDG_RUNTIME_DIR is not writable.",
+    "- Prevent a crash when one model request finishes while another is still streaming in the same CLI session."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-26T14:05:28Z",
+  "schema_version": 1
+}

@@ -1,0 +1,26 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-2",
+  "release_date": "2026-12-22",
+  "title": "1.0.130-2",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-2",
+  "source": "api",
+  "body_markdown": "**Added**\n- Add support for Claude Opus 5.6 and Claude Sonnet 5.6\n\n**Improved**\n- Assisted Permissions approves more routine actions faster and prompts less often for manual approval.\n- Assisted Permissions reviews a script's content when the shell environment can also load startup code it can't show, asks before running scripts outside allowed directories in those sessions, and stops such a command if that environment changes after review.\n- Assisted Permissions can now review commands up to 48,000 characters long, so Autopilot no longer denies long commands it could have reviewed, and denying one no longer blocks later requests in the session.\n\n**Fixed**\n- Copilot CLI can recover from a rejected GitHub credential linked to Microsoft Entra without asking you to sign in again when automatic renewal succeeds.\n- Assisted Permissions no longer reuses one-time approvals. It reviews repeated requests again and asks you if it can't approve them. Session approvals still apply.\n- Autopilot with Assisted Permissions can retry a blocked action once after you reply to its report by approving the action or asking it to continue. The retry still goes through permission review.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Add support for Claude Opus 5.6 and Claude Sonnet 5.6",
+    "**Improved**",
+    "- Assisted Permissions approves more routine actions faster and prompts less often for manual approval.",
+    "- Assisted Permissions reviews a script's content when the shell environment can also load startup code it can't show, asks before running scripts outside allowed directories in those sessions, and stops such a command if that environment changes after review.",
+    "- Assisted Permissions can now review commands up to 48,000 characters long, so Autopilot no longer denies long commands it could have reviewed, and denying one no longer blocks later requests in the session.",
+    "**Fixed**",
+    "- Copilot CLI can recover from a rejected GitHub credential linked to Microsoft Entra without asking you to sign in again when automatic renewal succeeds.",
+    "- Assisted Permissions no longer reuses one-time approvals. It reviews repeated requests again and asks you if it can't approve them. Session approvals still apply.",
+    "- Autopilot with Assisted Permissions can retry a blocked action once after you reply to its report by approving the action or asking it to continue. The retry still goes through permission review."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-26T14:05:28Z",
+  "schema_version": 1
+}

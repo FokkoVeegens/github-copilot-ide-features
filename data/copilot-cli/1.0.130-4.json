@@ -1,0 +1,24 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-4",
+  "release_date": "2026-12-22",
+  "title": "1.0.130-4",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-4",
+  "source": "api",
+  "body_markdown": "**Added**\n- Use `copilot --resume-all` to reopen the local sessions you had loaded when you last quit in this folder.\n\n**Improved**\n- On short terminals, permission prompts keep approval choices separate from scrollable tool output, so you can respond without paging through clipped output.\n- Assisted Permissions asks less often for normal pushes to your session's own repository including its default branch, routine local Git such as commits, and lookups of support tickets or customer records you named. It now asks before pushes through a remote the agent added or changed, and before actions that a limit you set rules out when another agent relays that limit.\n\n**Fixed**\n- The CLI no longer repeats identical warnings when a required organization-managed plugin fails to load.\n- In Classic, `/changelog last 1` shows fallback release notes when the latest bundled release has no entries.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Use `copilot --resume-all` to reopen the local sessions you had loaded when you last quit in this folder.",
+    "**Improved**",
+    "- On short terminals, permission prompts keep approval choices separate from scrollable tool output, so you can respond without paging through clipped output.",
+    "- Assisted Permissions asks less often for normal pushes to your session's own repository including its default branch, routine local Git such as commits, and lookups of support tickets or customer records you named. It now asks before pushes through a remote the agent added or changed, and before actions that a limit you set rules out when another agent relays that limit.",
+    "**Fixed**",
+    "- The CLI no longer repeats identical warnings when a required organization-managed plugin fails to load.",
+    "- In Classic, `/changelog last 1` shows fallback release notes when the latest bundled release has no entries."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-26T14:05:28Z",
+  "schema_version": 1
+}
