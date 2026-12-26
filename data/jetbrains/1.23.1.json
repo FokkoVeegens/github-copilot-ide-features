@@ -1,0 +1,45 @@
+{
+  "ide": "jetbrains",
+  "version": "1.23.1",
+  "release_date": "2026-12-22",
+  "title": "GitHub Copilot for JetBrains 1.23.1",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "source": "api",
+  "body_markdown": "### New Features\n\n* Let other Copilot clients start new sessions on this computer through Remote Access. The new Allow creating new sessions option in settings under Enable Remote Access is on by default, and remotely created sessions appear in the session list as shared sessions once their first message arrives.\n* Added automatic installation and recovery for organization-required plugins when they are missing or removed.\n\n### Bug Fixes\n\n* Re-enabled Remote Access and fixed shared sessions failing to open from remote clients or run commands on Windows.\n* Fixed error reports not respecting the Send usage telemetry setting when turned off, and redacted local file paths and repository names from diagnostic reports.",
+  "body_html": "<h3>New Features</h3>\n\n<ul><li>Let other Copilot clients start new sessions on this computer through Remote Access. The new Allow creating new sessions option in settings under Enable Remote Access is on by default, and remotely created sessions appear in the session list as shared sessions once their first message arrives.</li><li>Added automatic installation and recovery for organization-required plugins when they are missing or removed.</li></ul>\n\n<h3>Bug Fixes</h3>\n\n<ul><li>Re-enabled Remote Access and fixed shared sessions failing to open from remote clients or run commands on Windows.</li><li>Fixed error reports not respecting the Send usage telemetry setting when turned off, and redacted local file paths and repository names from diagnostic reports.</li></ul>",
+  "categories": [],
+  "copilot_mentions": [
+    "* Let other Copilot clients start new sessions on this computer through Remote Access. The new Allow creating new sessions option in settings under Enable Remote Access is on by default, and remotely created sessions appear in the session list as shared sessions once their first message arrives.",
+    "* Added automatic installation and recovery for organization-required plugins when they are missing or removed.",
+    "* Re-enabled Remote Access and fixed shared sessions failing to open from remote clients or run commands on Windows.",
+    "* Fixed error reports not respecting the Send usage telemetry setting when turned off, and redacted local file paths and repository names from diagnostic reports."
+  ],
+  "builds": [
+    {
+      "ide_build": "253",
+      "since": "253.0",
+      "until": "253.*",
+      "compatible_versions": {
+        "IDEA": "2025.3 — 2025.3.6.4",
+        "ANDROID_STUDIO": "Panda 1 | 2025.3.1 — Panda 4 | 2025.3.4 Patch 1",
+        "IDEA_COMMUNITY": "2025.3",
+        "MPS": "2025.3 — 2025.3.4",
+        "GOLAND": "2025.3 — 2025.3.5.3",
+        "PYCHARM": "2025.3 — 2025.3.6.4",
+        "RIDER": "2025.3 — 2025.3.5.4",
+        "PHPSTORM": "2025.3 — 2025.3.6.3",
+        "PYCHARM_COMMUNITY": "2025.3",
+        "WEBSTORM": "2025.3 — 2025.3.6.3",
+        "CLION": "2025.3 — 2025.3.6.4",
+        "DATASPELL": "2025.3 — 2025.3.3.2",
+        "DBE": "2025.3 — 2025.3.6.2",
+        "RUBYMINE": "2025.3 — 2025.3.6.3",
+        "RUST": "2025.3 — 2025.3.7.2"
+      },
+      "file_id": 1240568,
+      "downloads": 5750
+    }
+  ],
+  "fetched_at": "2026-12-26T13:30:14Z",
+  "schema_version": 1
+}
