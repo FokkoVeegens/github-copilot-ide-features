@@ -1,0 +1,24 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-10",
+  "release_date": "2026-12-25",
+  "title": "1.0.130-10",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-10",
+  "source": "api",
+  "body_markdown": "**Added**\n- Set COPILOT_GITHUB_MCP_TOKEN to authenticate the built-in GitHub MCP server separately from Copilot requests.\n\n**Improved**\n- Keep more conversation history when you attach short WAV or MP3 clips with readable duration metadata using GPT-6.3 Astra.\n- Start and resume Copilot CLI sessions faster on Windows.\n\n**Fixed**\n- Apply URL deny rules to the intended host and show the correct host in permission prompts when a URL has one slash after its scheme.\n- Press Esc twice to restore an unanswered prompt for editing or stop the active turn, even after switching away from the session and back.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Set COPILOT_GITHUB_MCP_TOKEN to authenticate the built-in GitHub MCP server separately from Copilot requests.",
+    "**Improved**",
+    "- Keep more conversation history when you attach short WAV or MP3 clips with readable duration metadata using GPT-6.3 Astra.",
+    "- Start and resume Copilot CLI sessions faster on Windows.",
+    "**Fixed**",
+    "- Apply URL deny rules to the intended host and show the correct host in permission prompts when a URL has one slash after its scheme.",
+    "- Press Esc twice to restore an unanswered prompt for editing or stop the active turn, even after switching away from the session and back."
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-26T14:05:28Z",
+  "schema_version": 1
+}

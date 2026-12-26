@@ -1,0 +1,20 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-11",
+  "release_date": "2026-12-25",
+  "title": "1.0.130-11",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-11",
+  "source": "api",
+  "body_markdown": "**Improved**\n- See the first response begin sooner after startup and resume large sessions faster on Windows.\n\n**Fixed**\n- `/restart` starts the replacement CLI when a session on an AHP host is removed while the runtime shuts it down",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- See the first response begin sooner after startup and resume large sessions faster on Windows.",
+    "**Fixed**",
+    "- `/restart` starts the replacement CLI when a session on an AHP host is removed while the runtime shuts it down"
+  ],
+  "prerelease": true,
+  "fetched_at": "2026-12-26T14:05:28Z",
+  "schema_version": 1
+}
