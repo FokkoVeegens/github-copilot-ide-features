@@ -3,7 +3,7 @@
   "version": "1.5.44",
   "release_date": "2025-05-08",
   "title": "GitHub Copilot for JetBrains 1.5.44",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/736879",
   "source": "api",
   "body_markdown": "* Fixed: Included the current branch name as context when generating commit messages.\n* Fixed: Addressed an issue where re-authorization was required, but the Authorize button was not working.\n* Fixed: Mitigated potential memory leaks causing the IDE to freeze.\n* Fixed: Enhanced the user experience for the model selector.\n* Update: Agent mode is now available in **nightly** builds. While still in development, you can test it out and provide early feedback to help improve it further.",
   "body_html": "<ul><li>Fixed: Included the current branch name as context when generating commit messages.\n</li><li>Fixed: Addressed an issue where re-authorization was required, but the Authorize button was not working.\n</li><li>Fixed: Mitigated potential memory leaks causing the IDE to freeze.\n</li><li>Fixed: Enhanced the user experience for the model selector.\n</li><li>Update: Agent mode is now available in <strong>nightly</strong> builds. While still in development, you can test it out and provide early feedback to help improve it further.</li></ul>",

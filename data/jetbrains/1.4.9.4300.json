@@ -3,7 +3,7 @@
   "version": "1.4.9.4300",
   "release_date": "2024-01-15",
   "title": "GitHub Copilot for JetBrains 1.4.9.4300",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/468035",
   "source": "api",
   "body_markdown": "* Fixed an error with already disposed chat controls\n* Fixed a race condition with chat sessions\n* Fixed encoding of file reference paths\n* Improved token management",
   "body_html": "<ul><li>Fixed an error with already disposed chat controls\r</li><li>Fixed a race condition with chat sessions\r</li><li>Fixed encoding of file reference paths\r</li><li>Improved token management</li></ul>",

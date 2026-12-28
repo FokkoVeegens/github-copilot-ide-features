@@ -3,7 +3,7 @@
   "version": "1.1.8.421",
   "release_date": "2022-02-02",
   "title": "GitHub Copilot for JetBrains 1.1.8.421",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/156161",
   "source": "api",
   "body_markdown": "### Fixed\n\n* Pressing TAB was over-eager to insert Copilot's suggestions to the editor.\n* Turn off GitHub Copilot if [light edit mode](https://www.jetbrains.com/help/idea/lightedit-mode.html) is enabled.",
   "body_html": "<h3>Fixed</h3>\n<ul><li>Pressing TAB was over-eager to insert Copilot's suggestions to the editor.</li><li>Turn off GitHub Copilot if <a href=\"https://www.jetbrains.com/help/idea/lightedit-mode.html\">light edit mode</a> is enabled.</li></ul>",

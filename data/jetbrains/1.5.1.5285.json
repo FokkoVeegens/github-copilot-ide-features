@@ -3,7 +3,7 @@
   "version": "1.5.1.5285",
   "release_date": "2024-03-26",
   "title": "GitHub Copilot for JetBrains 1.5.1.5285",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/512366",
   "source": "api",
   "body_markdown": "* Changed chat conversations persistence path from .idea/copilot/chatSessions to ~/.config/github-copilot/IDE\\_CODE/chat-sessions/PROJECT\\_ID.\n* Added ability to select multiple files at once in the chat file reference dialog.\n* Fixed an off by one edge case when rendering markdown chat responses.",
   "body_html": "<ul><li>Changed chat conversations persistence path from .idea/copilot/chatSessions to ~/.config/github-copilot/IDE_CODE/chat-sessions/PROJECT_ID.\n</li><li>Added ability to select multiple files at once in the chat file reference dialog.\n</li><li>Fixed an off by one edge case when rendering markdown chat responses.</li></ul>",

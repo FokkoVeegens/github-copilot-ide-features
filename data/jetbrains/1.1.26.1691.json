@@ -3,7 +3,7 @@
   "version": "1.1.26.1691",
   "release_date": "2022-06-16",
   "title": "GitHub Copilot for JetBrains 1.1.26.1691",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/186225",
   "source": "api",
   "body_markdown": "* Tweaks to icons",
   "body_html": "<ul><li>Tweaks to icons</li></ul>",

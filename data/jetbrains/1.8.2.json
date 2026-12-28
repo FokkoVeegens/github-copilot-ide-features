@@ -3,7 +3,7 @@
   "version": "1.8.2",
   "release_date": "2026-04-24",
   "title": "GitHub Copilot for JetBrains 1.8.2",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/1031139",
   "source": "api",
   "body_markdown": "* **What's New**\n* **We’ve made updates to help you better understand and manage your Copilot session usage:**\n\n* Improved: Clearer messages when you hit usage limits, with more details on what happened and what to do next.\n* Improved: More accurate and transparent reset times, so you know exactly when your usage will refresh.\n* Added: Proactive notifications when you’re approaching your limits, helping you avoid unexpected interruptions.",
   "body_html": "<ul><li><strong>What's New</strong>\n</li><li><strong>We’ve made updates to help you better understand and manage your Copilot session usage:</strong>\n</li></ul>\n<ul><li>Improved: Clearer messages when you hit usage limits, with more details on what happened and what to do next.\n</li><li>Improved: More accurate and transparent reset times, so you know exactly when your usage will refresh.\n</li><li>Added: Proactive notifications when you’re approaching your limits, helping you avoid unexpected interruptions.</li></ul>",

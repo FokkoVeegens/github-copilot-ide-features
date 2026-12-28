@@ -3,7 +3,7 @@
   "version": "1.0.2",
   "release_date": "2021-10-28",
   "title": "GitHub Copilot for JetBrains 1.0.2",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/143458",
   "source": "api",
   "body_markdown": "### Changed\n\n* Notify when the `super-early-bird` plugin repository is still used.\n\n### Fixed\n\n* Several causes of `IndexOutOfBoundsException` when applying a solution of \"Open Copilot\" to the editor, which was changed in the meantime.\n* `NullPointerException` when using GitHub Copilot in Jupyter Notebook files",
   "body_html": "<h3>Changed</h3>\n<ul><li>Notify when the <code>super-early-bird</code> plugin repository is still used.</li></ul>\n\n<h3>Fixed</h3>\n<ul><li>Several causes of <code>IndexOutOfBoundsException</code> when applying a solution of \"Open Copilot\" to the editor, which was changed in the meantime.</li><li><code>NullPointerException</code> when using GitHub Copilot in Jupyter Notebook files</li></ul>",

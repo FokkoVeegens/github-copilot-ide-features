@@ -3,7 +3,7 @@
   "version": "1.1.24.1610",
   "release_date": "2022-05-31",
   "title": "GitHub Copilot for JetBrains 1.1.24.1610",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/180203",
   "source": "api",
   "body_markdown": "* Fixed unreliable plugin update of the GitHub Copilot plugin.",
   "body_html": "<ul><li>Fixed unreliable plugin update of the GitHub Copilot plugin.</li></ul>",

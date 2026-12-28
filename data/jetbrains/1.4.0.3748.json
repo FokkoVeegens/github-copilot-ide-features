@@ -3,7 +3,7 @@
   "version": "1.4.0.3748",
   "release_date": "2023-11-08",
   "title": "GitHub Copilot for JetBrains 1.4.0.3748",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/434640",
   "source": "api",
   "body_markdown": "* Enable Copilot Chat private beta for accepted users.\n* Chat can be used to generate code or answer questions related to your code.\n* You can reference any file from your project. The open editor and recently opened files are referenced automatically.\n* To save time, you can use `/` commands to perform tasks like:\n  + generate tests\n  + simplify code\n  + fix problems\n  + explain code\n  + generate documentation\n* Chat can be used by opening the GitHub Copilot Chat tool window, hitting the `Ctrl+Shift+C` shortcut or directly via the Copilot context menu in your editor.",
   "body_html": "<ul><li>Enable Copilot Chat private beta for accepted users.</li><li>Chat can be used to generate code or answer questions related to your code.</li><li>You can reference any file from your project. The open editor and recently opened files are referenced automatically.</li><li>To save time, you can use <code>/</code> commands to perform tasks like: <ul><li>generate tests</li><li>simplify code</li><li>fix problems </li><li>explain code</li><li>generate documentation</li></ul></li><li>Chat can be used by opening the GitHub Copilot Chat tool window, hitting the <code>Ctrl+Shift+C</code> shortcut or directly via the Copilot context menu in your editor.</li></ul>",

@@ -3,7 +3,7 @@
   "version": "1.5.20.6554",
   "release_date": "2024-08-19",
   "title": "GitHub Copilot for JetBrains 1.5.20.6554",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/590469",
   "source": "api",
   "body_markdown": "* Fix precondition service error",
   "body_html": "<ul><li>Fix precondition service error</li></ul>",

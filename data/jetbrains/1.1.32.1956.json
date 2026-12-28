@@ -3,7 +3,7 @@
   "version": "1.1.32.1956",
   "release_date": "2022-09-23",
   "title": "GitHub Copilot for JetBrains 1.1.32.1956",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/228139",
   "source": "api",
   "body_markdown": "* Improved support for Scala and Kotlin\n* Various bug fixes",
   "body_html": "<ul><li>Improved support for Scala and Kotlin</li><li>Various bug fixes</li></ul>",

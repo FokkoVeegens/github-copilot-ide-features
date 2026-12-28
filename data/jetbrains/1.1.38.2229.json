@@ -3,7 +3,7 @@
   "version": "1.1.38.2229",
   "release_date": "2022-12-19",
   "title": "GitHub Copilot for JetBrains 1.1.38.2229",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/268309",
   "source": "api",
   "body_markdown": "* Improve error handling",
   "body_html": "<ul><li>Improve error handling</li></ul>",

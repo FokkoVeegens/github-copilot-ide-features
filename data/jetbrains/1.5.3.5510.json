@@ -3,7 +3,7 @@
   "version": "1.5.3.5510",
   "release_date": "2024-05-07",
   "title": "GitHub Copilot for JetBrains 1.5.3.5510",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/533388",
   "source": "api",
   "body_markdown": "* Add support for more languages for completions\n* Show chat progress when processing messages\n* Expose editor networking via settings. This can be used e.g. when facing HTTP(S) proxy issues.\n* Fix issues when cancelling chat messages\n* Fix invalid thread access when performing some network requests\n* Several prompt improvements",
   "body_html": "<ul><li>Add support for more languages for completions\n</li><li>Show chat progress when processing messages\n</li><li>Expose editor networking via settings. This can be used e.g. when facing HTTP(S) proxy issues.\n</li><li>Fix issues when cancelling chat messages\n</li><li>Fix invalid thread access when performing some network requests\n</li><li>Several prompt improvements</li></ul>",

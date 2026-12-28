@@ -3,7 +3,7 @@
   "version": "1.5.5.5632",
   "release_date": "2024-05-29",
   "title": "GitHub Copilot for JetBrains 1.5.5.5632",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/547487",
   "source": "api",
   "body_markdown": "* Fix intermitent duplicate Copilot context menu items\n* Add new Copilot Chat preconditions\n* Completions improvements",
   "body_html": "<ul><li>Fix intermitent duplicate Copilot context menu items\n</li><li>Add new Copilot Chat preconditions\n</li><li>Completions improvements</li></ul>",

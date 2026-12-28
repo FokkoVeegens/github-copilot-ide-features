@@ -3,7 +3,7 @@
   "version": "1.5.6.5692",
   "release_date": "2024-06-04",
   "title": "GitHub Copilot for JetBrains 1.5.6.5692",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/551329",
   "source": "api",
   "body_markdown": "* Add a new Copilot blocked icon in the inspection widget if the file is blocked by a content exclusion policy",
   "body_html": "<ul><li>Add a new Copilot blocked icon in the inspection widget if the file is blocked by a content exclusion policy</li></ul>",

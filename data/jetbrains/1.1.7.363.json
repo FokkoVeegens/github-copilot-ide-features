@@ -3,7 +3,7 @@
   "version": "1.1.7.363",
   "release_date": "2022-01-28",
   "title": "GitHub Copilot for JetBrains 1.1.7.363",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/155280",
   "source": "api",
   "body_markdown": "### Fixed\n\n* IdeaVim: Don't disable Copilot completion when IdeaVim is turned off using the status bar.\n* IdeaVim: Only show suggestions when IdeaVim is in insert or replace mode.\n* IdeaVim: Hide Copilot suggestions after ESC was pressed to leave insert mode of IdeaVim.",
   "body_html": "<h3>Fixed</h3>\n<ul><li>IdeaVim: Don't disable Copilot completion when IdeaVim is turned off using the status bar.</li><li>IdeaVim: Only show suggestions when IdeaVim is in insert or replace mode.</li><li>IdeaVim: Hide Copilot suggestions after ESC was pressed to leave insert mode of IdeaVim.</li></ul>",

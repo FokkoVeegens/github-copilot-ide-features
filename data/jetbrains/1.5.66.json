@@ -3,7 +3,7 @@
   "version": "1.5.66",
   "release_date": "2026-02-25",
   "title": "GitHub Copilot for JetBrains 1.5.66",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/966120",
   "source": "api",
   "body_markdown": "* **Added**: Support for the GPT-5.3-Codex model.\n* **Fixed**: Resolved an issue in Agent Mode where GPT-5.1-Codex and GPT-5.2-Codex responses could incorrectly end with the number “2“.",
   "body_html": "<ul><li><strong>Added</strong>: Support for the GPT-5.3-Codex model.\n</li><li><strong>Fixed</strong>: Resolved an issue in Agent Mode where GPT-5.1-Codex and GPT-5.2-Codex responses could incorrectly end with the number “2“.</li></ul>",

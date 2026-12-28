@@ -3,7 +3,7 @@
   "version": "1.0.1",
   "release_date": "2021-10-26",
   "title": "GitHub Copilot for JetBrains 1.0.1",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/142991",
   "source": "api",
   "body_markdown": "### Added\n\n* 1.0.1, our first public release\n\n### Fixed\n\n* Completions appeared at the wrong position after accepting lookup items, which also modified the document before the cursor position.\n* Several causes of exception `NullPointerException`.\n* Fixed a possible cause of `ClassNotFoundException`.",
   "body_html": "<h3>Added</h3>\n<ul><li>1.0.1, our first public release</li></ul>\n\n<h3>Fixed</h3>\n<ul><li>Completions appeared at the wrong position after accepting lookup items, which also modified the document before the cursor position.</li><li>Several causes of exception <code>NullPointerException</code>.</li><li>Fixed a possible cause of <code>ClassNotFoundException</code>.</li></ul>",

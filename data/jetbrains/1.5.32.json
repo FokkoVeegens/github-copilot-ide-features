@@ -3,7 +3,7 @@
   "version": "1.5.32",
   "release_date": "2025-01-27",
   "title": "GitHub Copilot for JetBrains 1.5.32",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/671849",
   "source": "api",
   "body_markdown": "* **Added**: Generate commit messages.\n* **Added**: Chat with project context.\n* **Added**: Insert command lines from AI-generated code blocks into the terminal.\n* **Changed**: Order chat conversations by last modified time.\n* **Changed**: Use JetBrains inline completion API for a more native user experience.\n* **Fixed**: A bug where chat conversation history is lost after signing out.\n* **Fixed**: Wrong color display after switching system themes between dark and light.\n* **Other UX improvements and accessibility enhancements.**",
   "body_html": "<ul><li><strong>Added</strong>: Generate commit messages.\n</li><li><strong>Added</strong>: Chat with project context.\n</li><li><strong>Added</strong>: Insert command lines from AI-generated code blocks into the terminal.\n</li><li><strong>Changed</strong>: Order chat conversations by last modified time.\n</li><li><strong>Changed</strong>: Use JetBrains inline completion API for a more native user experience.\n</li><li><strong>Fixed</strong>: A bug where chat conversation history is lost after signing out.\n</li><li><strong>Fixed</strong>: Wrong color display after switching system themes between dark and light.\n</li><li><strong>Other UX improvements and accessibility enhancements.</strong></li></ul>",

@@ -3,7 +3,7 @@
   "version": "1.1.34.2009",
   "release_date": "2022-10-20",
   "title": "GitHub Copilot for JetBrains 1.1.34.2009",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/241197",
   "source": "api",
   "body_markdown": "* Improve error messages for problems during sign-in",
   "body_html": "<ul><li>Improve error messages for problems during sign-in</li></ul>",

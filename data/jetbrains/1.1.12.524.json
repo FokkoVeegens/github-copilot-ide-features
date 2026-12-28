@@ -3,7 +3,7 @@
   "version": "1.1.12.524",
   "release_date": "2022-02-14",
   "title": "GitHub Copilot for JetBrains 1.1.12.524",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/158042",
   "source": "api",
   "body_markdown": "### Fixed\n\n* Sometimes the rendering of GitHub Copilot inlay overlapped elements outside the editor ([bug report](https://github.com/github/feedback/discussions/8965)).",
   "body_html": "<h3>Fixed</h3>\n<ul><li>Sometimes the rendering of GitHub Copilot inlay overlapped elements outside the editor (<a href=\"https://github.com/github/feedback/discussions/8965\">bug report</a>).</li></ul>",

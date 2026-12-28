@@ -3,7 +3,7 @@
   "version": "1.5.35",
   "release_date": "2025-02-19",
   "title": "GitHub Copilot for JetBrains 1.5.35",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/683782",
   "source": "api",
   "body_markdown": "* **Fixed**: Resolved a known issue in the completion model settings to support future models.",
   "body_html": "<ul><li><strong>Fixed</strong>: Resolved a known issue in the completion model settings to support future models.</li></ul>",

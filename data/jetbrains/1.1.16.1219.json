@@ -3,7 +3,7 @@
   "version": "1.1.16.1219",
   "release_date": "2022-04-12",
   "title": "GitHub Copilot for JetBrains 1.1.16.1219",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/167546",
   "source": "api",
   "body_markdown": "* Fixed suggestions in files on Windows network shared or in Windows WSL `\\\\wsl$\\...`.\n* Fixed missing completions for some files, especially larger files.",
   "body_html": "<ul><li>Fixed suggestions in files on Windows network shared or in Windows WSL <code>\\\\wsl$\\...</code>. </li><li>Fixed missing completions for some files, especially larger files.</li></ul>",

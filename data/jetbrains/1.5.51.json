@@ -3,7 +3,7 @@
   "version": "1.5.51",
   "release_date": "2025-07-23",
   "title": "GitHub Copilot for JetBrains 1.5.51",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/802806",
   "source": "api",
   "body_markdown": "* **Added**: Ability to toggle between the built-in diff view and the modern inline view in both Agent and Edit modes.\n* **Fixed**: Proposed changes in Agent mode now persist correctly after IDE restarts.\n* **Fixed**: Various UI improvements and stability enhancements.",
   "body_html": "<ul><li><strong>Added</strong>: Ability to toggle between the built-in diff view and the modern inline view in both Agent and Edit modes.\n</li><li><strong>Fixed</strong>: Proposed changes in Agent mode now persist correctly after IDE restarts.\n</li><li><strong>Fixed</strong>: Various UI improvements and stability enhancements.</li></ul>",

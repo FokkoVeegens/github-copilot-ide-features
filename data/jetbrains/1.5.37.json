@@ -3,7 +3,7 @@
   "version": "1.5.37",
   "release_date": "2025-02-27",
   "title": "GitHub Copilot for JetBrains 1.5.37",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/688477",
   "source": "api",
   "body_markdown": "* **Added**: Code referencing in both completion and chat.\n* **Added**: Unified diff view in inline chat.\n* **Added**: Support **Claude 3.7 Sonnet** models in chat.\n* **Changed**: Migration to inline completion API for IDE integration.\n* **Fixed**: Improved code block syntax highlighting.\n* **Fixed**: Simplified login process.\n* **Fixed**: Enhanced UI and system stability.",
   "body_html": "<ul><li><strong>Added</strong>: Code referencing in both completion and chat.\n</li><li><strong>Added</strong>: Unified diff view in inline chat.\n</li><li><strong>Added</strong>: Support <strong>Claude 3.7 Sonnet</strong> models in chat.\n</li><li><strong>Changed</strong>: Migration to inline completion API for IDE integration.\n</li><li><strong>Fixed</strong>: Improved code block syntax highlighting.\n</li><li><strong>Fixed</strong>: Simplified login process.\n</li><li><strong>Fixed</strong>: Enhanced UI and system stability.</li></ul>",

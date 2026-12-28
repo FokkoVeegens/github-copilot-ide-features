@@ -3,7 +3,7 @@
   "version": "1.1.28.1744",
   "release_date": "2022-06-29",
   "title": "GitHub Copilot for JetBrains 1.1.28.1744",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/190492",
   "source": "api",
   "body_markdown": "* Minor bugfixes\n* Reworked preference page",
   "body_html": "<ul><li>Minor bugfixes</li><li>Reworked preference page</li></ul>",

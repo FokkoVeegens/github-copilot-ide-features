@@ -3,7 +3,7 @@
   "version": "1.1.6.322",
   "release_date": "2022-01-20",
   "title": "GitHub Copilot for JetBrains 1.1.6.322",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/154180",
   "source": "api",
   "body_markdown": "### Added\n\n* New tool window \"GitHub Copilot\" to replace the split editor of the \"Open Copilot\" feature.\n\n### Changed\n\n* Completions should be successfully displayed for more files now.\n\n### Fixed\n\n* Several causes of exceptions in the editor and the new tool window.\n* Dispose Copilot inlays after \"Cut Line\" action.",
   "body_html": "<h3>Added</h3>\n<ul><li>New tool window \"GitHub Copilot\" to replace the split editor of the \"Open Copilot\" feature.</li></ul>\n\n<h3>Changed</h3>\n<ul><li>Completions should be successfully displayed for more files now.</li></ul>\n\n<h3>Fixed</h3>\n<ul><li>Several causes of exceptions in the editor and the new tool window.</li><li>Dispose Copilot inlays after \"Cut Line\" action.</li></ul>",

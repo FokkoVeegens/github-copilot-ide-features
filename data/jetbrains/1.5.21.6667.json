@@ -3,7 +3,7 @@
   "version": "1.5.21.6667",
   "release_date": "2024-09-04",
   "title": "GitHub Copilot for JetBrains 1.5.21.6667",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/598710",
   "source": "api",
   "body_markdown": "* Language server upgrade\n* Bug fixes\n* Optimizations",
   "body_html": "<ul><li>Language server upgrade\n</li><li>Bug fixes\n</li><li>Optimizations</li></ul>",

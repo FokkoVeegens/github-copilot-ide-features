@@ -3,7 +3,7 @@
   "version": "1.1.25.1678",
   "release_date": "2022-06-10",
   "title": "GitHub Copilot for JetBrains 1.1.25.1678",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/183917",
   "source": "api",
   "body_markdown": "* Improved error handling\n* Clean up of Copilot Preferences page\n* Added helpful tooltips for first-time users\n* Removed editor intention, still available as \"Open GitHub Copilot\" action\n* Improved plugin stability\n* Added experimental support for basic proxy configurations (see Copilot Preference page)",
   "body_html": "<ul><li>Improved error handling</li><li>Clean up of Copilot Preferences page</li><li>Added helpful tooltips for first-time users</li><li>Removed editor intention, still available as \"Open GitHub Copilot\" action</li><li>Improved plugin stability</li><li>Added experimental support for basic proxy configurations (see Copilot Preference page)</li></ul>",

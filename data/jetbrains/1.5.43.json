@@ -3,7 +3,7 @@
   "version": "1.5.43",
   "release_date": "2025-04-27",
   "title": "GitHub Copilot for JetBrains 1.5.43",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/726455",
   "source": "api",
   "body_markdown": "* **Fixed**: an issue where the project context was not functioning correctly.",
   "body_html": "<ul><li><strong>Fixed</strong>: an issue where the project context was not functioning correctly.</li></ul>",

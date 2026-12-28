@@ -3,7 +3,7 @@
   "version": "1.5.40",
   "release_date": "2025-03-26",
   "title": "GitHub Copilot for JetBrains 1.5.40",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/704003",
   "source": "api",
   "body_markdown": "* **Added**: Drag-and-drop functionality for adding files in both Chat and Edits.\n* **Added**: Support for the Linux ARM64 architecture.\n* **Fixed**: Issue where the natural language setting for chat was not being honored.\n* **Fixed**: Bug causing Chat and Edits to get stuck on the initializing page.\n* **Fixed**: Various UI enhancements and improvements for multi-file edits.",
   "body_html": "<ul><li><strong>Added</strong>: Drag-and-drop functionality for adding files in both Chat and Edits.\n</li><li><strong>Added</strong>: Support for the Linux ARM64 architecture.\n</li><li><strong>Fixed</strong>: Issue where the natural language setting for chat was not being honored.\n</li><li><strong>Fixed</strong>: Bug causing Chat and Edits to get stuck on the initializing page.\n</li><li><strong>Fixed</strong>: Various UI enhancements and improvements for multi-file edits.</li></ul>",

@@ -3,7 +3,7 @@
   "version": "1.13.1",
   "release_date": "2026-07-15",
   "title": "GitHub Copilot for JetBrains 1.13.1",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/1107620",
   "source": "api",
   "body_markdown": "* **Bug Fixes**\n* Fixed an auth issue\n* Fixed a few minor UI issues",
   "body_html": "<ul><li><strong>Bug Fixes</strong></li><li>Fixed an auth issue</li><li>Fixed a few minor UI issues</li></ul>",

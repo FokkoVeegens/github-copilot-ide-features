@@ -3,7 +3,7 @@
   "version": "1.5.30",
   "release_date": "2024-12-19",
   "title": "GitHub Copilot for JetBrains 1.5.30",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/654596",
   "source": "api",
   "body_markdown": "* Sign-In Issues: Resolved various sign-in problems to ensure a smoother login experience.\n* WSL Content Exclusion: Fixed issues related to content exclusion on Windows Subsystem for Linux (WSL).\n* Plugin Updates: Addressed and fixed problems occurring during plugin updates.\n* Accessibility and UI: Enhanced accessibility features and refined the UI for better user assistance.",
   "body_html": "<ul><li>Sign-In Issues: Resolved various sign-in problems to ensure a smoother login experience.\n</li><li>WSL Content Exclusion: Fixed issues related to content exclusion on Windows Subsystem for Linux (WSL).\n</li><li>Plugin Updates: Addressed and fixed problems occurring during plugin updates.\n</li><li>Accessibility and UI: Enhanced accessibility features and refined the UI for better user assistance.</li></ul>",

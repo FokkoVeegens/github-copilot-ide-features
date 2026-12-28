@@ -3,7 +3,7 @@
   "version": "1.3.0.3323",
   "release_date": "2023-09-27",
   "title": "GitHub Copilot for JetBrains 1.3.0.3323",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/405159",
   "source": "api",
   "body_markdown": "* Packaged libraries for the Windows platform now include digital signatures.\n* Support for EAP 2023.3",
   "body_html": "<ul><li>Packaged libraries for the Windows platform now include digital signatures.</li><li>Support for EAP 2023.3</li></ul>",

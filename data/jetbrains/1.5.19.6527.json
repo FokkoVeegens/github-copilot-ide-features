@@ -3,7 +3,7 @@
   "version": "1.5.19.6527",
   "release_date": "2024-08-14",
   "title": "GitHub Copilot for JetBrains 1.5.19.6527",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/587856",
   "source": "api",
   "body_markdown": "* Fix node requirement issue",
   "body_html": "<ul><li>Fix node requirement issue</li></ul>",
