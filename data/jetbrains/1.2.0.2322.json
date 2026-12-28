@@ -3,7 +3,7 @@
   "version": "1.2.0.2322",
   "release_date": "2023-01-19",
   "title": "GitHub Copilot for JetBrains 1.2.0.2322",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/279568",
   "source": "api",
   "body_markdown": "* Major improvements of model quality for the most used languages\n* Better support for C# in Rider\n* Fixed critical issue with Jupyter notebooks\n* Various bug fixes",
   "body_html": "<ul><li>Major improvements of model quality for the most used languages</li><li>Better support for C# in Rider</li><li>Fixed critical issue with Jupyter notebooks</li><li>Various bug fixes</li></ul>",

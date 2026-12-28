@@ -3,7 +3,7 @@
   "version": "1.5.16.6140",
   "release_date": "2024-07-16",
   "title": "GitHub Copilot for JetBrains 1.5.16.6140",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/572498",
   "source": "api",
   "body_markdown": "* Fix up/down navigation in chat input\n* Fix some network timeout issues",
   "body_html": "<ul><li>Fix up/down navigation in chat input\n</li><li>Fix some network timeout issues</li></ul>",

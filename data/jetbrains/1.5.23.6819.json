@@ -3,7 +3,7 @@
   "version": "1.5.23.6819",
   "release_date": "2024-09-18",
   "title": "GitHub Copilot for JetBrains 1.5.23.6819",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/605023",
   "source": "api",
   "body_markdown": "* Enhanced accessibility support\n* Fixed a performance related bug that could cause high memory usage",
   "body_html": "<ul><li>Enhanced accessibility support\n</li><li>Fixed a performance related bug that could cause high memory usage</li></ul>",

@@ -3,7 +3,7 @@
   "version": "1.5.65",
   "release_date": "2026-02-12",
   "title": "GitHub Copilot for JetBrains 1.5.65",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/955172",
   "source": "api",
   "body_markdown": "* Fixed: incomplete code snippets in chat",
   "body_html": "<ul><li>Fixed: incomplete code snippets in chat</li></ul>",

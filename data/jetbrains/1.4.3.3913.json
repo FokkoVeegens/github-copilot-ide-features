@@ -3,7 +3,7 @@
   "version": "1.4.3.3913",
   "release_date": "2023-11-30",
   "title": "GitHub Copilot for JetBrains 1.4.3.3913",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/446471",
   "source": "api",
   "body_markdown": "* Improved test failure detection in chat\n* Removed blocking network calls prevent IDE freezes\n* Improved multi project handling",
   "body_html": "<ul><li>Improved test failure detection in chat</li><li>Removed blocking network calls prevent IDE freezes</li><li>Improved multi project handling</li></ul>",

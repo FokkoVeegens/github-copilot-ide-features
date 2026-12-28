@@ -3,7 +3,7 @@
   "version": "1.1.14.882",
   "release_date": "2022-03-11",
   "title": "GitHub Copilot for JetBrains 1.1.14.882",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/161937",
   "source": "api",
   "body_markdown": "* Improved completions in TextMate files.\n* Fixed a few more issues with language handling.\n* Squashed a few bugs.",
   "body_html": "<ul><li>Improved completions in TextMate files.</li><li>Fixed a few more issues with language handling.</li><li>Squashed a few bugs.</li></ul>",

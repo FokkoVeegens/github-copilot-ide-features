@@ -3,7 +3,7 @@
   "version": "1.4.6.4092",
   "release_date": "2024-01-03",
   "title": "GitHub Copilot for JetBrains 1.4.6.4092",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/461925",
   "source": "api",
   "body_markdown": "* Minor bug fixes",
   "body_html": "<ul><li>Minor bug fixes</li></ul>",

@@ -3,7 +3,7 @@
   "version": "1.4.5.4049",
   "release_date": "2023-12-13",
   "title": "GitHub Copilot for JetBrains 1.4.5.4049",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/454005",
   "source": "api",
   "body_markdown": "* Further improved TypeScript support in chat code blocks\n* Chat code blocks respect the editor theme now\n* Improved file references in chat\n* Better error messages in chat",
   "body_html": "<ul><li>Further improved TypeScript support in chat code blocks</li><li>Chat code blocks respect the editor theme now</li><li>Improved file references in chat</li><li>Better error messages in chat</li></ul>",

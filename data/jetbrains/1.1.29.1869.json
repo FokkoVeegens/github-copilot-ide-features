@@ -3,7 +3,7 @@
   "version": "1.1.29.1869",
   "release_date": "2022-08-09",
   "title": "GitHub Copilot for JetBrains 1.1.29.1869",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/206547",
   "source": "api",
   "body_markdown": "* Basic support for using a proxy server",
   "body_html": "<ul><li>Basic support for using a proxy server</li></ul>",

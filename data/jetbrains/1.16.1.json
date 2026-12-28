@@ -3,7 +3,7 @@
   "version": "1.16.1",
   "release_date": "2026-08-25",
   "title": "GitHub Copilot for JetBrains 1.16.1",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/1150255",
   "source": "api",
   "body_markdown": "### New Features\n\n* Show guided onboarding tips for Copilot users without prior sessions.\n\n### Bug Fixes\n\n* Fixed Copilot UI panels failing to open since JetBrains IDE `2026.2.2 Preview`.",
   "body_html": "<h3>New Features</h3>\n\n<ul><li>Show guided onboarding tips for Copilot users without prior sessions.</li></ul>\n\n<h3>Bug Fixes</h3>\n\n<ul><li>Fixed Copilot UI panels failing to open since JetBrains IDE <code>2026.2.2 Preview</code>.</li></ul>",

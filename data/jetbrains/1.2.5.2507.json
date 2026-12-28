@@ -3,7 +3,7 @@
   "version": "1.2.5.2507",
   "release_date": "2023-03-30",
   "title": "GitHub Copilot for JetBrains 1.2.5.2507",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/313933",
   "source": "api",
   "body_markdown": "* Improve compatibility with 2023.1 by adding a workaround for <https://youtrack.jetbrains.com/issue/IDEA-316656>",
   "body_html": "<ul><li>Improve compatibility with 2023.1 by adding a workaround for <a href=\"https://youtrack.jetbrains.com/issue/IDEA-316656\">https://youtrack.jetbrains.com/issue/IDEA-316656</a></li></ul>",

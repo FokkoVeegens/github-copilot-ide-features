@@ -3,7 +3,7 @@
   "version": "1.5.8.5775",
   "release_date": "2024-06-13",
   "title": "GitHub Copilot for JetBrains 1.5.8.5775",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/556037",
   "source": "api",
   "body_markdown": "* Fixed a context exclusion bug in Copilot standalone",
   "body_html": "<ul><li>Fixed a context exclusion bug in Copilot standalone</li></ul>",

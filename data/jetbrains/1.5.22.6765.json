@@ -3,7 +3,7 @@
   "version": "1.5.22.6765",
   "release_date": "2024-09-13",
   "title": "GitHub Copilot for JetBrains 1.5.22.6765",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/603046",
   "source": "api",
   "body_markdown": "* Fix authentication\n* Inline chat\n* Configuration item to disable inline chat gutter icon\n* Accessibility improvements",
   "body_html": "<ul><li>Fix authentication\n</li><li>Inline chat\n</li><li>Configuration item to disable inline chat gutter icon\n</li><li>Accessibility improvements</li></ul>",

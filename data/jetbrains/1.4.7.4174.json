@@ -3,7 +3,7 @@
   "version": "1.4.7.4174",
   "release_date": "2024-01-05",
   "title": "GitHub Copilot for JetBrains 1.4.7.4174",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/462996",
   "source": "api",
   "body_markdown": "* Upgraded the minimum supported IDE version to 2023.1\n* Fixed a bug with `Shift+ENTER` not working properly in chat\n* Minor bug fixes",
   "body_html": "<ul><li>Upgraded the minimum supported IDE version to 2023.1</li><li>Fixed a bug with <code>Shift+ENTER</code> not working properly in chat</li><li>Minor bug fixes</li></ul>",

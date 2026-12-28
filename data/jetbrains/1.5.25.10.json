@@ -3,7 +3,7 @@
   "version": "1.5.25.10",
   "release_date": "2024-10-04",
   "title": "GitHub Copilot for JetBrains 1.5.25.10",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/614143",
   "source": "api",
   "body_markdown": "* Added option for localization for chat: en, fr, it, de, es, ru, zh, ja, ko, cs, pt, tr, pl",
   "body_html": "<ul><li>Added option for localization for chat: en, fr, it, de, es, ru, zh, ja, ko, cs, pt, tr, pl</li></ul>",

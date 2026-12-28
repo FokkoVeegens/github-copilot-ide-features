@@ -3,7 +3,7 @@
   "version": "1.2.6.2594",
   "release_date": "2023-05-11",
   "title": "GitHub Copilot for JetBrains 1.2.6.2594",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/331908",
   "source": "api",
   "body_markdown": "* Better support for transparent proxies\n* Improved UX for users without Copilot access",
   "body_html": "<ul><li>Better support for transparent proxies</li><li>Improved UX for users without Copilot access</li></ul>",

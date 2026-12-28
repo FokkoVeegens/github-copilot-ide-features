@@ -3,7 +3,7 @@
   "version": "1.2.22.3129",
   "release_date": "2023-09-08",
   "title": "GitHub Copilot for JetBrains 1.2.22.3129",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/391768",
   "source": "api",
   "body_markdown": "* Fix for recent intermittent login failures\n* Improved messaging when Copilot is disabled",
   "body_html": "<ul><li>Fix for recent intermittent login failures</li><li>Improved messaging when Copilot is disabled</li></ul>",

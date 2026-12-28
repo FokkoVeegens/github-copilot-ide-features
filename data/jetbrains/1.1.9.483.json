@@ -3,7 +3,7 @@
   "version": "1.1.9.483",
   "release_date": "2022-02-08",
   "title": "GitHub Copilot for JetBrains 1.1.9.483",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/156966",
   "source": "api",
   "body_markdown": "### Added\n\n* Show a context menu on suggestions shown by GitHub Copilot.\n\n### Fixed\n\n* Copilot suggestions are removed from the editor when the selection changed.",
   "body_html": "<h3>Added</h3>\n<ul><li>Show a context menu on suggestions shown by GitHub Copilot.</li></ul>\n\n<h3>Fixed</h3>\n<ul><li>Copilot suggestions are removed from the editor when the selection changed.</li></ul>",

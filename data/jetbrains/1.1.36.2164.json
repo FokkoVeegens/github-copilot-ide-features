@@ -3,7 +3,7 @@
   "version": "1.1.36.2164",
   "release_date": "2022-11-30",
   "title": "GitHub Copilot for JetBrains 1.1.36.2164",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/259311",
   "source": "api",
   "body_markdown": "* Fixed several UI glitches on 2022.3 release candidates\n* Allow users to accept non-trusted certificates",
   "body_html": "<ul><li>Fixed several UI glitches on 2022.3 release candidates</li><li>Allow users to accept non-trusted certificates</li></ul>",

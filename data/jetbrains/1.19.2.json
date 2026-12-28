@@ -3,7 +3,7 @@
   "version": "1.19.2",
   "release_date": "2026-10-19",
   "title": "GitHub Copilot for JetBrains 1.19.2",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/1197890",
   "source": "api",
   "body_markdown": "### Bug Fixes\n\n* Fixed the **What's New** tab failing to open on IntelliJ 2026.3.",
   "body_html": "<h3>Bug Fixes</h3>\n\n<ul><li>Fixed the <strong>What's New</strong> tab failing to open on IntelliJ 2026.3.</li></ul>",

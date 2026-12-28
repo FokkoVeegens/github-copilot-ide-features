@@ -261,9 +261,22 @@ class TestFetch:
         releases = self._run_fetch([[]])
         assert releases == []
 
-    def test_result_url_comes_from_config(self):
-        releases = self._run_fetch([_FAKE_UPDATES_PAGE1, []])
-        assert all(r["url"] == _IDE_CONFIG["plugin_url"] for r in releases)
+    def test_result_url_links_to_specific_release(self):
+        releases = self._run_fetch([_FAKE_UPDATES_PAGE1, _FAKE_UPDATES_PAGE2, []])
+        by_version = {r["version"]: r["url"] for r in releases}
+        base = _IDE_CONFIG["plugin_url"]
+        assert by_version["1.5.62"] == f"{base}/stable/1001"
+        assert by_version["1.5.63"] == f"{base}/stable/1003"
+
+    def test_result_url_uses_channel_when_present(self):
+        update = dict(_FAKE_UPDATES_PAGE1[0], channel="eap")
+        releases = self._run_fetch([[update], []])
+        assert releases[0]["url"] == f"{_IDE_CONFIG['plugin_url']}/eap/1001"
+
+    def test_result_url_falls_back_to_plugin_url_without_id(self):
+        update = {k: v for k, v in _FAKE_UPDATES_PAGE1[0].items() if k != "id"}
+        releases = self._run_fetch([[update], []])
+        assert releases[0]["url"] == _IDE_CONFIG["plugin_url"]
 
     def test_missing_plugin_url_raises(self):
         config = dict(_IDE_CONFIG)

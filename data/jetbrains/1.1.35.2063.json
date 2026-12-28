@@ -3,7 +3,7 @@
   "version": "1.1.35.2063",
   "release_date": "2022-10-26",
   "title": "GitHub Copilot for JetBrains 1.1.35.2063",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/243369",
   "source": "api",
   "body_markdown": "* Improve compatibility with 2022.3",
   "body_html": "<ul><li>Improve compatibility with 2022.3</li></ul>",

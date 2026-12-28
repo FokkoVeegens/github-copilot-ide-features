@@ -3,7 +3,7 @@
   "version": "1.5.17.6356",
   "release_date": "2024-07-27",
   "title": "GitHub Copilot for JetBrains 1.5.17.6356",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/578624",
   "source": "api",
   "body_markdown": "* Improve navigation in chat input box\n* Performance improvements",
   "body_html": "<ul><li>Improve navigation in chat input box\n</li><li>Performance improvements</li></ul>",

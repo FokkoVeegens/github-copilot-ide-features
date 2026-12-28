@@ -3,7 +3,7 @@
   "version": "1.1.1",
   "release_date": "2021-11-24",
   "title": "GitHub Copilot for JetBrains 1.1.1",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/147018",
   "source": "api",
   "body_markdown": "### Fixed\n\n* Accepting a suggestion was sometimes incorrectly replacing the complete line in the editor.",
   "body_html": "<h3>Fixed</h3>\n<ul><li>Accepting a suggestion was sometimes incorrectly replacing the complete line in the editor.</li></ul>",

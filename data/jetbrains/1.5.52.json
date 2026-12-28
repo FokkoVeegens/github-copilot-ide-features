@@ -3,7 +3,7 @@
   "version": "1.5.52",
   "release_date": "2025-07-24",
   "title": "GitHub Copilot for JetBrains 1.5.52",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/803946",
   "source": "api",
   "body_markdown": "* **Added**: Support for disabling Agent mode when it’s disabled by policy.\n* **Added**: New button in Inline Chat to open proposed changes in a separate tab.\n* **Fixed**: Auto-scrolling is now temporarily disabled when users manually scroll up in Agent mode, improving usability.\n* **Fixed**: Layout adjustments for a more refined user experience.",
   "body_html": "<ul><li><strong>Added</strong>: Support for disabling Agent mode when it’s disabled by policy.\n</li><li><strong>Added</strong>: New button in Inline Chat to open proposed changes in a separate tab.\n</li><li><strong>Fixed</strong>: Auto-scrolling is now temporarily disabled when users manually scroll up in Agent mode, improving usability.\n</li><li><strong>Fixed</strong>: Layout adjustments for a more refined user experience.</li></ul>",

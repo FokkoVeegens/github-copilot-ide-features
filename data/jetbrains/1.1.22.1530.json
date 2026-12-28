@@ -3,7 +3,7 @@
   "version": "1.1.22.1530",
   "release_date": "2022-05-17",
   "title": "GitHub Copilot for JetBrains 1.1.22.1530",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/175432",
   "source": "api",
   "body_markdown": "* Fixed exception `Assertion failed: Please don't register startup activities for the default project: they won't ever be run`\n* Reliably dispose suggestion inlays of GitHub Copilot when moving the text caret using the keyboard\n* Fixed distorted suggestion inlays in the editor, e.g. after invoking the \"Delete Line\" action\n* Don't show \"Open Copilot\" intention at positions where suggestions of GitHub Copilot are unavailable\n* Improved insertion of suggestions by TAB on lines with non-empty prefix\n* Fixed exception `Detected document modification from DocumentListener`\n* Don't show suggestions for files larger than one megabyte",
   "body_html": "<ul><li>Fixed exception <code>Assertion failed: Please don't register startup activities for the default project: they won't ever be run</code></li><li>Reliably dispose suggestion inlays of GitHub Copilot when moving the text caret using the keyboard</li><li>Fixed distorted suggestion inlays in the editor, e.g. after invoking the \"Delete Line\" action</li><li>Don't show \"Open Copilot\" intention at positions where suggestions of GitHub Copilot are unavailable</li><li>Improved insertion of suggestions by TAB on lines with non-empty prefix </li><li>Fixed exception <code>Detected document modification from DocumentListener</code></li><li>Don't show suggestions for files larger than one megabyte</li></ul>",

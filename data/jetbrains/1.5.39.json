@@ -3,7 +3,7 @@
   "version": "1.5.39",
   "release_date": "2025-03-20",
   "title": "GitHub Copilot for JetBrains 1.5.39",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/701524",
   "source": "api",
   "body_markdown": "* **Added:** Copilot Edits - Make changes to one or more files directly from Copilot Chat smoothly.\n* **Fixed:** Model selector occupied too much space.\n* **Fixed:** Various UI improvements for a better user experience.",
   "body_html": "<ul><li><strong>Added:</strong> Copilot Edits - Make changes to one or more files directly from Copilot Chat smoothly.\n</li><li><strong>Fixed:</strong> Model selector occupied too much space.\n</li><li><strong>Fixed:</strong> Various UI improvements for a better user experience.</li></ul>",

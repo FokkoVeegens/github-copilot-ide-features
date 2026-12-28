@@ -3,7 +3,7 @@
   "version": "1.2.1.2347",
   "release_date": "2023-01-26",
   "title": "GitHub Copilot for JetBrains 1.2.1.2347",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/283011",
   "source": "api",
   "body_markdown": "* Early support for IntelliJ 2023.1\n* Improved UX with Jupyter notebooks\n* Various bug fixes",
   "body_html": "<ul><li>Early support for IntelliJ 2023.1</li><li>Improved UX with Jupyter notebooks</li><li>Various bug fixes</li></ul>",

@@ -3,7 +3,7 @@
   "version": "1.1.11.501",
   "release_date": "2022-02-10",
   "title": "GitHub Copilot for JetBrains 1.1.11.501",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/157541",
   "source": "api",
   "body_markdown": "### Fixed\n\n* Suggestions were not displayed after opening a project out of light edit mode.\n* Suggestions were not always removed when the setting for automatic GitHub Copilot completions was turned off.",
   "body_html": "<h3>Fixed</h3>\n<ul><li>Suggestions were not displayed after opening a project out of light edit mode.</li><li>Suggestions were not always removed when the setting for automatic GitHub Copilot completions was turned off.</li></ul>",

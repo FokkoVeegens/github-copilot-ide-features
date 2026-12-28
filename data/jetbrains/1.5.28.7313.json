@@ -3,7 +3,7 @@
   "version": "1.5.28.7313",
   "release_date": "2024-10-28",
   "title": "GitHub Copilot for JetBrains 1.5.28.7313",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/625434",
   "source": "api",
   "body_markdown": "* Network bug fixes",
   "body_html": "<ul><li>Network bug fixes</li></ul>",

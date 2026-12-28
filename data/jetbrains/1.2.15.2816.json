@@ -3,7 +3,7 @@
   "version": "1.2.15.2816",
   "release_date": "2023-07-19",
   "title": "GitHub Copilot for JetBrains 1.2.15.2816",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/364783",
   "source": "api",
   "body_markdown": "* Increased prompt size for better completions\n* Various bug fixes",
   "body_html": "<ul><li>Increased prompt size for better completions</li><li>Various bug fixes</li></ul>",

@@ -3,7 +3,7 @@
   "version": "1.4.10.4352",
   "release_date": "2024-01-18",
   "title": "GitHub Copilot for JetBrains 1.4.10.4352",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/470234",
   "source": "api",
   "body_markdown": "* Handle disposed project more carefully\n* Prevent slow operation on EDT thread\n* Fix initial Copilot status\n* Copilot icon can be hidden and restored properly",
   "body_html": "<ul><li>Handle disposed project more carefully\r</li><li>Prevent slow operation on EDT thread\r</li><li>Fix initial Copilot status\r</li><li>Copilot icon can be hidden and restored properly</li></ul>",

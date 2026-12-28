@@ -3,7 +3,7 @@
   "version": "1.1.30.1887",
   "release_date": "2022-08-17",
   "title": "GitHub Copilot for JetBrains 1.1.30.1887",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/210513",
   "source": "api",
   "body_markdown": "* Fixed regression to configure text style of completions\n* Various bug fixes around notifications",
   "body_html": "<ul><li>Fixed regression to configure text style of completions</li><li>Various bug fixes around notifications</li></ul>",

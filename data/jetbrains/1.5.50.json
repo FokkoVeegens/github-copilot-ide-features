@@ -3,7 +3,7 @@
   "version": "1.5.50",
   "release_date": "2025-07-16",
   "title": "GitHub Copilot for JetBrains 1.5.50",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/795301",
   "source": "api",
   "body_markdown": "* **Fixed**: Switch chat mode dropdown list not shown bug.",
   "body_html": "<ul><li><strong>Fixed</strong>: Switch chat mode dropdown list not shown bug.</li></ul>",

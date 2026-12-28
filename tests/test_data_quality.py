@@ -36,3 +36,13 @@ def test_explicit_release_dates_match_persisted_dates() -> None:
                 expected_date = datetime.strptime(match.group(1), "%B %d, %Y").date()
                 assert record["release_date"] == expected_date.isoformat(), path
                 break
+
+
+def test_jetbrains_urls_link_to_specific_release() -> None:
+    for path in (DATA_ROOT / "jetbrains").glob("[!index]*.json"):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        update_ids = {str(b["file_id"]) for b in record.get("builds", []) if b.get("file_id")}
+        if not update_ids:
+            continue
+        match = re.fullmatch(r"https://plugins\.jetbrains\.com/plugin/17718-github-copilot/versions/[a-z]+/(\d+)", record["url"])
+        assert match and match.group(1) in update_ids, path

@@ -3,7 +3,7 @@
   "version": "1.11.2",
   "release_date": "2026-06-18",
   "title": "GitHub Copilot for JetBrains 1.11.2",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/1080680",
   "source": "api",
   "body_markdown": "* **Bug Fixes**\n* Resolved: An issue that block user to sign in.",
   "body_html": "<ul><li><strong>Bug Fixes</strong></li><li>Resolved: An issue that block user to sign in.</li></ul>",

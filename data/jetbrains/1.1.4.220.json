@@ -3,7 +3,7 @@
   "version": "1.1.4.220",
   "release_date": "2021-12-14",
   "title": "GitHub Copilot for JetBrains 1.1.4.220",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/150259",
   "source": "api",
   "body_markdown": "### Added\n\n* New tool window \"GitHub Copilot\" to replace the split editor of the \"Open Copilot\" feature.\n\n### Fixed\n\n* Don't show completions when IdeaVIM is used and the editor is in normal mode.",
   "body_html": "<h3>Added</h3>\n<ul><li>New tool window \"GitHub Copilot\" to replace the split editor of the \"Open Copilot\" feature.</li></ul>\n\n<h3>Fixed</h3>\n<ul><li>Don't show completions when IdeaVIM is used and the editor is in normal mode.</li></ul>",

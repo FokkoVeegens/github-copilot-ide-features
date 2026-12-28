@@ -43,6 +43,21 @@ def _parse_version(version_str: str) -> tuple[str, str | None]:
     raise ValueError(f"Unrecognised JetBrains version string: {version_str!r}")
 
 
+def _release_url(plugin_url: str, items: list[dict]) -> str:
+    """Return the Marketplace page for one specific release.
+
+    ``plugin_url`` (``.../versions``) always shows the latest release, so link
+    to ``.../versions/<channel>/<update id>`` using the lowest update id of the
+    semver's builds. Falls back to ``plugin_url`` when no update id is known.
+    """
+    with_ids = [item for item in items if item.get("id") is not None]
+    if not with_ids:
+        return plugin_url
+    item = min(with_ids, key=lambda i: int(i["id"]))
+    channel = item.get("channel") or "stable"
+    return f"{plugin_url.rstrip('/')}/{channel}/{item['id']}"
+
+
 def _paginate_updates(api_url: str) -> list[dict]:
     """Return all plugin update objects from the JetBrains Marketplace API.
 
@@ -126,7 +141,7 @@ def fetch(ide_config: dict) -> list[dict]:
                 "version": semver,
                 "release_date": release_date,
                 "title": f"GitHub Copilot for JetBrains {semver}",
-                "url": plugin_url,
+                "url": _release_url(plugin_url, [b["item"] for b in build_list]),
                 "source": "api",
                 "body_markdown": notes_markdown,
                 "body_html": notes_html,

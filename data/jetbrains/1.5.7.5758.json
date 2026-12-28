@@ -3,7 +3,7 @@
   "version": "1.5.7.5758",
   "release_date": "2024-06-12",
   "title": "GitHub Copilot for JetBrains 1.5.7.5758",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/555539",
   "source": "api",
   "body_markdown": "* add support for 242 EAP IDEs",
   "body_html": "<ul><li>add support for 242 EAP IDEs</li></ul>",

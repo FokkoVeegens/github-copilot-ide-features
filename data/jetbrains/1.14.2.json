@@ -3,7 +3,7 @@
   "version": "1.14.2",
   "release_date": "2026-07-28",
   "title": "GitHub Copilot for JetBrains 1.14.2",
-  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions",
+  "url": "https://plugins.jetbrains.com/plugin/17718-github-copilot/versions/stable/1118432",
   "source": "api",
   "body_markdown": "### Bug Fixes\n\n* Fixed a model support issue.",
   "body_html": "<h3>Bug Fixes</h3>\n\n<ul><li>Fixed a model support issue.</li></ul>",
