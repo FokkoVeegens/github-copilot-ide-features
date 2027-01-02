@@ -1,0 +1,19 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-14",
+  "release_date": "2026-12-28",
+  "title": "1.0.130-14",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-14",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Show shell command output inline in Zed and other ACP clients that support terminal output.\n- Pressing Esc twice restores an unanswered prompt for editing even if it had to wait before it ran, for example during a managed policy refresh",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Show shell command output inline in Zed and other ACP clients that support terminal output.",
+    "- Pressing Esc twice restores an unanswered prompt for editing even if it had to wait before it ran, for example during a managed policy refresh"
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

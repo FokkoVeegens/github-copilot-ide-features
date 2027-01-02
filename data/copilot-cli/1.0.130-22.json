@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-22",
+  "release_date": "2026-12-31",
+  "title": "1.0.130-22",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-22",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- A session opens again when the file behind an attached image was replaced by a named pipe or a device",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- A session opens again when the file behind an attached image was replaced by a named pipe or a device"
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

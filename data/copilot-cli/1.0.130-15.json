@@ -1,0 +1,18 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-15",
+  "release_date": "2026-12-29",
+  "title": "1.0.130-15",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-15",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Follow-up requests to WebSocket-enabled models recover when the server no longer recognizes the previous response, instead of failing with a 400 internal server error.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Follow-up requests to WebSocket-enabled models recover when the server no longer recognizes the previous response, instead of failing with a 400 internal server error."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

@@ -1,0 +1,22 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-17",
+  "release_date": "2026-12-29",
+  "title": "1.0.130-17",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-17",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Copilot Fusion starts processing the first prompt faster when it routes to a supported GPT model.\n\n**Fixed**\n- Start healthy extensions in new and resumed sessions even when an installed plugin has invalid manifest JSON.\n- Autopilot stops as soon as the session's AI credit limit is reached instead of attempting more turns.\n- Show the configured model in a new ACP session's picker when it uses the same pre-prompt controls as the picker default.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Copilot Fusion starts processing the first prompt faster when it routes to a supported GPT model.",
+    "**Fixed**",
+    "- Start healthy extensions in new and resumed sessions even when an installed plugin has invalid manifest JSON.",
+    "- Autopilot stops as soon as the session's AI credit limit is reached instead of attempting more turns.",
+    "- Show the configured model in a new ACP session's picker when it uses the same pre-prompt controls as the picker default."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

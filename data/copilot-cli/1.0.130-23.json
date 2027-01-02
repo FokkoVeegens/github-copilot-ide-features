@@ -1,0 +1,21 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-23",
+  "release_date": "2027-01-01",
+  "title": "1.0.130-23",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-23",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux.\n- `/chronicle reindex` uses less memory when rebuilding the index for large sessions.\n\n**Fixed**\n- Require review for shell commands that set non-formatting environment variables or can execute code during syntax checks, and keep file approvals within their configured scope.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux.",
+    "- `/chronicle reindex` uses less memory when rebuilding the index for large sessions.",
+    "**Fixed**",
+    "- Require review for shell commands that set non-formatting environment variables or can execute code during syntax checks, and keep file approvals within their configured scope."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

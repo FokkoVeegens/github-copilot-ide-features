@@ -1,5 +1,75 @@
 [
   {
+    "version": "1.0.130-26",
+    "release_date": "2027-01-02",
+    "filename": "1.0.130-26.json"
+  },
+  {
+    "version": "1.0.130-23",
+    "release_date": "2027-01-01",
+    "filename": "1.0.130-23.json"
+  },
+  {
+    "version": "1.0.130-24",
+    "release_date": "2027-01-01",
+    "filename": "1.0.130-24.json"
+  },
+  {
+    "version": "1.0.130-25",
+    "release_date": "2027-01-01",
+    "filename": "1.0.130-25.json"
+  },
+  {
+    "version": "1.0.130-20",
+    "release_date": "2026-12-31",
+    "filename": "1.0.130-20.json"
+  },
+  {
+    "version": "1.0.130-21",
+    "release_date": "2026-12-31",
+    "filename": "1.0.130-21.json"
+  },
+  {
+    "version": "1.0.130-22",
+    "release_date": "2026-12-31",
+    "filename": "1.0.130-22.json"
+  },
+  {
+    "version": "1.0.130-18",
+    "release_date": "2026-12-30",
+    "filename": "1.0.130-18.json"
+  },
+  {
+    "version": "1.0.130-19",
+    "release_date": "2026-12-30",
+    "filename": "1.0.130-19.json"
+  },
+  {
+    "version": "1.0.130-15",
+    "release_date": "2026-12-29",
+    "filename": "1.0.130-15.json"
+  },
+  {
+    "version": "1.0.130-16",
+    "release_date": "2026-12-29",
+    "filename": "1.0.130-16.json"
+  },
+  {
+    "version": "1.0.130-17",
+    "release_date": "2026-12-29",
+    "filename": "1.0.130-17.json"
+  },
+  {
+    "version": "1.0.130-13",
+    "release_date": "2026-12-28",
+    "filename": "1.0.130-13.json"
+  },
+  {
+    "version": "1.0.130-14",
+    "release_date": "2026-12-28",
+    "filename": "1.0.130-14.json"
+  },
+  {
     "version": "1.0.130-12",
     "release_date": "2026-12-26",
     "filename": "1.0.130-12.json"
