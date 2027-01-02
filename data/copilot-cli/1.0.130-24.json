@@ -1,0 +1,21 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-24",
+  "release_date": "2027-01-01",
+  "title": "1.0.130-24",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-24",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Most model switches made during a running turn take effect on the next model request instead of waiting for the turn to finish.\n\n**Fixed**\n- Keep completed tool calls visible in session history after compaction\n- Plan mode allows a plain PowerShell write of several values to a session file, such as $f = '<session file>'; Set-Content -LiteralPath $f -Value 'a','b', and refuses a write to another file when one of the values names a session file",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Most model switches made during a running turn take effect on the next model request instead of waiting for the turn to finish.",
+    "**Fixed**",
+    "- Keep completed tool calls visible in session history after compaction",
+    "- Plan mode allows a plain PowerShell write of several values to a session file, such as $f = '<session file>'; Set-Content -LiteralPath $f -Value 'a','b', and refuses a write to another file when one of the values names a session file"
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

@@ -1,0 +1,20 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-18",
+  "release_date": "2026-12-30",
+  "title": "1.0.130-18",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-18",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Prevent repeated automatic conversation compaction on consecutive turns when it frees too little context space.\n- Copilot Fusion subagents avoid reusing models that have already been rejected as unsupported in the session.\n- Copilot Fusion reviews no longer pause for permission to inspect files outside the workspace and are less likely to time out.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Prevent repeated automatic conversation compaction on consecutive turns when it frees too little context space.",
+    "- Copilot Fusion subagents avoid reusing models that have already been rejected as unsupported in the session.",
+    "- Copilot Fusion reviews no longer pause for permission to inspect files outside the workspace and are less likely to time out."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

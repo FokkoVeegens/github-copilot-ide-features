@@ -1,0 +1,33 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-21",
+  "release_date": "2026-12-31",
+  "title": "1.0.130-21",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-21",
+  "source": "api",
+  "body_markdown": "**Added**\n- Set `timelineView` to `chronological` to see every message and tool call in order when starting or resuming a CLI session.\n\n**Fixed**\n- Restarting a local MCP server from /mcp now applies changes to your env setting without restarting Copilot CLI.\n- Run installed plugin hooks when Copilot CLI starts in an untrusted home directory, or in a folder of a home directory that is a Git repository (a dotfiles checkout), while keeping repository hooks disabled until the folder is trusted.\n- Rewinding to a command such as /review or /research in the current CLI session restores the original command so you can run it again.\n- Keep generated session titles in Chinese, Russian, and other non-Latin scripts, both automatically and when using /rename without a name.\n- Custom sub-agents' Stop hooks receive the same session ID as their other hooks, so completion checks can match earlier hook activity.\n- Prevent the CLI from running out of memory when content exclusion checks encounter devices that return an endless stream of data.\n- Legacy HTTP MCP servers now show authentication required after rejected background probes instead of appearing connected.\n- Claude-format PermissionRequest hooks matching Write or create now apply their allow or deny decisions when the create tool creates a file\n- Resumed sessions retain the context that tool hooks added to the conversation\n- ACP clients now receive a notice during the turn when content filtering leaves a model response empty, without needing to reload the session.\n- Keep the previously selected Microsoft Entra account when a new CLI session reauthorizes an MCP server after its sign-in expires.\n- disableAllHooks in user settings disables user, repository, and plugin hooks across repositories\n- Requests an extension makes through the extension fetch API now follow the extension's sandbox network and filesystem policy\n- Fix silent sign-in on macOS for Microsoft Entra-protected MCP servers that haven't preauthorized Copilot CLI.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Added**",
+    "- Set `timelineView` to `chronological` to see every message and tool call in order when starting or resuming a CLI session.",
+    "**Fixed**",
+    "- Restarting a local MCP server from /mcp now applies changes to your env setting without restarting Copilot CLI.",
+    "- Run installed plugin hooks when Copilot CLI starts in an untrusted home directory, or in a folder of a home directory that is a Git repository (a dotfiles checkout), while keeping repository hooks disabled until the folder is trusted.",
+    "- Rewinding to a command such as /review or /research in the current CLI session restores the original command so you can run it again.",
+    "- Keep generated session titles in Chinese, Russian, and other non-Latin scripts, both automatically and when using /rename without a name.",
+    "- Custom sub-agents' Stop hooks receive the same session ID as their other hooks, so completion checks can match earlier hook activity.",
+    "- Prevent the CLI from running out of memory when content exclusion checks encounter devices that return an endless stream of data.",
+    "- Legacy HTTP MCP servers now show authentication required after rejected background probes instead of appearing connected.",
+    "- Claude-format PermissionRequest hooks matching Write or create now apply their allow or deny decisions when the create tool creates a file",
+    "- Resumed sessions retain the context that tool hooks added to the conversation",
+    "- ACP clients now receive a notice during the turn when content filtering leaves a model response empty, without needing to reload the session.",
+    "- Keep the previously selected Microsoft Entra account when a new CLI session reauthorizes an MCP server after its sign-in expires.",
+    "- disableAllHooks in user settings disables user, repository, and plugin hooks across repositories",
+    "- Requests an extension makes through the extension fetch API now follow the extension's sandbox network and filesystem policy",
+    "- Fix silent sign-in on macOS for Microsoft Entra-protected MCP servers that haven't preauthorized Copilot CLI."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

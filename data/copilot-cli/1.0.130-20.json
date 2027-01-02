@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-20",
+  "release_date": "2026-12-31",
+  "title": "1.0.130-20",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-20",
+  "source": "api",
+  "body_markdown": "**Fixed**\n- Gemini no longer rejects prompts when enabled MCP tools define recursive map values, including Azure DevOps work-item tools.\n- Prevent /context and the footer from overstating context usage for deferred MCP tools before the first request.\n- Prevent repeated image rejection errors when continuing, compacting, or resuming a session.\n- When a model repeatedly hits its output limit without replying, show an error that suggests lowering the reasoning effort or narrowing the request.\n- Prevent 400 invalid request errors when resumed sessions contain tool-call IDs from mixed model providers\n- On Windows, shell allow rules now cover PowerShell commands that only merge output streams, such as with `2>&1`.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Fixed**",
+    "- Gemini no longer rejects prompts when enabled MCP tools define recursive map values, including Azure DevOps work-item tools.",
+    "- Prevent /context and the footer from overstating context usage for deferred MCP tools before the first request.",
+    "- Prevent repeated image rejection errors when continuing, compacting, or resuming a session.",
+    "- When a model repeatedly hits its output limit without replying, show an error that suggests lowering the reasoning effort or narrowing the request.",
+    "- Prevent 400 invalid request errors when resumed sessions contain tool-call IDs from mixed model providers",
+    "- On Windows, shell allow rules now cover PowerShell commands that only merge output streams, such as with `2>&1`."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

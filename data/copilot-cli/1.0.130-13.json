@@ -1,0 +1,25 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-13",
+  "release_date": "2026-12-28",
+  "title": "1.0.130-13",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-13",
+  "source": "api",
+  "body_markdown": "**Improved**\n- With saved command rules, a script that reads a file outside the allowed folders through a quoted variable now asks for permission, unless it also runs a script file. Use --add-dir to allow a folder\n\n**Fixed**\n- Fix inconsistent line wrapping, table alignment, and truncation for emoji and other Unicode text in the CLI.\n- Custom agent files no longer warn about `metadata` or `target: github-copilot`. For other target values, Copilot explains that the target does not affect whether the agent loads.\n- `copilot -p --autopilot` exits with code 1 when a `userPromptSubmitted` hook blocks the prompt, instead of hanging (not yet with `--fleet`)\n- `copilot -p` with options such as `--mode`, `--resume` or `--agent` waits for a prompt held in the queue, for example during a managed settings refresh, instead of exiting with code 0 and no answer\n- Copilot can still use tools it found in a search when another tool from the same search becomes unavailable.\n- The CLI sign-in prompt preserves valid Unicode characters in malformed pasted text, and `/settings` correctly rounds large hexadecimal, octal, and binary values.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- With saved command rules, a script that reads a file outside the allowed folders through a quoted variable now asks for permission, unless it also runs a script file. Use --add-dir to allow a folder",
+    "**Fixed**",
+    "- Fix inconsistent line wrapping, table alignment, and truncation for emoji and other Unicode text in the CLI.",
+    "- Custom agent files no longer warn about `metadata` or `target: github-copilot`. For other target values, Copilot explains that the target does not affect whether the agent loads.",
+    "- `copilot -p --autopilot` exits with code 1 when a `userPromptSubmitted` hook blocks the prompt, instead of hanging (not yet with `--fleet`)",
+    "- `copilot -p` with options such as `--mode`, `--resume` or `--agent` waits for a prompt held in the queue, for example during a managed settings refresh, instead of exiting with code 0 and no answer",
+    "- Copilot can still use tools it found in a search when another tool from the same search becomes unavailable.",
+    "- The CLI sign-in prompt preserves valid Unicode characters in malformed pasted text, and `/settings` correctly rounds large hexadecimal, octal, and binary values."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

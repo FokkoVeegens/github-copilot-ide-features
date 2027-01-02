@@ -1,0 +1,23 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-16",
+  "release_date": "2026-12-29",
+  "title": "1.0.130-16",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-16",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux\n\n**Fixed**\n- Show the correct context usage in the CLI footer before you send your first message.\n- `/chronicle reindex` finishes faster on large local histories and preserves completed indexing work if interrupted.\n- Lists keep the highlighted choice visible when the terminal gets shorter, and no longer draw over dialog hints on short terminals\n- Switching CLI sessions no longer shows permission prompts from the previous session.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Reduce Copilot CLI download and installation sizes on macOS, Windows, and Linux",
+    "**Fixed**",
+    "- Show the correct context usage in the CLI footer before you send your first message.",
+    "- `/chronicle reindex` finishes faster on large local histories and preserves completed indexing work if interrupted.",
+    "- Lists keep the highlighted choice visible when the terminal gets shorter, and no longer draw over dialog hints on short terminals",
+    "- Switching CLI sessions no longer shows permission prompts from the previous session."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

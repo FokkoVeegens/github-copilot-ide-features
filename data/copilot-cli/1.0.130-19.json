@@ -1,0 +1,26 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-19",
+  "release_date": "2026-12-30",
+  "title": "1.0.130-19",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-19",
+  "source": "api",
+  "body_markdown": "**Improved**\n- Improve compaction reliability when a different model summarizes a tool-heavy conversation.\n\n**Fixed**\n- Copilot Fusion keeps messages you send during a turn in context when it later compacts the conversation.\n- Fix Enter sometimes not submitting the prompt after a large paste in the interactive CLI.\n- Reduce credit usage when resuming a session by keeping the prompt cache intact even when a sessionStart hook returns new context.\n- Prevent shell commands that produce large amounts of output from stalling the CLI session.\n- Copilot Fusion no longer interrupts interactive sessions with permission prompts for file reads during background reviews.\n- Resize oversized image attachments before sending them to Copilot-hosted Anthropic models with adaptive thinking that the CLI doesn't yet recognize.\n- Copilot Fusion Standard uses the routed model's preferred context window instead of carrying over the previous model's context size.",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "**Improved**",
+    "- Improve compaction reliability when a different model summarizes a tool-heavy conversation.",
+    "**Fixed**",
+    "- Copilot Fusion keeps messages you send during a turn in context when it later compacts the conversation.",
+    "- Fix Enter sometimes not submitting the prompt after a large paste in the interactive CLI.",
+    "- Reduce credit usage when resuming a session by keeping the prompt cache intact even when a sessionStart hook returns new context.",
+    "- Prevent shell commands that produce large amounts of output from stalling the CLI session.",
+    "- Copilot Fusion no longer interrupts interactive sessions with permission prompts for file reads during background reviews.",
+    "- Resize oversized image attachments before sending them to Copilot-hosted Anthropic models with adaptive thinking that the CLI doesn't yet recognize.",
+    "- Copilot Fusion Standard uses the routed model's preferred context window instead of carrying over the previous model's context size."
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}

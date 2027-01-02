@@ -1,0 +1,17 @@
+{
+  "ide": "copilot-cli",
+  "version": "1.0.130-25",
+  "release_date": "2027-01-01",
+  "title": "1.0.130-25",
+  "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-25",
+  "source": "api",
+  "body_markdown": "Fixes and changes",
+  "body_html": null,
+  "categories": [],
+  "copilot_mentions": [
+    "Fixes and changes"
+  ],
+  "prerelease": true,
+  "fetched_at": "2027-01-02T14:23:49Z",
+  "schema_version": 1
+}
